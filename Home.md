@@ -11,5 +11,26 @@ Archivos base para empezar cualquier tipo de proyecto.
 * No soporta ni soporta IE8.
 
 ## Sistema de grilla con `display: inline-block`
+### Dos columnas
+El cierre de tag de la primer columna va pegado a la segunda columna.
+
+`<div class="columnas">`
+
 `<div class="col-m-6"></div`
+
 `><div class="col-m-6"></div>`
+
+`</div>`
+
+### Tres columnas
+El cierre de tag de las columnas, va pegado a la próxima columna.
+
+`<div class="columnas">`
+
+`<div class="col-m-4"></div`
+
+`><div class="col-m-4"></div>`
+
+`><div class="col-m-4"></div>`
+
+`</div>`
