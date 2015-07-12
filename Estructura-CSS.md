@@ -6,7 +6,7 @@ Aquí van los `.css` correspondientes a las bibliotecas utilizadas.
 Cada módulo es un bloque de código CSS reutilizable en el sitio.
 
 ## nucleo
-Aquí se define la verdadera base del CSS.
+Aquí se define la verdadera base del CSS como funciones, variables, mixins, grilla, colores, tipografías, maqueta y semántica.
 
 ## pantallas
 Aquí van los <code>.scss</code> de cada pantalla. Si la misma posee multiples partes, se recomienda crear una subcarpeta y modularizarla.
@@ -15,4 +15,4 @@ Aquí van los <code>.scss</code> de cada pantalla. Si la misma posee multiples p
 ***
 
 
-Siguiendo la lógica de las carpetas, para empezar un proyecto primero es necesario definir las funciones, variables, mixins, grilla, colores, tipografías y la semántica en la carpeta "nucleo"; luego definir los estilos generales del sitio en "modulos" y finalmente crear las pantallas.
+Siguiendo la lógica de las carpetas, para empezar un proyecto primero es necesario definir "nucleo", luego los estilos generales del sitio en "modulos" y finalmente crear las pantallas.
