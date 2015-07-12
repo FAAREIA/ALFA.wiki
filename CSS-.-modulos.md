@@ -4,55 +4,53 @@ Por defecto se incluyen los módulos base de un sitio.
 Aquí se definen los estilos de los botones del sitio e inicialmente el botón `.cerrar`, el cual semánticamente se recomienda que sea `button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
 
 ## emergente.scss
-Aquí se define el estilo de un bloque emergente, como por ejemplo un formulario o una imagen.
+Aquí se define el estilo de un bloque emergente, como un formulario o una imagen.
 
-Lo requerido por un bloque emergente es:
-* Incluir el archivo `constante.js` el cual posee el código del emergente.
-* Un botón `<button type="button" data-emergente="ID">Lorem</button>`.
-* Un div con la siguiente estructura: `<div class="emergente" data-emergente="ID"><div><p>Lorem ipsum.</p><button type="button" class="cerrar"><svg><use xlink:href="img/constante.svg#cruz"/></svg> Cerrar</button></div></div>`
+Lo requerido para su funcionamiento es:
+* Incluir el archivo `constante.js`.
+* Un botón `button[type="button"][data-emergente="ID"]{Texto}`.
+* Un contenedor con la siguiente estructura: `.emergente[data-emergente="ID"]>div>p{Texto de ejemplo}+button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
 
-_En caso de requerir algo más complejo, como la agrupación de imágenes deben bajar un plugin._
+_En caso de requerir algo más complejo como la agrupación de imágenes deben bajar un plugin._
 
 ## formulario.scss
-Aquí se definen los estilos de un formulario.
-
-Adicionalmente también se define:
-* En las primeras línea del CSS se toma como base de que cada grupo de `label` + `input` va estar agrupado dentro de un `div`.
+Aquí se definen los estilos de un formulario y lo siguiente:
+* Cada grupo de `label + input` va estar agrupado dentro de un `div`.
 * La descripción de un input va como `.descripcion`.
-* La clase `.campo` simula un input
-* Para poder estilizar un `input[type="file"]` deben incluir el archivo `input-file.js` y respetar la siguiente estructura `<div class="campo input-file" data-archivo=""><input type="file" accept="image/*"></div>`
+* La clase `.campo` simula un `input`.
+* Para poder estilizar un `input[type="file"]` deben incluir el archivo `input-file.js` y respetar la siguiente estructura `.campo.input-file[data-archivo=""]>input[type="file"]`
 
 ## impresion.scss
 Aquí se definen los detalles a corregir cuando se imprime el sitio.
 
 ## isologotipo.scss
-Aquí se define el logo del sitio. La semántica correcta con o sin `<a>` es: `<h1><a href="/"><svg><use xlink:href="img/constante.svg#logo"/></svg> Documento</a></h1>`
+Aquí se define el logo del sitio. La semántica correcta con o sin `a` es: `h1>a[href="/"]>(svg>use[xlink:href="img/constante.svg#logo"])+{ Documento}`
 
 ## legales.scss
-Aquí se define el estilo de los legales, habitualmente ubicados al pie del sitio.
+Aquí se define el estilo de los legales, habitualmente ubicados al pie del sitio con `small`.
 
 ## lista.scss
 Aquí se definen los estilos de listados en el sitio.
 
 ## mensaje.scss
-Aquí se define el estilo de un mensaje.
-* La clase `.fixed` es para que el mensaje quede sobre el sitio.</p>
-* Las clases `.alerta` `.error` `.satisfactorio` son para los distintos tipos de mensaje.
-* La estructura a seguir es: `<div class="mensaje error fixed"><p>Ut enim ad minim veniam.</p><button type="button" class="cerrar"><svg><use xlink:href="img/constante.svg#cruz"/></svg> Cerrar</button></div>`
-* Para que el botón cerrar funcione, deben incluir el archivo `constante.js`
+Aquí se definen los estilos de un mensaje.
+* `.alerta`, `.error` y `.satisfactorio` son para los distintos tipos de mensaje.
+* `.fixed` es para que el mensaje quede sobre el sitio.
+* La estructura a seguir es `.mensaje.error.fixed>p{Texto de ejemplo}+button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
+* Para que el botón de cerrar funcione, deben incluir el archivo `constante.js`
 
 ## nav.scss
-Aquí se definen los estilos de los distintos bloques de navegación, como el `<nav>` principal del sitio o el listado de links del footer.
+Aquí se definen los estilos de los distintos bloques de navegación, como el `nav` principal del sitio o el listado de links del footer.
 
 Para hacer funcionar el menú responsivo es necesario:
-* Deben incluir el archivo `constante.js`, el cual pone y saca `.abierta`
-* Tiene que haber un botón `<button type="button" class="menu-responsivo"><span>Abrir o cerrar menú</span></button>`
-* Deben respetar la semántica de la navegación principal: `<nav><ul><li><a href="#">Sección</a></li><li><a href="#">Sección</a></li></ul></nav>`
+* Incluir el archivo `constante.js` el cual pone y saca `.abierta`
+* `button[type="button"].menu-responsivo>span{Abrir o cerrar menú}`
+* Respetar la semántica de la navegación principal: `nav>ul>li>a{Sección}*2`
 
 ## paginado.scss
-Aquí se definen los estilos de paginación. Por defecto se incluye una página de formas como en un slideshow, y una de números.
+Aquí se definen los estilos de paginación. Por defecto se incluye una paginado de formas como en un slideshow y uno de números.
 
-La semántica a seguir es: `<ol class="paginado formas"><li><button type="button" class="activo">1</button></li><li><button type="button">2</button></li><li><button type="button">3</button></li></ol>`
+La semántica a seguir se deduce del `.scss`
 
 ## publicidad.scss
 Aquí se definen los estilos de las publicidades del sitio.
