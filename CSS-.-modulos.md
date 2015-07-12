@@ -64,3 +64,22 @@ Aquí se definen los estilos de todos los bloques de redes sociales del sitio.
 
 Inicialmente se define la siguiente estructura: `<ul class="redes-sociales"><li class="facebook"><a href="#" target="_blank"><svg><use xlink:href="img/constante.svg#iso-facebook"/></svg> Facebook</a></li><li class="twitter"><a href="#" target="_blank"><svg><use xlink:href="img/constante.svg#iso-twitter"/></svg> Twitter</a></li></ul>`
 **Mediante las variables iniciales se define la clase del `<li>` y el color y ancho del `<svg>`. En caso de que en un bloque del sitio los iconos tengan otro tamaño, las variables iniciales no van servir.**
+
+## slideshow.scss
+Aquí se definen los estilos de un slideshow.
+
+La estructura a respetar es: `.slideshow > ol.slides + ol.paginado.formas + button.anterior[type="button"] + button.siguiente[type="button"]`
+
+## solo-lectura.scss
+Clase a utilizar para elementos que semánticamente deben estar pero visualmente no.
+
+## svg.scss
+Configuración óptima para un svg.
+
+`.inline` es de utilidad para iconos con texto al costado.
+			
+## tabla.scss
+Aquí se definen los estilos para las tablas.
+
+## video.scss
+Aquí se definien los esilos para los videos y 2 clases de utilidad, `.video-fondo` para poner de fondo un video y `.video-responsivo` para hacer responsivo un video 4:3 o 16:9.
