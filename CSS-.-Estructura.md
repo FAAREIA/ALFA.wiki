@@ -11,8 +11,15 @@ Aquí se define la verdadera base del CSS como funciones, variables, mixins, gri
 ## pantallas
 Aquí van los <code>.scss</code> de cada pantalla. Si la misma posee multiples partes, se recomienda crear una subcarpeta y modularizarla.
 
+## beta.scss
+Contiene todos los includes y un espacio en donde poner ajustes de máxima urgencia.
+
+## SASS - Compressed.bat
+En usuarios Windows, al ejecutar el archivo se generará el CSS minificado.
+
+## SASS - Watch.bat
+En usuarios Windows, al ejecutar el archivo, SASS ya estará atento a las actualizaciones.
 
 ***
-
 
 Siguiendo la lógica de las carpetas, para empezar un proyecto primero es necesario definir "nucleo", luego los estilos generales del sitio en "modulos" y finalmente crear las pantallas.
