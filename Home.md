@@ -16,9 +16,9 @@ El cierre de tag de la primer columna va pegado a la segunda columna.
 
 `<div class="columnas">`
 
-`  <div class="col-m-6"></div`
+`<div class="col-m-6"></div`
 
-`  ><div class="col-m-6"></div>`
+`><div class="col-m-6"></div>`
 
 `</div>`
 
@@ -27,10 +27,10 @@ El cierre de tag de las columnas, va pegado a la próxima columna.
 
 `<div class="columnas">`
 
-`  <div class="col-m-4"></div`
+`<div class="col-m-4"></div`
 
-`  ><div class="col-m-4"></div>`
+`><div class="col-m-4"></div>`
 
-`  ><div class="col-m-4"></div>`
+`><div class="col-m-4"></div>`
 
 `</div>`
