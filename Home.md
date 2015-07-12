@@ -29,7 +29,7 @@ El cierre de tag de las columnas, va pegado a la próxima columna.
 
 `<div class="col-m-4"></div`
 
-`><div class="col-m-4"></div>`
+`><div class="col-m-4"></div`
 
 `><div class="col-m-4"></div>`
 
