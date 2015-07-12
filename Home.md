@@ -1,1 +1,1 @@
-Welcome to the ALFA wiki!
+Archivos base para empezar cualquier tipo de proyecto.
