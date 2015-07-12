@@ -11,10 +11,6 @@ Aquí se define el estilo de un bloque emergente, como por ejemplo un formulario
 Lo requerido por un bloque emergente es:
 * Incluir el archivo `constante.js` el cual posee el código del emergente.
 * Un botón `<button type="button" data-emergente="ID">Lorem</button>`.
-* Un div con la siguiente estructura: `<div class="emergente" data-emergente="ID">`
-	`<div>`
-		`<p>Lorem ipsum.</p>`
-		`<button type="button" class="cerrar"><svg><use xlink:href="img/constante.svg#cruz"/></svg> Cerrar</button>`
-	`</div>`
-`</div>`
-En caso de requerir algo más complejo, deben bajar un plugin como el colorbox.</p>
+* Un div con la siguiente estructura: `<div class="emergente" data-emergente="ID"><div><p>Lorem ipsum.</p><button type="button" class="cerrar"><svg><use xlink:href="img/constante.svg#cruz"/></svg> Cerrar</button></div></div>`
+
+_En caso de requerir algo más complejo, como la agrupación de imágenes deben bajar un plugin._
