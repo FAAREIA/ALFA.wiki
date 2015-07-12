@@ -4,7 +4,7 @@ Archivos base para empezar cualquier tipo de proyecto.
 
 * El CSS esta desarrollado sobre [SASS](http://sass-lang.com/documentation/).
 * Los ejemplos de estructuras HTML estan ejemplificados para funcionar con [Emmet](http://emmet.io/).
-* El sistema de grillas NO funciona con `float: left`, sino con `display: inline-block` lo cual requiere que el cierre de tag de las columnas esten pegados.
+* El sistema de grillas funciona con `display: inline-block` lo cual requiere que el cierre de tag de las columnas esten pegados. Sin embargo lo pueden cambiar a `float: left` facilmente.
 * El logo y los íconos del proyecto estan pensados para su implementación en un sprite SVG, mediante `<use>` y `<symbol>`
 * En encabezado y footer del sitio estan planteados como `header#encabezado` y `footer#pie`.
 * En los módulos hay varios tipos de estructura predefinidas pero facilmente pueden ser alteradas.
