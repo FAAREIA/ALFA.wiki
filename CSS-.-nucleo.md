@@ -8,7 +8,7 @@ Archivo donde van las funciones SASS.
 
 ***
 
-## grilla.scss
+## _grilla.scss
 Aquí se define la grilla del sitio y los media-queries. Primeramente está pensado para un sistema de columnas simple y no uno complejo en donde coexisten 12 y 16 columnas por ejemplo.
 
 La calle de las columnas debe ser un número divisible por 2.
