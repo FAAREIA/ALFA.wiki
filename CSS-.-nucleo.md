@@ -36,8 +36,8 @@ Aquí se definien las variables generales del sitio, como el border-radius, el t
 
 ## maqueta.scss
 Aquí se define la maqueta y el manejo de columnas, **el cual no utiliza float sino un display: inline-block**, lo que requiere un cierre de tags pegados. Ej:
-`<div class="col-m-6"></div
-><div class="col-m-6"></div>`
+`<div class="col-m-6"></div`
+`><div class="col-m-6"></div>`
 
 En caso de querer cambiarlo por `float: left`, haganlo pero tengan en cuenta que posee desventajas.
 
