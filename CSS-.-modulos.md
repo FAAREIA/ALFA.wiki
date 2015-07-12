@@ -1,9 +1,7 @@
 Por defecto se incluyen los módulos base de un sitio.
 
 ## boton.scss
-Aquí se definen los estilos de los botones del sitio.
-
-La semántica correcta para el botón cerrar es: `<button type="button" class="cerrar"><svg><use xlink:href="img/constante.svg#cruz"/></svg> Cerrar</button>`
+Aquí se definen los estilos de los botones del sitio e inicialmente el botón `.cerrar`, el cual semánticamente se recomienda que sea `button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
 
 ## emergente.scss
 Aquí se define el estilo de un bloque emergente, como por ejemplo un formulario o una imagen.
