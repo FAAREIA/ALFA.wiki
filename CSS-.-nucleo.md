@@ -11,7 +11,7 @@ Archivo donde van las funciones SASS.
 ## _grilla.scss
 Aquí se define la grilla del sitio y los media-queries. Primeramente está pensado para un sistema de columnas simple y no uno complejo en donde coexisten 12 y 16 columnas por ejemplo.
 
-La calle de las columnas debe ser un número divisible por 2.
+El ancho de la caja del sitio se forma en base a la cantidad de columnas, su ancho y su calle, la cual debe ser un número divisible por 2.
 
 ***
 
@@ -42,6 +42,10 @@ Aquí se define la maqueta y el manejo de columnas, **el cual no utiliza float s
 `><div class="col-m-6"></div>`
 
 En caso de querer cambiarlo por `float: left`, haganlo pero tengan en cuenta que posee desventajas.
+
+`.columna` hace que el tag adquiera el ancho de la caja del sitio, por ejemplo: 984px.
+
+`.columnas` hace que el tag adquiera un margen negativo a los costados para que las columunas dentro tengan una separación. Si la separación no es necesaria porque los tags necesitan estar pegadas o porque simplemente no hay separación como en un encabezado donde a la izquierda estan las secciones y a la derecha un buscador, el sistema de grillas funciona igual por fuera de `.columnas` pero sin padding a los costados.
 
 ***
 
