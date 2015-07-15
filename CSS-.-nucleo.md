@@ -25,7 +25,7 @@ Aquí se definen las tipografías a utilizar en el sitio.
 
 Las variables `$tipografia-encabezado` y `$tipografia-texto` llevan el nombre de la familia en el css.
 
-Si la tipografía se carga localmente es necesario completar las variables `-local`, siguiendo el ejemplo de `$tipografia-texto-local`. Mientras `$tipografia-encabezado-local` sea null, no habrá carga local.
+Si la tipografía se carga localmente es necesario completar las variables `-local`, siguiendo el ejemplo de `$tipografia-texto-local`. Mientras `$tipografia-encabezado-local` sea null, no habrá carga local. Es necesario que lean el .scss para entender por completo la lógica.
 
 ***
 
