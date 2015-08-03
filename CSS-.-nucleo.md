@@ -9,9 +9,9 @@ Archivo donde van las funciones SASS.
 ***
 
 ## _grilla.scss
-Aquí se define la grilla del sitio y los media-queries. Primeramente está pensado para un sistema de columnas simple y no uno complejo en donde coexisten 12 y 16 columnas por ejemplo.
+Aquí se define la grilla del sitio y los media-queries. Está pensado para un sistema de columnas simple y doble. La grilla es siempe una sola pero el contenido base puede ir en 12 columnas y algún bloque destacado en 16 por ejemplo.
 
-El ancho de la caja del sitio se forma en base a la cantidad de columnas, su ancho y su calle, la cual debe ser un número divisible por 2.
+El ancho de la caja del sitio se forma en base al primer valor definido en "columnas" en el mapa "grilla", su ancho y su calle, la cual debe ser un número divisible por 2.
 
 ***
 
