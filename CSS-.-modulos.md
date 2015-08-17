@@ -79,7 +79,7 @@ Aquí se definen los estilos de las publicidades del sitio.
 Aquí se definen los estilos de todos los bloques de redes sociales del sitio.
 
 * La estructura a respetar es: `ul.redes-sociales>li.facebook>a[href="#"][target="_blank"]>(svg>use[xlink:href="img/constante.svg#iso-facebook"])+{ Facebook}`.
-* En el mapa se define la clase, de la cual también se desprende el fondo, y ancho del `svg`. En caso de que haya un segundo bloque de redes sociales con otros tamaños, el loop inicial no va a servir excepto que modifiquen el mapa y el loop.
+* En el mapa se define la clase (key), de la cual también se desprende el fondo, y ancho del `svg` (valor). En caso de que haya un segundo bloque de redes sociales con otros tamaños, el loop inicial no va a servir excepto que modifiquen el mapa y el loop.
 
 ***
 
