@@ -2,7 +2,7 @@ La estructura de los archivos CSS se divide en las siguientes carpetas.
 
 **Es importante destacar que las propiedades con el valor `0px` o `c("gris-0")`, estan pensadas para que se cambien.**
 ## bibliotecas
-Aquí van los `.css` correspondientes a las bibliotecas utilizadas.
+Aquí van los estilos correspondientes a las bibliotecas utilizadas.
 
 ## modulos
 Cada módulo es un bloque de código CSS reutilizable en el sitio.
