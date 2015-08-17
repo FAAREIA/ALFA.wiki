@@ -96,7 +96,7 @@ Clase a utilizar para elementos que semánticamente deben estar pero visualmente
 ***
 
 ## svg.scss
-Configuración óptima para un svg. También se define la clase `.inline`.
+Configuración óptima para un svg. También se define `.inline`.
 
 ***
 		
