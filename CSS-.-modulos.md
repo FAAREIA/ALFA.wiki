@@ -22,7 +22,7 @@ Aquí se definen los estilos de un formulario y lo siguiente:
 * Cada grupo de `label + input / select / textarea` va estar contenido dentro de un `div`.
 * Las descripciones van como `.descripcion`.
 * `.campo` simula un `input`.
-* Para poder estilizar un `input[type="file"]` deben incluir el archivo `input-file.js` y respetar la siguiente estructura `.campo.input-file[data-archivo=""]>input[type="file"]`
+* Para poder estilizar un `input[type="file"]` deben incluir el archivo `input-file.js` y respetar la siguiente estructura `div>label{Subir archivo}+.campo.input-file[data-archivo="Seleccione un archivo..."]>input[type="file"]`
 
 ***
 
