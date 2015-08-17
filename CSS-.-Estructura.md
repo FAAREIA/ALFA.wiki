@@ -1,6 +1,6 @@
 La estructura de los archivos CSS se divide en las siguientes carpetas.
 
-**Es importante destacar que las propiedades con el valor `0px` o `$color-gris-0`, estan pensadas para que se cambien.**
+**Es importante destacar que las propiedades con el valor `0px` o `c("gris-0")`, estan pensadas para que se cambien.**
 ## bibliotecas
 Aquí van los `.css` correspondientes a las bibliotecas utilizadas.
 
