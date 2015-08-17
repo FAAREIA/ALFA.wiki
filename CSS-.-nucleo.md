@@ -45,7 +45,7 @@ En caso de querer cambiarlo por `float: left`, haganlo pero tengan en cuenta que
 
 `.columna` hace que el tag adquiera el ancho de la caja del sitio, por ejemplo 984px, y un `padding-left` y `padding-right` para que el contenido tenga un aire con respecto al borde del navegador.
 
-`.columnas` hace que el tag adquiera un margen negativo a los costados para que las columunas dentro tengan una separación. Si la separación no es necesaria porque los tags necesitan estar pegadas o porque simplemente no hay separación como en un encabezado donde a la izquierda estan las secciones y a la derecha un buscador, el sistema de grillas funciona igual por fuera de `.columnas` pero sin padding a los costados.
+`.columnas` hace que el tag adquiera un margen negativo a los costados para que las columnas dentro tengan una separación. Si la separación no es necesaria porque los tags necesitan estar pegadas o porque simplemente no hay separación como en un encabezado donde a la izquierda estan las secciones y a la derecha un buscador, el sistema de grillas funciona igual por fuera de `.columnas` pero sin padding a los costados.
 
 ***
 
