@@ -1,5 +1,5 @@
 ## _colores
-Aquí se definen los colores a utilizar en el sitio. Agreguen su paleta de colores.
+Aquí se definen los colores a utilizar en el sitio. **Agreguen su paleta de colores**.
 
 ***
 
