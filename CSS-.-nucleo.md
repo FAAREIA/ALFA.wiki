@@ -4,7 +4,7 @@ Aquí se definen los colores a utilizar en el sitio. **Agreguen su paleta de col
 ***
 
 ## _funciones.scss
-Archivo donde van las funciones SASS.
+Archivo donde van las funciones SASS. Inicialmente se definen 3 funciones, una para los colores, otra para calcular el ancho en base a X columnas y una para los z-index.
 
 ***
 
