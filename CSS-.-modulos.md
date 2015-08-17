@@ -13,13 +13,13 @@ Lo requerido para su funcionamiento es:
 * Un botón `button[type="button"][data-emergente="ID"]{Texto}`.
 * Un contenedor con la siguiente estructura: `.emergente[data-emergente="ID"]>div>p{Texto de ejemplo}+button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
 
-_En caso de requerir algo más complejo como la agrupación de imágenes deben bajar un plugin._
+_En caso de requerir algo más complejo como agrupar y navegar entre imágenes deben bajar un plugin._
 
 ***
 
 ## formulario.scss
 Aquí se definen los estilos de un formulario y lo siguiente:
-* Cada grupo de `label + input` va estar agrupado dentro de un `div`.
+* Cada grupo de `label + input / select / textarea` va estar contenido dentro de un `div`.
 * Las descripciones van como `.descripcion`.
 * `.campo` simula un `input`.
 * Para poder estilizar un `input[type="file"]` deben incluir el archivo `input-file.js` y respetar la siguiente estructura `.campo.input-file[data-archivo=""]>input[type="file"]`
