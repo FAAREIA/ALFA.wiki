@@ -1,5 +1,5 @@
 ## constante.js
-Aquí van los códigos que deben ir en todas las pantallas del sitio. Estan incluidos los códigos del menú responsivo, los mensajes y los emergentes.
+Aquí van los códigos que deben ir en todas las pantallas del sitio. Estan incluidos los códigos para inicializar la biblioteca [svg4everybody](https://github.com/jonathantneal/svg4everybody), los del menú responsivo, los mensajes y los emergentes.
 
 ***
 
