@@ -86,7 +86,7 @@ Aquí se definen los estilos de todos los bloques de redes sociales del sitio.
 ## slideshow.scss
 Aquí se definen los estilos de un slideshow.
 
-La estructura a respetar es: `.slideshow > ol.slides + ol.paginado.formas + button.anterior[type="button"] + button.siguiente[type="button"]`
+La estructura a respetar es: `.slideshow > .slides + .paginado.formas + button.anterior[type="button"] + button.siguiente[type="button"]`
 
 ***
 
