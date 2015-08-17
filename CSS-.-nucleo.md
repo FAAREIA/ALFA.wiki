@@ -30,7 +30,7 @@ Si la tipografía se carga localmente es necesario completar las variables `-loc
 ***
 
 ## _variables.scss
-Aquí se definien las variables generales del sitio, como el border-radius, el tiempo de transicion y la ruta de las img.
+Aquí se definien las variables generales del sitio, como el border-radius, la ruta de las img, el tiempo de transicion y el mapa de z-index .
 
 ***
 
