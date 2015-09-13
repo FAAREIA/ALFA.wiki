@@ -4,7 +4,7 @@ Aquí se definen los colores a utilizar en el sitio. **Agreguen su paleta de col
 ***
 
 ## _funciones.scss
-Archivo donde van las funciones SASS. Inicialmente se definen 4 funciones, una para los colores, otra para tiempos de transiciones, otra para calcular el ancho en base a X columnas y una para los z-index.
+Archivo donde van las funciones SASS. Inicialmente se definen 5 funciones, una para los colores, otra para las fuentes, otra para la duración de las transiciones, otra para calcular el ancho en base a X columnas y una para los z-index.
 
 ***
 
@@ -20,17 +20,15 @@ Archivo con mixins preparados.
 
 ***
 
-## _tipografias.scss
-Aquí se definen las tipografías a utilizar en el sitio.
+## _fuentes.scss
+Aquí se definen las fuentes a utilizar en el sitio.
 
-Las variables `$tipografia-encabezado` y `$tipografia-texto` llevan el nombre de la familia en el css.
-
-Si la tipografía se carga localmente es necesario completar las variables `-local`, siguiendo el ejemplo de `$tipografia-texto-local`. Mientras `$tipografia-encabezado-local` sea null, no habrá carga local. Es necesario que lean el .scss para entender por completo la lógica.
+El mapa `$fuente-local` es para las fuentes que se cargan localmente. Si la clave `encabezado` es `null`, el código no generará el css correspondiente. Las claves de `texto` tienen el ejemplo de como cargar una fuente y sus variables, lean el código para entender por completo la lógica.
 
 ***
 
 ## _variables.scss
-Aquí se definien las variables generales del sitio, como el border-radius, la ruta de las img, el tiempo de transicion y el mapa de z-index .
+Aquí se definien las variables generales del sitio, como el border-radius, la ruta de las fuentes e imágenes, el mapa de duraciones de una transición y el mapa de z-index.
 
 ***
 
