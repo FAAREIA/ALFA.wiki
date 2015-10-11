@@ -8,7 +8,7 @@ Archivo donde van las funciones SASS. Inicialmente se definen 7 funciones:
 * c(). Hace referencia a `$color`.
 * ff(). Hace referencia a `$fuente`.
 * grilla(). Hace referencia a `$grilla`.
-* mapa(). Devuelve el valor de una clave de un mapa, caso contrario arroja `@error`.
+* mapa(). Devuelve el valor de la clave de un mapa, caso contrario arroja `@error`.
 * trsdu(). Hace referencia a `$transicion`.
 * w(). Calcula un ancho en base a X columnas. El valor devuelto puede ser en `%` o `px`.
 * z(). Hace referencia a `z-index`.
