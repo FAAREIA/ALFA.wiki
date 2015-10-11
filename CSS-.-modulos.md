@@ -6,7 +6,7 @@ Aquí se definen las animaciones del sitio.
 ***
 
 ## articulo.scss
-Aquí se definen los estilos de los tipos de artículos del sitio.
+Aquí se definen los estilos de los tipos de artículo del sitio.
 
 ***
 
