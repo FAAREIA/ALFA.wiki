@@ -101,7 +101,7 @@ La estructura a respetar es: `.slideshow > .slides + .paginado.formas + button.a
 ***
 
 ## solapas.scss
-Aquí se define el estilo de las solapas, las dividen grupos de contenidos.
+Aquí se define el estilo de las solapas, las cuales dividen grupos de contenidos.
 
 Lo requerido para su funcionamiento es:
 * Incluir el archivo `solapas.js`.
