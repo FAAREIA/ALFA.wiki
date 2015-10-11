@@ -1,5 +1,15 @@
 Por defecto se incluyen los siguientes módulos:
 
+## animacion.scss
+Aquí se definen las animaciones del sitio.
+
+***
+
+## articulo.scss
+Aquí se definen los estilos de los tipos de artículos del sitio.
+
+***
+
 ## boton.scss
 Aquí se definen los estilos de los botones del sitio e inicialmente el botón `.cerrar`, el cual semánticamente se recomienda que sea `button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
 
@@ -42,7 +52,7 @@ Aquí se define el estilo de los legales, habitualmente ubicados al pie del siti
 ***
 
 ## lista.scss
-Aquí se definen los estilos de listados en el sitio.
+Aquí se definen los estilos de los listados en el sitio.
 
 ***
 
@@ -87,6 +97,20 @@ Aquí se definen los estilos de todos los bloques de redes sociales del sitio.
 Aquí se definen los estilos de un slideshow.
 
 La estructura a respetar es: `.slideshow > .slides + .paginado.formas + button.anterior[type="button"] + button.siguiente[type="button"]`
+
+***
+
+## solapas.scss
+Aquí se define el estilo de las solapas, las dividen grupos de contenidos.
+
+Lo requerido para su funcionamiento es:
+* Incluir el archivo `solapas.js`.
+* Una navegación con botones: `nav.solapas>ul>li>button[type="button"][data-solapa="ID-1"].activa{Solapa #1}`
+* Un contenedor con bloques de contenido agrupados en `section`: `.solapas>section[data-solapa="ID-1"].activa>h2.solo-lectura{Solapa #1}+p{Lorem ipsum...}`
+
+Tengan en cuenta que `.activa` solo va para la solapa inicialmente visible y que el `h2` puede ser otro `h#` dependiendo de la semántica que definieron.
+
+_En caso de requerir algo más complejo como agrupar y navegar entre imágenes deben bajar un plugin._
 
 ***
 
