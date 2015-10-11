@@ -106,7 +106,7 @@ Aquí se define el estilo de las solapas, las cuales dividen grupos de contenido
 Lo requerido para su funcionamiento es:
 * Incluir el archivo `solapas.js`.
 * Una navegación con botones: `nav.solapas>ul>li>button[type="button"][data-solapa="ID-1"].activa{Solapa #1}`
-* Un contenedor con bloques de contenido agrupados en `section`: `.solapas>section[data-solapa="ID-1"].activa>h2.solo-lectura{Solapa #1}+p{Lorem ipsum...}`
+* Un contenedor con bloques de contenido agrupados: `.solapas>section[data-solapa="ID-1"].activa>h2.solo-lectura{Solapa #1}+p{Lorem ipsum...}`
 
 Tengan en cuenta que `.activa` solo va para la solapa inicialmente visible y que el `h2` puede ser otro `h#` dependiendo de la semántica que definieron.
 
