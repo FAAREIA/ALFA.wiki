@@ -9,4 +9,4 @@ Código para hacer funcionar el `.campo.input-file`. [Ver módulo formulario.scs
 ***
 
 ## solapas.js
-Código para hacer funcionar las solapas. [Ver módulo formulario.scss](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modulos#solapasscss).
+Código para hacer funcionar las solapas. [Ver módulo solapas.scss](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modulos#solapasscss).
