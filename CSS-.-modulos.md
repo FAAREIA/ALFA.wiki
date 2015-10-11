@@ -108,9 +108,9 @@ Lo requerido para su funcionamiento es:
 * Una navegación con botones: `nav.solapas>ul>li>button[type="button"][data-solapa="ID-1"].activa{Solapa #1}`
 * Un contenedor con bloques de contenido agrupados: `.solapas>section[data-solapa="ID-1"].activa>h2.solo-lectura{Solapa #1}+p{Lorem ipsum...}`
 
-Tengan en cuenta que `.activa` solo va para la solapa inicialmente visible y que el `h2` puede ser otro `h#` dependiendo de la semántica que definieron.
+Tengan en cuenta que `.activa` solo va para la solapa inicialmente visible y que el `h2` puede ser otro `h#` dependiendo de la semántica.
 
-_En caso de requerir algo más complejo como agrupar y navegar entre imágenes deben bajar un plugin._
+_En caso de requerir algo más complejo deben bajar un plugin._
 
 ***
 
