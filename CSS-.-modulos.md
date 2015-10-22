@@ -130,11 +130,11 @@ Aquí se definen los estilos para las tablas.
 ***
 
 ## tooltip.scss
-Aquí se define el estilo de un tooltip simple.
+Aquí se define el estilo de un tooltip.
 * La estructura a respetar es: `.tooltip.superior[data-tooltip="Texto de ejemplo"]{Lorem ipsum}`.
 * Las clases para posicionar el tooltip son: `.superior`, `derecha`, `inferior` e `izquierda`.
 
-_En caso de necesitar algo más complejo, como un tooltip con foto, título y texto, deberán maquetarlo y estilizarlo._
+_En caso de necesitar algo más complejo como un tooltip con foto, título y texto, deberán maquetarlo y estilizarlo._
 
 ***
 
