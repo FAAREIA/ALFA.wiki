@@ -129,5 +129,16 @@ Aquí se definen los estilos para las tablas.
 
 ***
 
+## tooltip.scss
+Aquí se define el estilo de un tooltip simple.
+* La estructura a respetar es: `.tooltip.superior[data-tooltip="Texto de ejemplo"]{Lorem ipsum}`.
+* Las clases para posicionar el tooltip son: `.superior`, `derecha`, `inferior` e `izquierda`.
+
+_En caso de necesitar algo más complejo, como un tooltip con foto, título y texto, deberán maquetarlo y estilizarlo._
+
+***
+
 ## video.scss
-Aquí se definien los esilos para los videos y 2 clases: `.video-fondo` para poner de fondo un video y `.video-responsivo` para hacer responsivo un video 4:3 o 16:9.
+Aquí se definien los estilos para los videos mediante dos clases:
+* `.video-fondo` para poner de fondo un video
+* `.video-responsivo` para hacer responsivo un video 4:3 o 16:9.
