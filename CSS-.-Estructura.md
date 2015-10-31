@@ -1,6 +1,6 @@
 La estructura de los archivos CSS se divide en las siguientes carpetas.
 
-**Es importante destacar que las propiedades con el valor `0px` o `c("gris-0")`, estan pensadas para que se cambien.**
+**Es importante destacar que las propiedades con el valor `0px`, `c("negro")` y `c("blanco")`, estan pensadas para que las definan en base al diseño a seguir. Existen algunas propiedades definidas, como en el módulo de `mensaje.scss`, pero la idea es que también las cambien.**
 ## bibliotecas
 Aquí van los estilos correspondientes a las bibliotecas utilizadas.
 
