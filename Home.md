@@ -1,5 +1,3 @@
-ALFA is a CSS framework to use any kind of proyects.
-
 ## Details to consider
 
 * The CSS files are written in [SASS](http://sass-lang.com/documentation/).
