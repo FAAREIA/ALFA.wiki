@@ -1,25 +1,25 @@
-Archivos base para empezar cualquier tipo de proyecto.
+ALFA is a CSS framework to use any kind of proyects.
 
-## Detalles a tener en cuenta
+## Details to consider
 
-* El CSS esta desarrollado sobre [SASS](http://sass-lang.com/documentation/).
-* Los ejemplos de estructuras HTML estan ejemplificados para funcionar con [Emmet](http://emmet.io/).
-* El sistema de grillas funciona con `display: inline-block` lo cual requiere que el cierre de tag de las columnas esten pegados. Lo pueden cambiar a `float: left` facilmente si lo desean.
-* El logo y los íconos del proyecto estan pensados para su implementación en un sprite SVG, mediante `<use>` y `<symbol>`. La biblioteca [svg4everybody](https://github.com/jonathantneal/svg4everybody) debe utilizarse para hacerlo funcionar cross-browser.
-* En encabezado y footer del sitio estan planteados como `header#encabezado` y `footer#pie`.
-* En los módulos hay varios tipos de estructura predefinidas pero facilmente pueden ser alteradas.
-* No soporta ni soportará IE8.
+* The CSS files are written in [SASS](http://sass-lang.com/documentation/).
+* The examples for HTML codes are written in [Emmet](http://emmet.io/).
+* The grid system uses `display: inline-block`, it does not use `float: left`. It can be easily changed if you want to.
+* The logotype and icons are designed to be implemented in a SVG sprite, through `<use>` and `<symbol>` tags. The [svg4everybody](https://github.com/jonathantneal/svg4everybody) library must be used for SVG sprite to work crossbrowser.
+* The modules contains multiple types of predefined structures but they can be easily changed.
+* Will not support IE8.
 
-## Sistema de grilla con `display: inline-block`
-### Ejemplo de 3 columnas
-El cierre de tag de las columnas, va pegado a la próxima columna.
+## Grid system with `display: inline-block`
+##### Three columns example:
 
-`<div class="columnas">`
+`<div class="columns">`
 
-`<div class="col-m-4"></div`
+&nbsp;&nbsp;&nbsp;&nbsp;`<div class="col-m-4"></div`
 
-`><div class="col-m-4"></div`
+&nbsp;&nbsp;&nbsp;&nbsp;`><div class="col-m-4"></div`
 
-`><div class="col-m-4"></div>`
+&nbsp;&nbsp;&nbsp;&nbsp;`><div class="col-m-4"></div>`
 
 `</div>`
+
+_Note the alternative method for writing the closing tag in the newline._
