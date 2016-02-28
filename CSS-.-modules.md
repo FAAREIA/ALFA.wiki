@@ -1,5 +1,3 @@
-Por defecto se incluyen los siguientes módulos:
-
 ## animacion.scss
 Aquí se definen las animaciones del sitio.
 
