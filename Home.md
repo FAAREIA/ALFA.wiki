@@ -6,7 +6,7 @@ ALFA is a CSS framework to use any kind of proyects.
 * The examples for HTML codes are written in [Emmet](http://emmet.io/).
 * The grid system uses `display: inline-block`, it does not use `float: left`. It can be easily changed if you want to.
 * The logotype and icons are designed to be implemented in a SVG sprite, through `<use>` and `<symbol>` tags. The [svg4everybody](https://github.com/jonathantneal/svg4everybody) library must be used for SVG sprite to work crossbrowser.
-* The modules contains multiple types of predefined structures but they can be easily changed.
+* The [modules](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules) contains multiple types of predefined structures but they can be easily changed.
 * Will not support IE8.
 
 ## Grid system with `display: inline-block`
