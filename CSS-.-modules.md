@@ -1,142 +1,142 @@
-## animacion.scss
-Aquí se definen las animaciones del sitio.
+## animation.scss
+Site animations are defined here.
 
 ***
 
-## articulo.scss
-Aquí se definen los estilos de los tipos de artículo del sitio.
+## article.scss
+Article styles are defined here.
 
 ***
 
-## boton.scss
-Aquí se definen los estilos de los botones del sitio e inicialmente el botón `.cerrar`, el cual semánticamente se recomienda que sea `button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
+## button.scss
+Buttons styles are defined here and initially the `.close` button, which semantically must be `button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 
 ***
 
-## emergente.scss
-Aquí se define el estilo de un bloque emergente, como un formulario o una imagen.
+## modal.scss
+Modal style is defined here.
 
-Lo requerido para su funcionamiento es:
-* Incluir el archivo `constante.js`.
-* Un botón `button[type="button"][data-emergente="ID"]{Texto}`.
-* Un contenedor con la siguiente estructura: `.emergente[data-emergente="ID"]>div>p{Texto de ejemplo}+button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
+It requires:
+* `constant.js` file.
+* A button `button[type="button"][data-modal="ID"]{Text}`.
+* A container with the following semantic: `.modal[data-modal="ID"]>div>p{Example text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 
-_En caso de requerir algo más complejo como agrupar y navegar entre imágenes deben bajar un plugin._
-
-***
-
-## formulario.scss
-Aquí se definen los estilos de un formulario y lo siguiente:
-* Cada grupo de `label + input / select / textarea` va estar contenido dentro de un `div`.
-* Las descripciones van como `.descripcion`.
-* `.campo` simula un `input`.
-* Para poder estilizar un `input[type="file"]` deben incluir el archivo `input-file.js` y respetar la siguiente estructura `div>label{Subir archivo}+.campo.input-file[data-archivo="Seleccione un archivo..."]>input[type="file"]`
+_In case you require more functionalities, you must download a plugin or write your own code._
 
 ***
 
-## impresion.scss
-Aquí se definen los ajustes para una impresión.
+## form.scss
+Form styles are defined here and the code expects:
+* Each group of `label + input / select / textarea` will be within a `div` container.
+* Descriptions have a `.description`.
+* `.form-element` simulates an `input`.
+* For an `input[type="file"]` to be styled and work, you must include `input-file.js` file and respect the following semantic `div>label{Upload file}+.form-element.input-file[data-file="No file selected..."]>input[type="file"]`
 
 ***
 
-## isologotipo.scss
-Aquí se define el logo del sitio. La semántica correcta con o sin `a` es: `h1>a[href="/"]>(svg>use[xlink:href="img/constante.svg#logo"])+{ Documento}`
+## print.scss
+Print styles overrides are defined here.
 
 ***
 
-## legales.scss
-Aquí se define el estilo de los legales, habitualmente ubicados al pie del sitio con `small`.
+## logotype.scss
+Site logotype is defined here. It expects the following semantic, with or without `a`: `h1>a[href="/"]>(svg>use[xlink:href="img/constant.svg#logo"])+{ Document}`
 
 ***
 
-## lista.scss
-Aquí se definen los estilos de los listados en el sitio.
+## legals.scss
+Site legals styles are defined here. They expects to be within `#footer`.
 
 ***
 
-## mensaje.scss
-Aquí se definen los estilos de los mensajes.
-* `.alerta`, `.error` y `.satisfactorio` son para los distintos tipos de mensaje.
-* `.fixed` es para que el mensaje quede sobre el sitio.
-* La estructura a seguir es `.mensaje.error.fixed>p{Texto de ejemplo}+button[type="button"].cerrar>(svg>use[xlink:href="img/constante.svg#cruz"])+{ Cerrar}`
-* Para que el botón de cerrar funcione, deben incluir el archivo `constante.js`
+## list.scss
+Site lists styles are defined here.
+
+***
+
+## alert.scss
+Alerts styles are defined here.
+* `.error`, `.success` and `.warning` are for the different kind of alerts.
+* `.fixed` makes the alert to be over the site content.
+* The semantic to follow is: `.alert.error.fixed>p{Example text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
+* For the close button to work, you must include the `constant.js` file.
 
 ***
 
 ## nav.scss
-Aquí se definen los estilos de los distintos bloques de navegación, como el `nav` principal del sitio o el listado de links del footer.
+The different navigation blocks styles are defined here, like the main `nav` or the footer links list.
 
-Para hacer funcionar el menú responsivo es necesario:
-* Incluir el archivo `constante.js` el cual pone y saca `.abierta`
-* Un botón `button[type="button"].menu-responsivo>span{Abrir o cerrar menú}`
-* Respetar la semántica de la navegación principal: `nav>ul>li>a{Sección}*2`
-
-***
-
-## paginado.scss
-Aquí se definen los estilos de paginación. Por defecto se incluye una paginado de formas como en un slideshow y uno de números. La semántica a seguir se deduce del archivo.
+For the responsive menu to work, it needs:
+* `constant.js` file.
+* A button `button[type="button"].responsive-menu>span{Toggle navigation}`
+* Respect the main navigation semantic within `#header`: `nav>ul>li>a{Section}`
 
 ***
 
-## publicidad.scss
-Aquí se definen los estilos de las publicidades del sitio.
+## pagination.scss
+Pagination styles are defined here. By default includes a shape and a number pagination. The semantic to follow it's deduced from the file.
 
 ***
 
-## redes-sociales.scss
-Aquí se definen los estilos de todos los bloques de redes sociales del sitio.
+## advertising.scss
+Site advertisings styles are defined here.
 
-* La estructura a respetar es: `ul.redes-sociales>li.facebook>a[href="#"][target="_blank"]>(svg>use[xlink:href="img/constante.svg#iso-facebook"])+{ Facebook}`.
-* En el mapa se define la clase (key), de la cual también se desprende el fondo, y ancho del `svg` (valor). En caso de que haya un segundo bloque de redes sociales con otros tamaños, el loop inicial no va a servir excepto que modifiquen el mapa y el loop.
+***
+
+## social-media.scss
+Social media blocks styles are defined here.
+
+* Respect the following semantic: `ul.social-media>li.facebook>a[href="#"][target="_blank"]>(svg>use[xlink:href="img/constant.svg#iso-facebook"])+{ Facebook}`.
+* Within the SASS file you will see a map with `key: value`. The `key` name is used to define the class and get the background color. The `value` is used to define the svg width.
+* In case there is a second social media block with other sizes, the initial map must be modified as the loop.
 
 ***
 
 ## slideshow.scss
-Aquí se definen los estilos de un slideshow.
+Slideshow styles are defined here.
 
-La estructura a respetar es: `.slideshow > .slides + .paginado.formas + button.anterior[type="button"] + button.siguiente[type="button"]`
-
-***
-
-## solapas.scss
-Aquí se define el estilo de las solapas, las cuales dividen grupos de contenidos.
-
-Lo requerido para su funcionamiento es:
-* Incluir el archivo `solapas.js`.
-* Una navegación con botones: `nav.solapas>ul>li>button[type="button"][data-solapa="ID-1"].activa{Solapa #1}`
-* Un contenedor con bloques de contenido agrupados: `.solapas>section[data-solapa="ID-1"].activa>h2.solo-lectura{Solapa #1}+p{Lorem ipsum...}`
-
-Tengan en cuenta que `.activa` solo va para la solapa inicialmente visible y que el `h2` puede ser otro `h#` dependiendo de la semántica.
-
-_En caso de requerir algo más complejo deben bajar un plugin._
+The semantic to follow is: `.slideshow > .slides + .pagination.shape + button.previous[type="button"] + button.next[type="button"]`
 
 ***
 
-## solo-lectura.scss
-Clase a utilizar para elementos que semánticamente deben estar pero visualmente no.
+## tabs.scss
+Tabs styles are defined here.
+
+They require:
+* `tabs.js` file.
+* A navigation with buttons: `nav.tabs>ul>li>button[type="button"][data-tab="ID-1"].active{Tab #1}`
+* A container with grouped content: `.tabs>section[data-tab="ID-1"].active>h2.screen-read{Tab #1}+p{Lorem ipsum...}`
+* `.active` must be initially setted for the default tab to show.
+
+_In case you require more functionalities, you must download a plugin or write your own code._
+
+***
+
+## screen-read.scss
+Utility class to hide element without `display: none;` declaration.
 
 ***
 
 ## svg.scss
-Configuración óptima para un svg. También se define `.inline`.
+Optimal settings for an svg. `.inline` is also defined by default.
 
 ***
 		
-## tabla.scss
-Aquí se definen los estilos para las tablas.
+## table.scss
+Table styles are defined here.
 
 ***
 
 ## tooltip.scss
-Aquí se define el estilo de un tooltip.
-* La estructura a respetar es: `.tooltip.superior[data-tooltip="Texto de ejemplo"]{Lorem ipsum}`.
-* Las clases para posicionar el tooltip son: `.superior`, `derecha`, `inferior` e `izquierda`.
+Tooltip styles are defined here.
+* Respect the following semantic: `.tooltip.top[data-tooltip="Example text"]{Lorem ipsum}`.
+* The following classes are setted by default: `.top`, `right`, `bottom` e `left`.
 
-_En caso de necesitar algo más complejo como un tooltip con foto, título y texto, deberán maquetarlo y estilizarlo._
+_In case you require more functionalities, you must download a plugin or write your own code._
 
 ***
 
 ## video.scss
-Aquí se definien los estilos para los videos mediante dos clases:
-* `.video-fondo` para poner de fondo un video
-* `.video-responsivo` para hacer responsivo un video 4:3 o 16:9.
+Video styles are defined here. By default two classes are defined:
+* `.video-background` to make a video a background
+* `.video-responsive` to make a responsive video. By default two aspects ratio clases are defined: `ar-4:3` and `ar-16:9`.
