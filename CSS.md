@@ -10,9 +10,10 @@
 ---
 
 ### BEFORE YOU READ NOTE THAT...
+* The CSS files are written in [SASS](http://sass-lang.com/)
+* The examples for HTML codes are written in [Emmet](http://emmet.io/)
 * Every predefined style can be changed
 * Every value with `0px`, `c("black")` or `c("white")` is planned to be defined by you
-* The examples for HTML codes are written in [Emmet](http://emmet.io/)
 
 ---
 
