@@ -18,7 +18,5 @@ This file is an SVG sprite.
 ### favicon
 Site's favicon.
 
--
-
 **Crossbrowsing**
 * SVG file is almost unsupported. [Check](http://caniuse.com/#feat=link-icon-svg)
