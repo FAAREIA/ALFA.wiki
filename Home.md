@@ -49,17 +49,17 @@ It has multiple base files which will help you to start and the main idea is tha
 ---
 
 ### [css](CSS)
-Folder for the SASS files.
+Folder for the SASS files. [See more](CSS).
 
 ---
 
 ### [img](img)
-Folder for images.
+Folder for images. [See more](img).
 
 ---
 
 ### [js](js)
-Folder for javascripts.
+Folder for javascripts. [See more](js).
 
 ---
 
