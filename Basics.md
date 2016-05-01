@@ -1,5 +1,5 @@
 ### Details to consider
-* The CSS files are written in [SASS](http://sass-lang.com/documentation/)
+* The CSS files are written in [SASS](http://sass-lang.com/)
 * The examples for HTML codes are written in [Emmet](http://emmet.io/)
 * The grid system is like bootstrap's but it does not use `float`, it uses `display: inline-block`. You can easily change it if you want to, but note that there are multiple disadvantages
 * `display: inline-block` grid system requires the tag to be closed in a new line. This is only for the tags that are columns
