@@ -9,8 +9,8 @@
 
 ### libraries
 This folder is for all the libraries used on the site. By default you will find:
-* [jQuery library](http://jquery.com/download/)
-* [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library
+* [jQuery](http://jquery.com/download/)
+* [SVG for Everybody](https://github.com/jonathantneal/svg4everybody)
 
 ---
 
