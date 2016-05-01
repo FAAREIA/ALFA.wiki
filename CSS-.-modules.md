@@ -23,12 +23,12 @@
 
 ---
 
-### advertising.scss
+### [advertising.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/advertising.scss)
 The styles for the different kind of advertisings are defined here.
 
 ---
 
-### alert.scss
+### [alert.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/alert.scss)
 Site's alerts are defined here.
 * `.error`, `.success` and `.warning` are for the different kind of alerts
 * `.fixed` makes the alert to be over the site content
@@ -37,23 +37,23 @@ Site's alerts are defined here.
 
 ---
 
-### animation.scss
+### [animation.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/animation.scss)
 Site's animations are defined here.
 
 ---
 
-### article.scss
+### [article.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/article.scss)
 The styles for the different type of articles are defined here.
 
 ---
 
-### button.scss
+### [button.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/button.scss)
 Site's buttons are defined here.
 * The `.close` button is predefined and it's structure must be `button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 
 ---
 
-### form.scss
+### [form.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/form.scss)
 Form's styles are defined here.
 * The code expects that every group of `label + input`, `label + select` and `label + textarea` is within a `div` container
 * Input's description have a predefined class: `.description`
@@ -62,23 +62,23 @@ Form's styles are defined here.
 
 ---
 
-### legals.scss
+### [legals.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/legals.scss)
 Site's legal styles are defined here. Code expects it to be within a `#footer`.
 
 ---
 
-### list.scss
+### [list.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/list.scss)
 The styles for the different type of lists are defined here.
 
 ---
 
-### logotype.scss
+### [logotype.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/logotype.scss)
 Site's logotype is defined here.
 * The `index.html` file has the example for the expected structure
 
 ---
 
-### modal.scss
+### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
 Site's modal is defined here.
 * Modal's structure must be: `.modal[data-modal="ID"]>div>p{Example text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 * To call the modal you must make a button with the following structure: `button[type="button"][data-modal="ID"]{Example text}`
@@ -87,7 +87,7 @@ _In case you require more functionalities, you will need to write your own code 
 
 ---
 
-### nav.scss
+### [nav.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/nav.scss)
 The different navigation blocks styles are defined here, like the main `nav` or the footer links list.
 For the responsive menu to work, it needs:
 * A button `button[type="button"].responsive-menu>span{Toggle navigation}`
@@ -96,30 +96,30 @@ For the responsive menu to work, it needs:
 
 ---
 
-### pagination.scss
+### [pagination.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/pagination.scss)
 The styles for the different type of paginations are defined here.
 * By default it includes a shape and a number pagination
 * The structure to follow it's deduced from the file
 
 ---
 
-### print.scss
+### [print.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/print.scss)
 The styles for the printing are defined here.
 
 ---
 
-### screen-read.scss
+### [screen-read.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/screen-read.scss)
 Utility class to hide an element without `display: none;` declaration.
 
 ---
 
-### slideshow.scss
+### [slideshow.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/slideshow.scss)
 The styles for the different type of slideshows are defined here.
 * Some styles are predefined and the structure to follow is: `.slideshow>.slides+.pagination.shape+button.previous[type="button"]+button.next[type="button"]`
 
 ---
 
-### social-media.scss
+### [social-media.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/social-media.scss)
 The styles for the different type of social media blocks are defined here.
 * The code expects the following structure: `ul.social-media>li.facebook>a[href="#"][target="_blank"]>(svg>use[xlink:href="img/constant.svg#iso-facebook"])+{ Facebook}`
 * Within the file you will see a map with `key: value`. The `key` name is used to define the class and get the background color. The `value` is used to define the svg width
@@ -127,18 +127,18 @@ The styles for the different type of social media blocks are defined here.
 
 ---
 
-### svg.scss
+### [svg.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/svg.scss)
 Optimal settings for an `svg`.
 * The `.inline` class is predefined
 
 ---
 
-### table.scss
+### [table.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/table.scss)
 The styles for the different kind of tables are defined here.
 
 ---
 
-### tabs.scss
+### [tabs.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tabs.scss)
 Site's tabs are defined here.
 For them to work, they need:
 * Buttons with the following structure: `nav.tabs>ul>(li>button[type="button"][data-tab="ID-1"].active{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
@@ -149,7 +149,7 @@ _In case you require more functionalities, you will need to write your own code 
 
 ---
 
-### tooltip.scss
+### [tooltip.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tooltip.scss)
 Site's tooltips are defined here.
 * The code expects the following structure: `.tooltip.top[data-tooltip="Example text"]{Lorem ipsum}`
 * The following classes are setted by default: `.top`, `.right`, `.bottom` and `.left`
@@ -157,7 +157,7 @@ _In case you require more functionalities, you will need to write your own code 
 
 ---
 
-### video.scss
+### [video.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/video.scss)
 The styles for a video are defined here.
 * To put a video as a background you have the predefined class `.video-background` which must be the container of the `video`
 * To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `video` or `iframe`. Also there are two predefined classes for aspect ratio: `.ar-4:3` and `.ar-16:9`
