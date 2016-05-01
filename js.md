@@ -1,12 +1,30 @@
-## constante.js
-Aquí van los códigos que deben ir en todas las pantallas del sitio. Estan incluidos los códigos para inicializar la biblioteca [svg4everybody](https://github.com/jonathantneal/svg4everybody), los del menú responsivo, los mensajes y los emergentes.
+### Index
+* [constant.js](#constantjs)
+* [google-analytics.js](#google-analyticsjs)
+* [input-file.js](#input-filejs)
+* [tabs.js](#tabsjs)
 
-***
+---
 
-## input-file.js
-Código para hacer funcionar el `.campo.input-file`. [Ver módulo formulario.scss](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modulos#formularioscss).
+### [constant.js](https://github.com/FAAREIA/ALFA/blob/master/js/constant.js)
+This file is for the code that is used in every page of the site.
+By default it has:
+* The code to launch [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library
+* The code for the responsive navigation
+* The code for the close button of the alerts
+* The code to open and close modals
 
-***
+---
 
-## solapas.js
-Código para hacer funcionar las solapas. [Ver módulo solapas.scss](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modulos#solapasscss).
+### [google-analytics.js](https://github.com/FAAREIA/ALFA/blob/master/js/google-analytics.js)
+File for the Google Analytics code.
+
+---
+
+### [input-file.js](https://github.com/FAAREIA/ALFA/blob/master/js/input-file.js)
+File to make work an styled `input[type="file"]`. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#formscss)
+
+---
+
+### [tabs.js](https://github.com/FAAREIA/ALFA/blob/master/js/tabs.js)
+Code for the tabs.
