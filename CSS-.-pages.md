@@ -1,1 +1,1 @@
-Here you can have only one SASS file per page or you can create multiple SASS files per page which will give you more flexibility on updates or changes.
+Here you can have only one SASS file per page or you can create multiple SASS files per page which will give you more flexibility on updates, changes or even reading.
