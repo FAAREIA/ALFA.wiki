@@ -5,7 +5,7 @@
 * `display: inline-block` grid system requires the tag to be closed in a new line. This is only for the tags that are columns
 * Icons and logos are designed to be implemented in an SVG sprite through `<use>` and `<symbol>` tags
 * [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library must be included for the SVG sprite to work crossbrowser
-* The [modules](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules) contains multiple types of predefined structures but they can be easily changed.
+* The [CSS modules](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules) have multiple types of predefined styles and structures but they can be easily changed.
 * Will not support IE8.
 
 ### `display: inline-block` grid system example:
