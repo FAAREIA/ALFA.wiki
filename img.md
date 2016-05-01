@@ -11,7 +11,7 @@ This file is an SVG sprite.
 
 **Crossbrowsing**
 * [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library must be included for the sprite to work
-* Any vector with any type of gradient can't be within `constant.svg`, they must be on their own.
+* Any vector with any type of gradient can't be within `constant.svg`, they must be on their own
 
 ---
 
