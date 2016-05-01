@@ -1,8 +1,16 @@
 ### Index
+* [libraries](#libraries)
 * [constant.js](#constantjs)
 * [google-analytics.js](#google-analyticsjs)
 * [input-file.js](#input-filejs)
 * [tabs.js](#tabsjs)
+
+---
+
+### libraries
+This folder is for all the libraries used on the site. By default you will find:
+* [jQuery library](http://jquery.com/download/)
+* [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library
 
 ---
 
