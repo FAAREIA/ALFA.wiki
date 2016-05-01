@@ -25,21 +25,21 @@ Site's fonts are defined here.
 
 **Example for `$local-font`**
 
-`"header"				:	"OpenSans",`
+`"header" : "OpenSans",`
 
-`"header-style"			:	italic			normal		normal,`
+`"header-style" : italic normal normal,`
 
-`"header-variant"		:	"LightItalic"	"Regular"	"Bold",`
+`"header-variant" : "LightItalic" "Regular" "Bold",`
 
-`"header-weight"			:	300				400			700,`
+`"header-weight" : 300 400 700,`
 
-`"text"					:	null,`
+`"text" : null,`
 
-`"text-style"			:	null,`
+`"text-style" : null,`
 
-`"text-variant"			:	null,`
+`"text-variant" : null,`
 
-`"text-weight"			:	null`
+`"text-weight" : null`
 
 _Please read the SASS file for better understanding._
 
@@ -72,9 +72,27 @@ Site's layout is defined here.
 * `display: inline-block` grid system requires the tag to be closed in a new line. This is only for the tags that are columns.
 * `.column` centers the tag and establishes its width to the site's full width.
 * `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter.
-`<div class="col-m-6"></div
 
-><div class="col-m-6"></div>`
+-
+
+**Example for the `display: inline-block` grid system**
+`<div class="col-m-6"></div`
+
+`><div class="col-m-6"></div>`
+
+-
+
+**Example for `.columns`**
+`<div class="columns">`
+
+`  <div class="col-m-4"></div>`
+
+`  ><div class="col-m-2"></div>`
+
+`  ><div class="col-m-6"></div>`
+
+`</div>`
+
 _Please read the SASS file for better understanding._
 
 ---
