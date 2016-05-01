@@ -11,12 +11,12 @@
 
 ---
 
-### colors.scss
+### colors.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/colors.scss)
 Site's colors are defined here.
 
 ---
 
-### fonts.scss
+### fonts.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/fonts.scss)
 Site's fonts are defined here.
 * `$font-family` map defines the fonts that will be used on the site
 * `$local-font` map is used to generate all the `@font-face` declarations. This map must be only used if you load your fonts locally.
@@ -45,7 +45,7 @@ _Please read the SASS file for better understanding._
 
 ---
 
-### functions.scss
+### functions.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/functions.scss)
 SASS's functions are defined here.
 * `bdrs()` loads a value from `$border-radius` map
 * `c()` loads a value from `$color` map
@@ -60,14 +60,14 @@ _Please read the SASS file for better understanding._
 
 ---
 
-### grid.scss
+### grid.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/grid.scss)
 Site's grid and media queries are defined here.
 * Base grid is predefined
 * Base media queries widths and gutters are predefined
 
 ---
 
-### layout.scss
+### layout.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/layout.scss)
 Site's layout is defined here.
 * The grid system is like bootstrap's but it does not use `float`, it uses `display: inline-block`. You can easily change it if you want to, but note that there are multiple disadvantages
 * `display: inline-block` grid system requires the tag to be closed in a new line. This is only for the tags that are columns.
@@ -100,7 +100,7 @@ _Please read the SASS file for better understanding._
 
 ---
 
-### mixins.scss
+### mixins.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/mixins.scss)
 Site's mixins are defined here.
 * There are two predefined mixins, one for `background` and the other one for `background-image`
 
@@ -108,19 +108,19 @@ _Please read the SASS file for better understanding._
 
 ---
 
-### reset.scss
+### reset.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/reset.scss)
 File to reset default styles from browsers.
 
 ---
 
-### semantic.scss
+### semantic.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/semantic.scss)
 Predefined base styles for headings, paragraphs, etc.
 
 _Please read the SASS file for better understanding._
 
 ---
 
-### variables.scss
+### variables.scss [check file](https://github.com/FAAREIA/ALFA/blob/master/css/core/variables.scss)
 SASS's variables are defined here.
 There are four predefined maps:
 * `$border-radius`
