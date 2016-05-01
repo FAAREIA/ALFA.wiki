@@ -1,0 +1,58 @@
+### Index
+* [core](core)
+* [libraries](libraries)
+* [modules](modules)
+* [pages](pages)
+* [beta.scss](beta.scss)
+* [SASS - Compressed.bat](SASS-Compressedbat)
+* [SASS - Watch.bat](SASS-Watchbat)
+
+---
+
+### BEFORE YOU READ NOTE THAT...
+* Every predefined style can be changed
+* Every value with `0px`, `c("black")` or `c("white")` is planned to be defined by you
+* The examples for HTML codes are written in [Emmet](http://emmet.io/)
+
+---
+
+### [core](CSS-.-core)
+Here you will find the real base files.
+
+---
+
+### libraries
+This folder is for any library that requires its own CSS. The idea is to place the original file here and to modify what you need in another file placed as a module or within a page SASS file.
+
+---
+
+### [modules](CSS-.-modules)
+Every module is a reusable CSS block.
+If a piece of CSS is used in more than one page, a module must be created for it.
+
+---
+
+### [pages](https://github.com/FAAREIA/ALFA/tree/master/css/pages/)
+Here you will define the styles for every site's page.
+Modules will define you almost everything, but here you will define unique page's blocks or redefined some declarations of a module.
+
+---
+
+### [beta.scss](https://github.com/FAAREIA/ALFA/blob/master/css/beta.scss)
+Base file to compile all the SASS files.
+Here you will find:
+* ALFA version
+* SASS version
+* A place where to version your CSS file
+* A declaration for the SASS imports
+* A place where to write you "express CSS code"
+
+---
+
+### [SASS - Compressed.bat](https://github.com/FAAREIA/ALFA/blob/master/css/SASS - Compressed.bat)
+Generates a minified CSS in Windows users.
+
+---
+
+### [SASS - Watch.bat](https://github.com/FAAREIA/ALFA/blob/master/css/SASS - Watch.bat)
+Watch the SASS files and update the CSS in Windows users.
