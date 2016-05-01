@@ -1,6 +1,6 @@
 ### Index
 * [Introduction](#introduction)
-* [Grid system](#gridsystem)
+* [Grid system](#grid-system)
 * [.htaccess](#htaccess)
 * [index.html](#indexhtml)
 * [robots.txt](#robotstxt)
