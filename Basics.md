@@ -8,6 +8,8 @@
 * The [CSS modules](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules) have multiple types of predefined styles and structures but they can be easily changed.
 * Will not support IE8.
 
+-
+
 ### `display: inline-block` grid system example:
 
 `<div class="columns">`
