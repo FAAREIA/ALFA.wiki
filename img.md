@@ -5,7 +5,7 @@
 ---
 
 ### [constant.svg](https://github.com/FAAREIA/ALFA/blob/master/img/constant.svg?short_path=901326b)
-This file is an SVG sprite.
+This file is an [SVG sprite](https://css-tricks.com/svg-symbol-good-choice-icons/).
 * Every icon or logo must be a `<symbol>`
 * There are some predefined icons and logos like Android, Apple, Facebook, Twitter, etc
 
