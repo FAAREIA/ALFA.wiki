@@ -1,4 +1,4 @@
-## CSS modules
+### Index
 * [advertising.scss](#advertisingscss)
 * [alert.scss](#alertscss)
 * [animation.scss](#animationscss)
