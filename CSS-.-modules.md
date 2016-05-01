@@ -33,7 +33,7 @@ Site's alerts are defined here.
 * `.error`, `.success` and `.warning` are for the different kind of alerts
 * `.fixed` makes the alert to be over the site content
 * The structure must be: `.alert.error.fixed>p{Example text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
-* You must include the `constant.js` file for the close button to work
+* You must include the [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file for the close button to work
 
 ---
 
@@ -58,7 +58,7 @@ Form's styles are defined here.
 * The code expects that every group of `label + input`, `label + select` and `label + textarea` is within a `div` container
 * Input's description have a predefined class: `.description`
 * `.form-element` simulates an `input`
-* For an `input[type="file"]` be styled and work, you must include `input-file.js` file and respect the following structure `div>label{Upload file}+.form-element.input-file[data-file="No file selected..."]>input[type="file"]`
+* For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `div>label{Upload file}+.form-element.input-file[data-file="No file selected..."]>input[type="file"]`
 
 ---
 
@@ -82,7 +82,7 @@ Site's logotype is defined here.
 Site's modal is defined here.
 * Modal's structure must be: `.modal[data-modal="ID"]>div>p{Example text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 * To call the modal you must make a button with the following structure: `button[type="button"][data-modal="ID"]{Example text}`
-* You must include `constant.js` file to make it work
+* You must include [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make it work
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
 ---
@@ -91,7 +91,7 @@ _In case you require more functionalities, you will need to write your own code 
 The different navigation blocks styles are defined here, like the main `nav` or the footer links list.
 For the responsive menu to work, it needs:
 * A button `button[type="button"].responsive-menu>span{Toggle navigation}`
-* `constant.js` file
+* [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file
 * Respect the main navigation structure within `#header`: `nav>ul>li>a{Section}`
 
 ---
@@ -143,7 +143,7 @@ Site's tabs are defined here.
 For them to work, they need:
 * Buttons with the following structure: `nav.tabs>ul>(li>button[type="button"][data-tab="ID-1"].active{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
 * Grouped content with the following structure: `.tabs>(section[data-tab="ID-1"].active>h2.screen-read{Tab #1}+p{Lorem ipsum...})+section[data-tab="ID-2"]>h2.screen-read{Tab #2}+p{Lorem ipsum...}`
-* `tabs.js` file
+* [tabs.js](https://github.com/FAAREIA/ALFA/wiki/js#tabsjs) file
 * `.active` must be initially setted to show the default tab
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
