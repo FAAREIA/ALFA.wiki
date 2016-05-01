@@ -27,4 +27,4 @@ File to make work an styled `input[type="file"]`. [Check CSS module](https://git
 ---
 
 ### [tabs.js](https://github.com/FAAREIA/ALFA/blob/master/js/tabs.js)
-Code for the tabs.
+Code for the tabs. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#tabsscss)
