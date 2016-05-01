@@ -1,3 +1,9 @@
+### Index
+* [constant.svg](#constantsvg)
+* [favicon](#favicon)
+
+---
+
 ### [constant.svg](https://github.com/FAAREIA/ALFA/blob/master/img/constant.svg?short_path=901326b)
 This file is an SVG sprite.
 * Every icon or logo must be a `<symbol>`
@@ -11,7 +17,7 @@ This file is an SVG sprite.
 
 ---
 
-### favicon.png / favicon.svg
+### favicon
 Site's favicon.
 
 -
