@@ -1,6 +1,9 @@
 ### Index
 * [Introduction](#introduction)
 * [Grid system](#grid-system)
+* [css](#css)
+* [img](#img)
+* [js](#js)
 * [.htaccess](#htaccess)
 * [index.html](#indexhtml)
 * [robots.txt](#robotstxt)
@@ -9,7 +12,9 @@
 ---
 
 ### Introduction
-ALFA is a CSS framework for any kind of proyect. It has multiple base files which will help you to start.
+**ALFA is a CSS framework for any kind of proyect**.
+
+It has multiple base files which will help you to start and the main idea is that YOU style your site so there are very little predefined styles and structures.
 
 ---
 
@@ -43,6 +48,21 @@ ALFA is a CSS framework for any kind of proyect. It has multiple base files whic
 
 ---
 
+### [css](CSS)
+Folder for the SASS files.
+
+---
+
+### [img](img)
+Folder for images.
+
+---
+
+### [js](js)
+Folder for javascripts.
+
+---
+
 ### [.htaccess](https://github.com/FAAREIA/ALFA/blob/master/.htaccess)
 Basic `.htaccess` file. By default it includes a commented redirection code.
 
@@ -50,6 +70,11 @@ Basic `.htaccess` file. By default it includes a commented redirection code.
 
 ### [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html)
 Basic html file. Here you will see the main structure of a page.
+You will have to:
+* Complete the empty values
+* Choose between a `.png` or `.svg` favicon
+* Check which `.js` file you need in that page
+* Change some values as the page title, brand name and sections names
 
 ---
 
