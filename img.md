@@ -1,10 +1,20 @@
-## constante.svg
-Aquí van todos los íconos e imágenes vectoriales que posea el sitio.
-* La implementación del sprite de SVG esta dada por `<use>` y `<symbol>`.
-* La biblioteca [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) debe ser incluida para que se renderizen los vectores del sprite.
-* Los vectores con degradé no pueden estar en `constante.svg` y deben ser un archivo `svg` propio, ya que aún hoy en día hay navegadores que no llaman al degradé desde el sprite.
+### [constant.svg](https://github.com/FAAREIA/ALFA/blob/master/img/constant.svg?short_path=901326b)
+This file is an SVG sprite.
+* Every icon or logo must be a `<symbol>`
+* There are some predefined icons and logos like Android, Apple, Facebook, Twitter, etc
 
-***
+-
 
-## favicon.svg
-Si bien hoy en día casi ningun navegador lo soporta, los que si lo hacen deberían aprovecharlo.
+**Crossbrowsing**
+* [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library must be included for the sprite to work
+* Vector with any type of gradient can't be within `constant.svg`, they must be on their own.
+
+---
+
+### favicon.png / favicon.svg
+Site's favicon.
+
+-
+
+**Crossbrowsing**
+* SVG file is almost unsupported. [Check](http://caniuse.com/#feat=link-icon-svg)
