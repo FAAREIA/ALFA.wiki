@@ -23,7 +23,7 @@ Site's fonts are defined here.
 
 -
 
-**Example for `$local-font`**
+**Example for `$local-font` based in a Google Font family**
 
 `"header" : "OpenSans",`
 
@@ -55,6 +55,7 @@ SASS's functions are defined here.
 * `trsdu()` loads a value from `$transition-duration` map
 * `w()` calculates the width in percentage of X colmuns. The width unit can be switched to pixels if you declare `"px"` as a second argument.
 * `z()` loads a value from `$z-index` map
+
 _Please read the SASS file for better understanding._
 
 ---
@@ -76,6 +77,7 @@ Site's layout is defined here.
 -
 
 **Example for the `display: inline-block` grid system**
+
 `<div class="col-m-6"></div`
 
 `><div class="col-m-6"></div>`
@@ -83,13 +85,14 @@ Site's layout is defined here.
 -
 
 **Example for `.columns`**
+
 `<div class="columns">`
 
-`  <div class="col-m-4"></div>`
+`<div class="col-m-4"></div>`
 
-`  ><div class="col-m-2"></div>`
+`><div class="col-m-2"></div>`
 
-`  ><div class="col-m-6"></div>`
+`><div class="col-m-6"></div>`
 
 `</div>`
 
@@ -100,6 +103,7 @@ _Please read the SASS file for better understanding._
 ### mixins.scss
 Site's mixins are defined here.
 * There are two predefined mixins, one for `background` and the other one for `background-image`
+
 _Please read the SASS file for better understanding._
 
 ---
@@ -111,6 +115,7 @@ File to reset default styles from browsers.
 
 ### semantic.scss
 Predefined base styles for headings, paragraphs, etc.
+
 _Please read the SASS file for better understanding._
 
 ---
