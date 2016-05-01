@@ -83,6 +83,7 @@ Site's modal is defined here.
 * Modal's structure must be: `.modal[data-modal="ID"]>div>p{Example text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 * To call the modal you must make a button with the following structure: `button[type="button"][data-modal="ID"]{Example text}`
 * You must include [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make it work
+
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
 ---
@@ -145,6 +146,7 @@ For them to work, they need:
 * Grouped content with the following structure: `.tabs>(section[data-tab="ID-1"].active>h2.screen-read{Tab #1}+p{Lorem ipsum...})+section[data-tab="ID-2"]>h2.screen-read{Tab #2}+p{Lorem ipsum...}`
 * [tabs.js](https://github.com/FAAREIA/ALFA/wiki/js#tabsjs) file
 * `.active` must be initially setted to show the default tab
+
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
 ---
@@ -153,6 +155,7 @@ _In case you require more functionalities, you will need to write your own code 
 Site's tooltips are defined here.
 * The code expects the following structure: `.tooltip.top[data-tooltip="Example text"]{Lorem ipsum}`
 * The following classes are setted by default: `.top`, `.right`, `.bottom` and `.left`
+
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
 ---
