@@ -88,9 +88,9 @@ Site's layout is defined here.
 
 `<div class="columns">`
 
-`<div class="col-m-4"></div>`
+`<div class="col-m-4"></div`
 
-`><div class="col-m-2"></div>`
+`><div class="col-m-2"></div`
 
 `><div class="col-m-6"></div>`
 
