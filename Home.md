@@ -71,12 +71,10 @@ Basic `.htaccess` file. By default it includes a commented redirection code.
 ---
 
 ### [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html)
-Basic html file. Here you will see the main structure of a page.
-You will have to:
-* Complete the empty values
+Basic html file to create the page you need. Here you will see the main structure of a page but you must complete it and even delete what you don't need. For example you will have to:
 * Choose between a `.png` or `.svg` favicon
-* Check which `.js` file you need in that page
-* Change some values as the page title, brand name and sections names
+* Check which `.js` file you need in the page you are creating
+* Delete or complete OpenGraph meta tags
 
 ---
 
