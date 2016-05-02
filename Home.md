@@ -16,6 +16,8 @@
 
 It has multiple base files which will help you to start and the main idea is that YOU style your site so there are very little predefined styles and structures.
 
+It is very important that you read the whole documentation so you know all the files that makes ALFA.
+
 ---
 
 ### Grid system
@@ -49,17 +51,17 @@ It has multiple base files which will help you to start and the main idea is tha
 ---
 
 ### [css](CSS)
-Folder for the SASS files. [See more](CSS).
+Folder for the SASS files. [Read more](CSS).
 
 ---
 
 ### [img](img)
-Folder for images. [See more](img).
+Folder for images. [Read more](img).
 
 ---
 
 ### [js](js)
-Folder for javascripts. [See more](js).
+Folder for javascripts. [Read more](js).
 
 ---
 
