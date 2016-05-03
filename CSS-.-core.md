@@ -12,7 +12,7 @@
 ---
 
 ### [colors.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/colors.scss)
-Site's colors are defined here.
+Site's colors are defined here. Also there are some predefined extras that will help you.
 
 ---
 
@@ -47,14 +47,14 @@ _Please read the SASS file for better understanding._
 
 ### [functions.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/functions.scss)
 SASS's functions are defined here.
-* `bdrs()` loads a value from `$border-radius` map
-* `c()` loads a value from `$color` map
-* `ff()` loads a value from `$font-family` map
-* `grid()` loads a value from `$grid` map
+* `bdrs()` loads a value from `$border-radius` map defined in [variables.scss](#variablesscss)
+* `c()` loads a value from `$color` map defined in [colors.scss](#colorsscss)
+* `ff()` loads a value from `$font-family` map  defined in [fonts.scss](#fontsscss)
+* `grid()` loads a value from `$grid` map  defined in [grid.scss](#gridscss)
 * `map()` is a helper function
-* `trsdu()` loads a value from `$transition-duration` map
+* `trsdu()` loads a value from `$transition-duration` map defined in [variables.scss](#variablesscss)
 * `w()` calculates the width in percentage of X colmuns. The width unit can be switched to pixels if you declare `"px"` as a second argument
-* `z()` loads a value from `$z-index` map
+* `z()` loads a value from `$z-index` map defined in [variables.scss](#variablesscss)
 
 _Please read the SASS file for better understanding._
 
