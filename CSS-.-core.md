@@ -27,9 +27,9 @@ Site's fonts are defined here.
 
 `"header" : "OpenSans",`
 
-`"header-style" : italic normal normal,`
+`"header-style" : "italic" "normal" "normal",`
 
-`"header-variant" : LightItalic Regular Bold,`
+`"header-variant" : "LightItalic" "Regular" "Bold",`
 
 `"header-weight" : 300 400 700,`
 
