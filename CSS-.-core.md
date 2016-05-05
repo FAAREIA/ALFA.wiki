@@ -12,7 +12,13 @@
 ---
 
 ### [colors.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/colors.scss)
-Site's colors are defined here. Also there are some predefined extras that will help you.
+All colors are defined here.
+There are some predefined keys in the map:
+* Site´s primary and secondary color
+* Header, text and link colors
+* Alerts colors
+* Gray scale colors
+* Brands colors
 
 ---
 
