@@ -154,7 +154,7 @@ _In case you require more functionalities, you will need to write your own code 
 ### [tooltip.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tooltip.scss)
 Site's tooltips are defined here.
 * The code expects the following structure: `.tooltip.top[data-tooltip="Example text"]{Lorem ipsum}`
-* The following classes are setted by default: `.top`, `.right`, `.bottom` and `.left`
+* The following classes are predefined: `.top`, `.right`, `.bottom`, `.left` and `.large`
 
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
@@ -163,4 +163,4 @@ _In case you require more functionalities, you will need to write your own code 
 ### [video.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/video.scss)
 The styles for a video are defined here.
 * To put a video as a background you have the predefined class `.video-background` which must be the container of the `video`
-* To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `video` or `iframe`. Also there are two predefined classes for aspect ratio: `.ar-4:3` and `.ar-16:9`
+* To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `video` or `iframe`. Also there are two predefined classes for aspect ratio: `.ar-4-3` and `.ar-16-9`
