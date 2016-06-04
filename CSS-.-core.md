@@ -25,6 +25,7 @@ There are some predefined keys in the map:
 ### [fonts.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/fonts.scss)
 Site's fonts are defined here.
 * `$font-family` map defines the fonts that will be used on the site
+* `$html-font-size` variable defines the font-size for the `html` tag which is the base for the rem unit
 * `$local-font` map is used to generate all the `@font-face` declarations. This map must be only used if you load your fonts locally
 
 -
@@ -58,6 +59,7 @@ SASS's functions are defined here.
 * `ff()` loads a value from `$font-family` map  defined in [fonts.scss](#fontsscss)
 * `grid()` loads a value from `$grid` map  defined in [grid.scss](#gridscss)
 * `map()` is a helper function
+* `rem()` convert from px to rem. Variable must be unitless
 * `trsdu()` loads a value from `$transition-duration` map defined in [variables.scss](#variablesscss)
 * `w()` calculates the width in percentage of X colmuns. The width unit can be switched to pixels if you declare `"px"` as a second argument
 * `z()` loads a value from `$z-index` map defined in [variables.scss](#variablesscss)
