@@ -12,13 +12,13 @@
 * [nav.scss](#navscss)
 * [pagination.scss](#paginationscss)
 * [print.scss](#printscss)
-* [screen-read.scss](#screen-readscss)
 * [slideshow.scss](#slideshowscss)
 * [social-media.scss](#social-mediascss)
 * [svg.scss](#svgscss)
 * [table.scss](#tablescss)
 * [tabs.scss](#tabsscss)
 * [tooltip.scss](#tooltipscss)
+* [utilities.scss](#utilitiesscss)
 * [video.scss](#videoscss)
 
 ---
@@ -109,11 +109,6 @@ The styles for the printing are defined here.
 
 ---
 
-### [screen-read.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/screen-read.scss)
-Utility class to hide an element without `display: none;` declaration.
-
----
-
 ### [slideshow.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/slideshow.scss)
 The styles for the different type of slideshows are defined here.
 * Some styles are predefined and the structure to follow is: `.slideshow>.slides+.pagination.shape+button.previous[type="button"]+button.next[type="button"]`
@@ -160,7 +155,13 @@ _In case you require more functionalities, you will need to write your own code 
 
 ---
 
+### [utilities.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/screen-read.scss)
+Utility classes are defined here.
+* The `.hide` class is predefined
+
+---
+
 ### [video.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/video.scss)
 The styles for a video are defined here.
 * To put a video as a background you have the predefined class `.video-background` which must be the container of the `video`
-* To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `video` or `iframe`. Also there are two predefined classes for aspect ratio: `.ar-4-3` and `.ar-16-9`
+* To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `video` or `iframe`. Also there are three predefined classes for aspect ratio: `.ar-4-3`, `.ar-16-9` and `.ar-21-9`
