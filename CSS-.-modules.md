@@ -9,7 +9,7 @@
 * [list.scss](#listscss)
 * [logotype.scss](#logotypescss)
 * [modal.scss](#modalscss)
-* [nav.scss](#navscss)
+* [navigation.scss](#navigationscss)
 * [pagination.scss](#paginationscss)
 * [print.scss](#printscss)
 * [slideshow.scss](#slideshowscss)
@@ -88,7 +88,7 @@ _In case you require more functionalities, you will need to write your own code 
 
 ---
 
-### [nav.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/nav.scss)
+### [navigation.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/navigation.scss)
 The different navigation blocks styles are defined here, like the main `nav` or the footer links list.
 For the responsive menu to work, it needs:
 * A button `button[type="button"].responsive-menu>span{Toggle navigation}`
@@ -155,7 +155,7 @@ _In case you require more functionalities, you will need to write your own code 
 
 ---
 
-### [utilities.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/screen-read.scss)
+### [utilities.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/utilities.scss)
 Utility classes are defined here.
 * The `.hide` class is predefined
 
