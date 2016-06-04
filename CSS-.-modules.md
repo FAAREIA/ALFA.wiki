@@ -32,7 +32,7 @@ The styles for the different kind of advertisings are defined here.
 Site's alerts are defined here.
 * `.error`, `.success` and `.warning` are for the different kind of alerts
 * `.fixed` makes the alert to be over the site content
-* The structure must be: `.alert.error.fixed>p{Example of alert text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
+* The structure must be: `.alert.error.fixed>p{Example of alert text}+button[type="button" aria-label="Close"].close>(svg>use[xlink:href="img/constant.svg#cross"])`
 * You must include the [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file for the close button to work
 
 ---
@@ -49,7 +49,7 @@ The styles for the different type of articles are defined here.
 
 ### [button.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/button.scss)
 Site's buttons are defined here.
-* The `.close` button is predefined and it's structure must be `button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
+* The `.close` button is predefined and it's structure must be `button[type="button" aria-label="Close"].close>(svg>use[xlink:href="img/constant.svg#cross"])`
 
 ---
 
@@ -80,7 +80,7 @@ Site's logotype is defined here.
 
 ### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
 Site's modal is defined here.
-* Modal's structure must be: `.modal[data-modal="ID"]>div>p{Example of modal text}+button[type="button"].close>(svg>use[xlink:href="img/constant.svg#cross"])+{ Close}`
+* Modal's structure must be: `.modal[data-modal="ID"]>div>p{Example of modal text}+button[type="button" aria-label="Close"].close>(svg>use[xlink:href="img/constant.svg#cross"])`
 * To call the modal you must make a button with the following structure: `button[type="button"][data-modal="ID"]{Example of modal button}`
 * You must include [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make it work
 
