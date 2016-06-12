@@ -24,29 +24,42 @@ There are some predefined keys in the map:
 
 ### [fonts.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/fonts.scss)
 Site's fonts are defined here.
-* `$font-family` map defines the fonts that will be used on the site
-* `$html-font-size` unitless variable defines the font-size for the `html` tag
-* `$local-font` map is used to generate all the `@font-face` declarations. This map must be only used if you load your fonts locally
+* `$font-family` map defines the font families that will be used on the site
+* `$html-font-size` unitless variable defines the font-size for the `html` tag which is the base for rem unit
+* `$local-fonts` map is used to generate all the `@font-face` declarations. This map must be only used if you load your fonts locally
 
 -
 
-**Example for `$local-font` based in a Google Font family**
+**Example for `$local-fonts`**
 
-`"header" : "OpenSans",`
-
-`"header-style" : "italic" "normal" "normal",`
-
-`"header-variant" : "LightItalic" "Regular" "Bold",`
-
-`"header-weight" : 300 400 700,`
-
-`"text" : null,`
-
-`"text-style" : null,`
-
-`"text-variant" : null,`
-
-`"text-weight" : null`
+```
+$local-fonts				:	(
+	"header"				:	(
+		"src"				:	"Bevan.ttf",
+		"stretch"			:	null,
+		"style"				:	normal,
+		"unicode-range"		:	null,
+		"variant"			:	null,
+		"weight"			:	700
+	),
+	"text"					:	(
+		"src"				:	"Bitter-Italic.ttf" "Bitter-Regular.ttf" "Bitter-Bold.ttf",
+		"stretch"			:	normal null normal,
+		"style"				:	italic normal normal,
+		"unicode-range"		:	U+0-10FFFF U+4?? (U+0025-00FF, U+4??),
+		"variant"			:	small-caps (common-ligatures small-caps) null,
+		"weight"			:	400 400 700
+	),
+	"alternative"			:	(
+		"src"				:	null,
+		"stretch"			:	null,
+		"style"				:	null,
+		"unicode-range"		:	null,
+		"variant"			:	null,
+		"weight"			:	null
+	)
+);
+```
 
 _Please read the SASS file for better understanding._
 
@@ -85,24 +98,20 @@ Site's layout is defined here.
 -
 
 **Example for the `display: inline-block` grid system**
-
-`<div class="col-m-6"></div`
-
-`><div class="col-m-6"></div>`
-
+```
+<div class="col-m-6"></div
+><div class="col-m-6"></div>
+```
 -
 
 **Example for `.columns`**
-
-`<div class="columns">`
-
-`<div class="col-m-4"></div`
-
-`><div class="col-m-2"></div`
-
-`><div class="col-m-6"></div>`
-
-`</div>`
+```
+<div class="columns">
+	<div class="col-m-4"></div
+	><div class="col-m-2"></div
+	><div class="col-m-6"></div>
+</div>
+```
 
 _Please read the SASS file for better understanding._
 
