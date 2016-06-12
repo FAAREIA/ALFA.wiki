@@ -104,12 +104,14 @@ Site's layout is defined here.
 ```
 -
 
-**Example for `.columns`**
+**Example for `.column` and `.columns`**
 ```
-<div class="columns">
-	<div class="col-m-4"></div
-	><div class="col-m-2"></div
-	><div class="col-m-6"></div>
+<div class="column">
+	<div class="columns">
+		<div class="col-m-4"></div
+		><div class="col-m-2"></div
+		><div class="col-m-6"></div>
+	</div>
 </div>
 ```
 
