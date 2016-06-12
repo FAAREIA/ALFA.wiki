@@ -35,12 +35,14 @@ It is very important that you read the whole documentation so you know all the f
 ```
 -
 
-**Example for `.columns`**
+**Example for `.column` and `.columns`**
 ```
-<div class="columns">
-	<div class="col-m-4"></div
-	><div class="col-m-2"></div
-	><div class="col-m-6"></div>
+<div class="column">
+	<div class="columns">
+		<div class="col-m-4"></div
+		><div class="col-m-2"></div
+		><div class="col-m-6"></div>
+	</div>
 </div>
 ```
 
