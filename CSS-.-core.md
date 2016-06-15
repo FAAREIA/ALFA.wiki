@@ -25,7 +25,7 @@ There are some predefined keys in the map:
 ### [fonts.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/fonts.scss)
 Site's fonts are defined here.
 * `$font-family` map defines the font families that will be used on the site
-* `$html-font-size` unitless variable defines the font-size for the `html` tag which is the base for rem unit
+* `$html-font-size` unitless variable defines the font-size in pixels for the `html` tag which is the base for rem unit
 * `$local-fonts` map is used to generate all the `@font-face` declarations. This map must be only used if you load your fonts locally
 
 -
