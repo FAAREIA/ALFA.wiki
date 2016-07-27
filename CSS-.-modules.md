@@ -139,7 +139,7 @@ The styles for the different kind of tables are defined here.
 Site's tabs are defined here.
 For them to work, they need:
 * Buttons with the following structure: `nav.tabs>ul>(li>button[type="button"][data-tab="ID-1"].active{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
-* Grouped content with the following structure: `.tabs>(section[data-tab="ID-1"].active>h2.screen-read{Tab #1}+p{Lorem ipsum...})+section[data-tab="ID-2"]>h2.screen-read{Tab #2}+p{Lorem ipsum...}`
+* Grouped content with the following structure: `.tabs>(.tab.active[data-tab="ID-1"]>h2.hide{Tab #1}+p{Lorem ipsum...})+.tab[data-tab="ID-2"]>h2.hide{Tab #2}+p{Lorem ipsum...}`
 * [tabs.js](https://github.com/FAAREIA/ALFA/wiki/js#tabsjs) file
 * `.active` must be initially setted to show the default tab
 
