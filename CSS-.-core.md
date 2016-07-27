@@ -71,7 +71,6 @@ SASS's functions are defined here.
 * `ff()` loads a value from `$font-family` map  defined in [fonts.scss](#fontsscss)
 * `grid()` loads a value from `$grid` map  defined in [grid.scss](#gridscss)
 * `map()` is a helper function
-* `rem()` converts from px to rem. It accepts one or multiple unitless numbers
 * `trsdu()` loads a value from `$transition-duration` map defined in [variables.scss](#variablesscss)
 * `w()` calculates the width in percentage of X colmuns. The width unit can be switched to pixels if you declare `"px"` as a second argument
 * `z()` loads a value from `$z-index` map defined in [variables.scss](#variablesscss)
