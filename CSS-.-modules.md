@@ -80,7 +80,7 @@ Site's logotype is defined here.
 
 ### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
 Site's modal is defined here.
-* Modal's structure must be: `.modal[data-modal="ID"]>div>p{Example of modal text}+button[type="button" aria-label="Close"].close>(svg>use[xlink:href="img/constant.svg#cross"])`
+* Modal's structure must be: `.modal[data-modal="ID"]>(div>p{Example of modal text})+button[type="button" aria-label="Close"].close>svg>use[xlink:href="img/constant.svg#cross"]`
 * To call a modal you must make a button with the following structure: `button[type="button"][data-modal="ID"]{Example of modal button}`
 * To open a modal as soon as possible add the attribute `data-modal-open`
 * You must include [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make it work
