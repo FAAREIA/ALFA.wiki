@@ -14,8 +14,8 @@
 ### [colors.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/colors.scss)
 All colors are defined here.
 There are some predefined keys in the map:
-* Site´s primary and secondary color
-* Header, text and link colors
+* Site´s primary, secondary and tertiary colors
+* Header, link and text colors
 * Alerts colors
 * Gray scale colors
 * Brands colors
@@ -24,31 +24,15 @@ There are some predefined keys in the map:
 
 ### [fonts.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/fonts.scss)
 Site's fonts are defined here.
-* `$font-family` map defines the font families that will be used on the site
-* `$local-fonts` map is used to generate all the `@font-face` declarations. This map must be only used if you load your fonts locally
+* `$font-family` map defines the font families that will be used on the site.
+* `$font-face` map is used to generate all the needed `@font-face` declarations.
 
 -
 
-**Example for `$local-fonts`**
+**Example for `$font-face`**
 
 ```
-$local-fonts				:	(
-	"header"				:	(
-		"src"				:	"Bevan.ttf",
-		"stretch"			:	null,
-		"style"				:	normal,
-		"unicode-range"		:	null,
-		"variant"			:	null,
-		"weight"			:	700
-	),
-	"text"					:	(
-		"src"				:	"Bitter-Italic.ttf" "Bitter-Regular.ttf" "Bitter-Bold.ttf",
-		"stretch"			:	normal null normal,
-		"style"				:	italic normal normal,
-		"unicode-range"		:	U+0-10FFFF U+4?? (U+0025-00FF, U+4??),
-		"variant"			:	small-caps (common-ligatures small-caps) null,
-		"weight"			:	400 400 700
-	),
+$font-face					:	(
 	"alternative"			:	(
 		"src"				:	null,
 		"stretch"			:	null,
@@ -56,10 +40,27 @@ $local-fonts				:	(
 		"unicode-range"		:	null,
 		"variant"			:	null,
 		"weight"			:	null
+	),
+	"header"				:	(
+		"src"				:	((local("Bevan"), url("Bevan.woff") format("woff")), ),
+		"stretch"			:	null,
+		"style"				:	normal,
+		"unicode-range"		:	null,
+		"variant"			:	null,
+		"weight"			:	700
+	),
+	"text"					:	(
+		"src"				:	(url("../fonts/Bitter-Italic.ttf") format("truetype")) (url("../fonts/Bitter-Regular.ttf") format("truetype")) (url("../fonts/Bitter-Bold.ttf") format("truetype")),
+		"stretch"			:	normal null normal,
+		"style"				:	italic normal normal,
+		"unicode-range"		:	U+0-10FFFF U+4?? (U+0025-00FF, U+4??),
+		"variant"			:	small-caps (common-ligatures small-caps) null,
+		"weight"			:	400 400 700
 	)
 );
 ```
 
+_ Note that when you only have one `src` you must follow the header src example to avoid a bug where sass doesn't identify the one-value list
 _Please read the SASS file for better understanding._
 
 ---
