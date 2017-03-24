@@ -139,6 +139,5 @@ _Please read the SASS file for better understanding._
 SASS's variables are defined here.
 There are four predefined maps:
 * `$border-radius`
-* `$path`
 * `$transition-duration`
 * `$z-index`
