@@ -120,7 +120,7 @@ The styles for the different type of slideshows are defined here.
 The styles for the different type of social media blocks are defined here.
 * The code expects the following structure: `ul.social-media>li.facebook>a[href="#"][target="_blank"]>(svg>use[xlink:href="img/constant.svg#iso-facebook"])+{ Facebook}`
 * Within the file you will see a map with `key: value`. The `key` name is used to define the class and get the background color. The `value` is used to define the svg width
-* In case there is a second social media block with other sizes, the initial map must be modified
+* In case there is a second social media block with other sizes, the initial map should be modified
 
 ---
 
