@@ -44,7 +44,7 @@ Here you will find:
 * SASS version
 * A place where to version your CSS file
 * A declaration for the SASS imports
-* A place where to write you "express CSS code"
+* A place where to write your "express CSS code"
 
 ---
 
