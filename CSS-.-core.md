@@ -61,6 +61,7 @@ $font-face					:	(
 ```
 
 _Note that when you only have one `src` you must follow the `header src` example to avoid a "bug" where SASS doesn't identify the one-value list._
+
 _Please read the SASS file for better understanding._
 
 ---
