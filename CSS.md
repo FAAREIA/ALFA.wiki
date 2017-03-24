@@ -48,10 +48,10 @@ Here you will find:
 
 ---
 
-### [SASS - Compressed.bat](https://github.com/FAAREIA/ALFA/blob/master/css/SASS - Compressed.bat)
+### [SASS - Compressed.bat](https://github.com/FAAREIA/ALFA/blob/master/css/SASS%20-%20Compressed.bat)
 Generates a minified CSS in Windows users.
 
 ---
 
-### [SASS - Watch.bat](https://github.com/FAAREIA/ALFA/blob/master/css/SASS - Watch.bat)
+### [SASS - Watch.bat](https://github.com/FAAREIA/ALFA/blob/master/css/SASS%20-%20Watch.bat)
 Watch the SASS files and update the CSS in Windows users.
