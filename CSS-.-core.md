@@ -119,10 +119,7 @@ _Please read the SASS file for better understanding._
 ---
 
 ### [mixins.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/mixins.scss)
-Site's mixins are defined here.
-* There are two predefined mixins, one for `background` and the other one for `background-image`
-
-_Please read the SASS file for better understanding._
+File to define your mixins.
 
 ---
 
