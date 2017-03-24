@@ -132,6 +132,7 @@ Optimal settings for an `svg`.
 
 ### [table.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/table.scss)
 The styles for the different kind of tables are defined here.
+* The `.table-overflow` class is predefined
 
 ---
 
