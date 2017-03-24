@@ -26,14 +26,11 @@ It is very important that you read the whole documentation so you know all the f
 * `.column` centers the tag and establishes its width to the site's full width
 * `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter
 
--
-
 **Example for the `display: inline-block` grid system**
 ```
 <div class="col-m-6"></div
 ><div class="col-m-6"></div>
 ```
--
 
 **Example for `.column` and `.columns`**
 ```
