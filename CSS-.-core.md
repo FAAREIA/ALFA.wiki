@@ -70,8 +70,10 @@ _Please read the SASS file for better understanding._
 SASS's functions are defined here.
 * `bdrs()` loads a value from `$border-radius` map defined in [variables.scss](#variablesscss)
 * `c()` loads a value from `$color` map defined in [colors.scss](#colorsscss)
+* `em()` returns one or multiple `em` values based on a unitless font-size value
 * `ff()` loads a value from `$font-family` map  defined in [fonts.scss](#fontsscss)
 * `grid()` loads a value from `$grid` map  defined in [grid.scss](#gridscss)
+* `lh()` returns a unitless value based on a unitless font-size value
 * `map()` is a helper function
 * `trsdu()` loads a value from `$transition-duration` map defined in [variables.scss](#variablesscss)
 * `w()` calculates the width in percentage of X colmuns. The width unit can be switched to pixels if you declare `"px"` as a second argument
