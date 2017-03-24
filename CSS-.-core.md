@@ -87,11 +87,6 @@ _Please read the SASS file for better understanding._
 Site's grid and media queries are defined here.
 * Base grid is predefined
 * Base media queries widths and gutters are predefined
-
----
-
-### [layout.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/layout.scss)
-Site's layout is defined here.
 * The grid system is like bootstrap's but it does not use `float`, it uses `display: inline-block`. You can easily change it if you want to, but note that there are multiple disadvantages
 * `display: inline-block` grid system requires the tag to be closed in a new line. This is only for the tags that are columns
 * `.column` centers the tag and establishes its width to the site's full width
@@ -113,6 +108,11 @@ Site's layout is defined here.
 	</div>
 </div>
 ```
+
+---
+
+### [layout.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/layout.scss)
+Site's layout is defined here.
 
 _Please read the SASS file for better understanding._
 
