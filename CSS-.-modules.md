@@ -57,8 +57,8 @@ Site's buttons are defined here.
 Form's styles are defined here.
 * The code expects that every group of `label + input`, `label + select` and `label + textarea` is within a `div` container
 * Input's description have a predefined class: `.description`
-* `.form-element` simulates an `input`
-* For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `div>label{Upload file}+.form-element.input-file[data-file="No file selected..."]>input[type="file"]`
+* `.form-control` simulates an `input`
+* For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `div>label{Upload file}+.form-control.input-file[data-file="No file selected..."]>input[type="file"]`
 
 ---
 
