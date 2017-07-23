@@ -13,7 +13,7 @@
 * The CSS files are written in [SASS](http://sass-lang.com/)
 * The examples for HTML codes are written in [Emmet](http://emmet.io/)
 * Every predefined style or structure can be changed
-* Every value with `null`, `0rem`, `black` or `white` is planned to be defined by you
+* Every value with `null`, `0rem`, `black`, `white` or `red` is planned to be defined by you
 
 ---
 
