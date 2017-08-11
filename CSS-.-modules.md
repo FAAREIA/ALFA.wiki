@@ -114,7 +114,7 @@ The styles for the printing are defined here.
 
 
 ### [progress-bar.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/progress-bar.scss)
-The styles for the different progress bars are defined here.
+The styles for the different kind of progress bars are defined here.
 
 ---
 
