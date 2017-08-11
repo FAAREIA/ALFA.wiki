@@ -34,6 +34,7 @@ Site's alerts are defined here.
 * `.fixed` makes the alert to be over the site content
 * The structure must be: `.alert.error.fixed>p{Example of alert text}+button[type="button" aria-label="Close"].close>(svg>use[xlink:href="img/constant.svg#cross"])`
 * You must include the [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file for the close button to work
+* To show an alert, add `.fade-in` to `.alert`
 
 ---
 
@@ -58,7 +59,7 @@ Form's styles are defined here.
 * The code expects that every group of `label + input`, `label + select` and `label + textarea` is within a `div` container
 * Input's description have a predefined class: `.description`
 * `.form-control` simulates an `input`
-* For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `div>label{Upload file}+.form-control.input-file[data-file="No file selected..."]>input.form-control[type="file"]`
+* For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `div>label[for]{Upload file}+.form-control.input-file[data-file="No file selected..."]>input.form-control[id][type="file"]`
 
 ---
 
@@ -82,8 +83,8 @@ Site's logotype is defined here.
 Site's modal is defined here.
 * Modal's structure must be: `.modal[data-modal="ID"]>(div>p{Example of modal text})+button[type="button" aria-label="Close"].close>svg>use[xlink:href="img/constant.svg#cross"]`
 * To call a modal you must make a button with the following structure: `button[type="button"][data-modal="ID"]{Example of modal button}`
-* To open a modal as soon as possible add the attribute `data-modal-open`
 * You must include [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make it work
+* To show a modal, add `.fade-in` to `.modal`
 
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
@@ -139,10 +140,10 @@ The styles for the different kind of tables are defined here.
 ### [tabs.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tabs.scss)
 Site's tabs are defined here.
 For them to work, they need:
-* Buttons with the following structure: `nav.tabs>ul>(li>button.active[type="button"][data-tab="ID-1"]{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
-* Grouped content with the following structure: `.tabs>(.tab.active[data-tab="ID-1"]>h2.hide{Tab #1}+p{Lorem ipsum...})+.tab[data-tab="ID-2"]>h2.hide{Tab #2}+p{Lorem ipsum...}`
+* Buttons with the following structure: `.tabs>ul>(li>button.active[type="button"][data-tab="ID-1"]{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
+* Grouped content with the following structure: `.tabs-content>(.tab-panel.fade-in[data-tab="ID-1"]>h2.hide{Tab #1}+p{Lorem ipsum...})+.tab-panel[data-tab="ID-2"]>h2.hide{Tab #2}+p{Lorem ipsum...}`
 * [tabs.js](https://github.com/FAAREIA/ALFA/wiki/js#tabsjs) file
-* `.active` must be initially setted to show the default tab
+* `.fade-in` must be initially setted to show the default tab
 
 _In case you require more functionalities, you will need to write your own code or download a plugin._
 
@@ -159,7 +160,7 @@ _In case you require more functionalities, you will need to write your own code 
 
 ### [utilities.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/utilities.scss)
 Utility classes are defined here.
-* The `.hide` class is predefined
+* The `.fade-in` and `.hide` classes are predefined
 
 ---
 
