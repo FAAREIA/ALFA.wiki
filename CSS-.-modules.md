@@ -12,6 +12,7 @@
 * [navigation.scss](#navigationscss)
 * [pagination.scss](#paginationscss)
 * [print.scss](#printscss)
+* [progress-bar.scss](#progress-barscss)
 * [slideshow.scss](#slideshowscss)
 * [social-media.scss](#social-mediascss)
 * [svg.scss](#svgscss)
@@ -108,6 +109,12 @@ The styles for the different type of paginations are defined here.
 
 ### [print.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/print.scss)
 The styles for the printing are defined here.
+
+---
+
+
+### [progress-bar.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/progress-bar.scss)
+The styles for the different progress bars are defined here.
 
 ---
 
