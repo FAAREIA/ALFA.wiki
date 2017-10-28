@@ -96,14 +96,14 @@ _In case you require more functionalities, you will need to write your own code 
 The different navigation blocks styles are defined here, like the main `nav` or the footer links list.
 For the responsive menu to work, it needs:
 * A button `button[type="button"].responsive-menu>span{Toggle navigation}`
-* [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make `.responsive-menu` work
+* [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file
 * Respect the main navigation structure, basicaly `#header>nav`. The `index.html` file has the example for the expected structure
 
 ---
 
 ### [pagination.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/pagination.scss)
 The styles for the different type of paginations are defined here.
-* By default it includes a shape and a number pagination
+* By default it includes a number and a shape pagination
 * The structure to follow it's deduced from the file
 
 ---
@@ -121,13 +121,13 @@ The styles for the different kind of progress bars are defined here.
 
 ### [slideshow.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/slideshow.scss)
 The styles for the different type of slideshows are defined here.
-* Some styles are predefined and the structure to follow is: `.slideshow>.slides+.pagination.shape+button.previous[type="button"]+button.next[type="button"]`
+* Some styles are predefined and the structure to follow is: `.slideshow>ul.slides+ol.pagination.shape+button.previous[type="button"]+button.next[type="button"]`
 
 ---
 
 ### [social-media.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/social-media.scss)
 The styles for the different type of social media blocks are defined here.
-* The code expects the following structure: `ul.social-media>li.facebook>a[href="#"][target="_blank"]>(svg>use[xlink:href="img/constant.svg#iso-facebook"])+{ Facebook}`
+* The code expects the following structure: `ul.social-media>li.facebook>a[href="#" target="_blank"]>(svg>use[xlink:href="img/constant.svg#iso-facebook"])+{ Facebook}`
 * Within the file you will see a map with `key: value`. The `key` name is used to define the class and get the background color. The `value` is used to define the svg width
 * In case there is a second social media block with other sizes, the initial map should be modified
 
