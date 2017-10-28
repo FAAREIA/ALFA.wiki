@@ -136,7 +136,7 @@ _Please read the SASS file for better understanding._
 
 ### [variables.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/variables.scss)
 SASS's variables are defined here.
-There are four predefined maps:
+There are 3 predefined maps:
 * `$border-radius`
 * `$transition-duration`
 * `$z-index`
