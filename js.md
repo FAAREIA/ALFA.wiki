@@ -17,7 +17,7 @@ This folder is for all the libraries used on the site. By default you will find:
 This file is for the code that is used in every page of the site.
 By default it has:
 * The code to launch [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library
-* The code for the responsive navigation. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#navscss)
+* The code for the responsive navigation. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#navigationscss)
 * The code for the close button of the alerts. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#alertscss)
 * The code to open and close modals. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#modalscss)
 
