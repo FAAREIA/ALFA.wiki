@@ -94,6 +94,12 @@ Site's grid and media queries are defined here.
 ><div class="col-m-6"></div>
 ```
 
+---
+
+### [layout.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/layout.scss)
+Site's layout is defined here.
+* `.column` centers the tag and establishes its width to the site's full width
+* `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter
 **Example for `.column` and `.columns`**
 ```
 <div class="column">
@@ -104,13 +110,6 @@ Site's grid and media queries are defined here.
 	</div>
 </div>
 ```
-
----
-
-### [layout.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/layout.scss)
-Site's layout is defined here.
-* `.column` centers the tag and establishes its width to the site's full width
-* `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter
 
 _Please read the SASS file for better understanding._
 
