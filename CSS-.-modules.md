@@ -33,7 +33,7 @@ The styles for the different kind of advertisings are defined here.
 Site's alerts are defined here.
 * `.error`, `.success` and `.warning` are for the different kind of alerts
 * `.fixed` makes the alert to be over the site content
-* The structure must be: `.alert.error.fixed>p{Example of alert text}+button[type="button" aria-label="Close"].close>(svg>use[xlink:href="img/constant.svg#cross"])`
+* The structure must be: `.alert.error.fixed>p{Example of alert text}+button[type="button"].close>(svg[aria-hidden="true"]>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 * You must include the [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file for the close button to work
 * To show an alert, add `.fade-in` to `.alert`
 
@@ -41,6 +41,7 @@ Site's alerts are defined here.
 
 ### [animation.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/animation.scss)
 Site's animations are defined here.
+* The `fade-in` animation is predefined
 
 ---
 
@@ -51,13 +52,13 @@ The styles for the different type of articles are defined here.
 
 ### [button.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/button.scss)
 Site's buttons are defined here.
-* The `.close` button is predefined and it's structure must be `button[type="button" aria-label="Close"].close>(svg>use[xlink:href="img/constant.svg#cross"])`
+* The `.close` button is predefined and it's structure must be `button[type="button"].close>(svg[aria-hidden="true"]>use[xlink:href="img/constant.svg#cross"])+{ Close}`. Also you can change `#cross` to `#cross-thin` if you need a thinner icon
 
 ---
 
 ### [form.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/form.scss)
 Form's styles are defined here.
-* The code expects that every group of `label + input`, `label + select` and `label + textarea` is within a `div` container
+* The code expects that every group of `label + .form-control` is within a `div` container
 * Input's description have a predefined class: `.description`
 * `.form-control` simulates an `input`
 * For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `div>label[for]{Upload file}+.form-control.input-file[data-file="No file selected..."]>input.form-control[id][type="file"]`
@@ -65,7 +66,7 @@ Form's styles are defined here.
 ---
 
 ### [legals.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/legals.scss)
-Site's legal styles are defined here. Code expects it to be within a `#footer`.
+Site's legal styles are defined here.
 
 ---
 
