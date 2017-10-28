@@ -135,13 +135,13 @@ The styles for the different type of social media blocks are defined here.
 
 ### [svg.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/svg.scss)
 Optimal settings for an `svg`.
-* The `.inline` class is predefined
+* `.inline` is predefined
 
 ---
 
 ### [table.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/table.scss)
 The styles for the different kind of tables are defined here.
-* The `.table-overflow` class is predefined
+* `.table-overflow` is predefined
 
 ---
 
@@ -168,11 +168,10 @@ _In case you require more functionalities, you will need to write your own code 
 
 ### [utilities.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/utilities.scss)
 Utility classes are defined here.
-* The `.fade-in` and `.hide` classes are predefined
+* `.fade-in` and `.hide`are predefined
 
 ---
 
 ### [video.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/video.scss)
 The styles for a video are defined here.
-* To put a video as a background you have the predefined class `.video-background` which must be the container of the `video`
-* To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `video` or `iframe`. Also there are three predefined classes for aspect ratio: `.ar-4-3`, `.ar-16-9` and `.ar-21-9`
+* To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `iframe`. Also there are three predefined classes for aspect ratio: `.ar-4-3`, `.ar-16-9` and `.ar-21-9`
