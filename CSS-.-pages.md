@@ -1,1 +1,1 @@
-Here you should create one or multiple SASS files per page. Creating more than one file will give you more flexibility on updates, changes or even reading.
+Here you should create one or multiple SASS files per page. Creating more than one file will give you more flexibility for large pages
