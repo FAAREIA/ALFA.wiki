@@ -33,7 +33,7 @@ Every module is a reusable CSS block. If a piece of CSS is used in more than one
 ---
 
 ### [pages](https://github.com/FAAREIA/ALFA/tree/master/css/pages/)
-Here you will define the styles for every site's pages. Modules will define you almost everything, but here you will also define unique page's blocks or redefine some declarations of a module.
+Modules will define you almost everything, but here you will define the styles for every site's pages or redefine some declarations of a module for a specific page.
 
 ---
 
