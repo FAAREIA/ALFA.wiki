@@ -23,7 +23,7 @@ Here you will find the real base files.
 ---
 
 ### libraries
-This folder is for any library that requires its own CSS. The idea is to place the original file here and to modify what you need in another file placed as a module or within a page SASS file.
+This folder is for any library that requires its own CSS. The idea is to place the original file here and to modify what you need in another file placed as a module or within a page file.
 
 ---
 
@@ -33,7 +33,7 @@ Every module is a reusable CSS block. If a piece of CSS is used in more than one
 ---
 
 ### [pages](https://github.com/FAAREIA/ALFA/tree/master/css/pages/)
-Here you will define the styles for every site's page. Modules will define you almost everything, but here you will also define unique page's blocks or redefine some declarations of a module.
+Here you will define the styles for every site's pages. Modules will define you almost everything, but here you will also define unique page's blocks or redefine some declarations of a module.
 
 ---
 
