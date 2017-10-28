@@ -1,10 +1,16 @@
 ### Index
+* [brand-name.svg](#brandnamesvg)
 * [constant.svg](#constantsvg)
 * [favicon](#favicon)
 
 ---
 
-### [constant.svg](https://github.com/FAAREIA/ALFA/blob/master/img/constant.svg?short_path=96ced4a)
+### [brandnamesvg](https://github.com/FAAREIA/ALFA/blob/master/img/brand-name.svg?short_path=e69de29)
+Site's logo
+
+---
+
+### [constant.svg](https://github.com/FAAREIA/ALFA/blob/master/img/constant.svg?short_path=2c70438)
 This file is an [SVG sprite](https://css-tricks.com/svg-symbol-good-choice-icons/).
 * Every icon or logo must be a `<symbol>`
 * There are some predefined icons and logos like Android, Apple, Facebook, Twitter, etc
