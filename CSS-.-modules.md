@@ -174,4 +174,4 @@ Utility classes are defined here.
 
 ### [video.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/video.scss)
 The styles for a video are defined here.
-* To make a responsive video you have the predefined class `.video-responsive` which must be the container of the `iframe`. Also there are three predefined classes for aspect ratio: `.ar-4-3`, `.ar-16-9` and `.ar-21-9`
+* To make a responsive iframe video you have the predefined class `.video-responsive` which must be the container of an `iframe`. Also there are three predefined classes for aspect ratio: `.ar-4-3`, `.ar-16-9` and `.ar-21-9`
