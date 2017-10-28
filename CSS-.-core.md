@@ -26,7 +26,6 @@ There are some predefined keys in the map:
 Site's fonts are defined here.
 * `$font-family` map defines the font families that will be used on the site.
 * `$font-face` map is used to generate all the needed `@font-face` declarations.
-
 -
 
 **Example for `$font-face`**
