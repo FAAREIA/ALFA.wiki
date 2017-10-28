@@ -83,7 +83,7 @@ Site's logotype is defined here.
 
 ### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
 Site's modal is defined here.
-* Modal's structure must be: `.modal[data-modal="ID"]>(div>p{Example of modal text})+button[type="button" aria-label="Close"].close>svg>use[xlink:href="img/constant.svg#cross"]`
+* Modal's structure must be: `button[type="button"].close>(svg[aria-hidden="true"]>use[xlink:href="img/constant.svg#cross"])+{ Close}`
 * To call a modal you must make a button with the following structure: `button[type="button"][data-modal="ID"]{Example of modal button}`
 * You must include [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make it work
 * To show a modal, add `.fade-in` to `.modal`
@@ -96,8 +96,8 @@ _In case you require more functionalities, you will need to write your own code 
 The different navigation blocks styles are defined here, like the main `nav` or the footer links list.
 For the responsive menu to work, it needs:
 * A button `button[type="button"].responsive-menu>span{Toggle navigation}`
-* [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file
-* Respect the main navigation structure within `#header`: `nav>ul>li>a{Section}`
+* [constant.js](https://github.com/FAAREIA/ALFA/wiki/js#constantjs) file to make `.responsive-menu` work
+* Respect the main navigation structure, basicaly `#header>nav`. The `index.html` file has the example for the expected structure
 
 ---
 
