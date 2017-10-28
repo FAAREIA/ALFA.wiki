@@ -98,6 +98,7 @@ Site's grid and media queries are defined here.
 
 ### [layout.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/layout.scss)
 Site's layout is defined here.
+* `font-size` is set to `62.5%` so that `rem` values are easier to calculate
 * `.column` centers the tag and establishes its width to the site's full width
 * `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter
 
