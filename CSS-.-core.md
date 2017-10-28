@@ -100,6 +100,7 @@ Site's grid and media queries are defined here.
 Site's layout is defined here.
 * `.column` centers the tag and establishes its width to the site's full width
 * `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter
+
 **Example for `.column` and `.columns`**
 ```
 <div class="column">
