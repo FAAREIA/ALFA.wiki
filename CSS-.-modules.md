@@ -148,7 +148,7 @@ The styles for the different kind of tables are defined here.
 ### [tabs.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tabs.scss)
 Site's tabs are defined here.
 For them to work, they need:
-* Buttons with the following structure: `.tabs>ul>(li>button.active[type="button"][data-tab="ID-1"]{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
+* Buttons with the following structure: `nav.tabs>ul>(li>button.active[type="button"][data-tab="ID-1"]{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
 * Grouped content with the following structure: `.tabs-content>(.tab-panel.fade-in[data-tab="ID-1"]>h2.hide{Tab #1}+p{Lorem ipsum...})+.tab-panel[data-tab="ID-2"]>h2.hide{Tab #2}+p{Lorem ipsum...}`
 * [tabs.js](https://github.com/FAAREIA/ALFA/wiki/js#tabsjs) file
 * `.fade-in` must be initially setted to show the default tab
@@ -159,7 +159,7 @@ _In case you require more functionalities, you will need to write your own code 
 
 ### [tooltip.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tooltip.scss)
 Site's tooltips are defined here.
-* The code expects the following structure: `.tooltip.top[data-tooltip="Example of tooltip text"]{Lorem ipsum}`
+* The code expects the following structure: `p{Sed porttitor lectus nibh. }>span.tooltip.top[data-tooltip="Example of tooltip text"]{Lorem ipsum dolor}+{ sit amet, consectetur adipiscing elit.}`
 * The following classes are predefined: `.top`, `.right`, `.bottom`, `.left` and `.large`
 
 _In case you require more functionalities, you will need to write your own code or download a plugin._
