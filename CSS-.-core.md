@@ -87,6 +87,7 @@ Site's grid and media queries are defined here.
 * Base media queries gutters and widths are predefined
 * The grid system is like bootstrap's but it does not use `float`, it uses `display: inline-block`. You can easily change it if you want to, but note that there are multiple disadvantages
 * `display: inline-block` grid system requires the tag to be closed in a new line. This is only for the tags that are columns
+* `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter
 
 **Example for the `display: inline-block` grid system**
 ```
@@ -100,7 +101,6 @@ Site's grid and media queries are defined here.
 Site's layout is defined here.
 * `font-size` is set to `62.5%` so that `rem` values are easier to calculate
 * `.column` centers the tag and establishes its width to the site's full width
-* `.columns` is the container class for the columns. However, you can have columns without a `.columns` container but they will not have any gutter
 
 **Example for `.column` and `.columns`**
 ```
