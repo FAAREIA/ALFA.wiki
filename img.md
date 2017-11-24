@@ -5,7 +5,7 @@
 
 ---
 
-### [brandnamesvg](https://github.com/FAAREIA/ALFA/blob/master/img/brand-name.svg?short_path=e69de29)
+### [brand-name.svg](https://github.com/FAAREIA/ALFA/blob/master/img/brand-name.svg?short_path=e69de29)
 Site's logo
 
 ---
