@@ -40,7 +40,7 @@ $font-face					:	(
 		"weight"			:	null
 	),
 	"header"				:	(
-		"src"				:	((local("Bevan"), url("Bevan.woff") format("woff")), ),
+		"src"				:	((local("Bevan"), url("../fonts/Bevan.woff") format("woff")), ),
 		"stretch"			:	null,
 		"style"				:	normal,
 		"unicode-range"		:	null,
