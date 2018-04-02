@@ -61,7 +61,7 @@ Folder for javascripts. [Read more](js).
 ---
 
 ### [.htaccess](https://github.com/FAAREIA/ALFA/blob/master/.htaccess)
-Basic `.htaccess` file. By default it includes a commented redirection code.
+Basic `.htaccess` file. By default it includes a commented expires and redirection code.
 
 ---
 
