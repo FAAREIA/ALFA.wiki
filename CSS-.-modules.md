@@ -58,10 +58,10 @@ Site's buttons are defined here.
 
 ### [form.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/form.scss)
 Form's styles are defined here.
-* The code expects that every group of `label + .form-control` is within a `div` container
+* `.form-group` is intendend to be used as a separator between groups of labels, controls, etc.
 * Input's description have a predefined class: `.description`
 * `.form-control` simulates an `input`
-* For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `div>label[for]{Upload file}+.form-control.input-file[data-file="No file selected..."]>input.form-control[id][type="file"]`
+* For an `input[type="file"]` be styled and work, you must include [input-file.js](https://github.com/FAAREIA/ALFA/wiki/js#input-filejs) file and respect the following structure `.form-group>label[for]{Upload file}+.form-control.input-file[data-file="No file selected..."]>input.form-control[id][accept][type="file"]`
 
 ---
 
