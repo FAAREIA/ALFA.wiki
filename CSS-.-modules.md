@@ -148,8 +148,8 @@ The styles for the different kind of tables are defined here.
 ### [tabs.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tabs.scss)
 Site's tabs are defined here.
 For them to work, they need:
-* Buttons with the following structure: `nav.tabs>ul>(li>button.active[type="button"][data-tab="ID-1"]{Tab #1})+(li>button[type="button"][data-tab="ID-2"]{Tab #2})`
-* Grouped content with the following structure: `.tabs-content>(.tab-panel.fade-in[data-tab="ID-1"]>h2.hide{Tab #1}+p{Lorem ipsum #1...})+.tab-panel[data-tab="ID-2"]>h2.hide{Tab #2}+p{Lorem ipsum #2...}`
+* Buttons with the following structure: `nav.tabs>ul>(li>button.tab-button.active[type="button"][data-tab-button="ID-1"]{Tab #1})+(li>button.tab-button[type="button"][data-tab-button="ID-2"]{Tab #2})`
+* Grouped content with the following structure: `.tabs-content>(.tab-panel.fade-in[data-tab-panel="ID-1"]>h2.hide{Tab #1}+p{Lorem ipsum #1...})+.tab-panel[data-tab-panel="ID-2"]>h2.hide{Tab #2}+p{Lorem ipsum #2...}`
 * [tabs.js](https://github.com/FAAREIA/ALFA/wiki/js#tabsjs) file
 * `.fade-in` must be initially setted to show the default tab
 
