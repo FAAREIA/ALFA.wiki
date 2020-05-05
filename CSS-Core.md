@@ -12,11 +12,11 @@
 * This file is where you put all your functions.
 * It has only 2 predefined functions.
 
-#### get-map-key
+#### `get-map-key`
 * It accepts 2 arguments (`$map`, `$keys`).
 * This function returns the value of the last `$keys` item.
 
-#### set-fz-relative-length
+#### `set-fz-relative-length`
 * It accepts 3 arguments (`$font-size`, `$lengths`, `$unit: null`). Note that the last one has a default value.
 * This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
 * `$font-size` and `$lengths` must be unitless numbers.
@@ -60,7 +60,7 @@ CSS output:
 
 ## [_mixins.scss](#)
 
-#### declare-custom-property
+#### `declare-custom-property`
 * This mixin defines custom properties from a map or a single key.
 * It accepts 4 arguments (`$prefix`, `$map`, `$keys: null`, `$key-name-index: 1`). Note that the last two have a default value.
 * `$prefix` is the "group name" of the CSS variable.
@@ -138,7 +138,7 @@ CSS output:
 --bdrs-normal: 0.8rem;
 ```
 
-#### declare-font-face
+#### `declare-font-face`
 * Creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](#_variables).
 * It doesn't accept any arguments.
 _Please read the SASS file for full understanding._
