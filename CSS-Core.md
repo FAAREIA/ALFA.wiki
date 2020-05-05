@@ -1,4 +1,4 @@
-### Index
+# Index
 * [_functions.scss](#_functionsscss)
 * [_mixins.scss](#_mixinsscss)
 * [_variables.scss](#_variablesscss)
@@ -7,16 +7,19 @@
 
 ---
 
-## [_functions.scss](#)
+# [_functions.scss](#)
 
 * This file is where you put all your functions.
 * It has only 2 predefined functions.
 
-#### `get-map-key`
+### `get-map-key`
 * It accepts 2 arguments (`$map`, `$keys`).
 * This function returns the value of the last `$keys` item.
 
-#### `set-fz-relative-length`
+================== a
+================== a
+
+### `set-fz-relative-length`
 * It accepts 3 arguments (`$font-size`, `$lengths`, `$unit: null`). Note that the last one has a default value.
 * This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
 * `$font-size` and `$lengths` must be unitless numbers.
@@ -25,13 +28,13 @@
 **Example #1:**
 
 We want a 2.1rem line-height, but we want it to be relative to `h1` tag, not to the `:root` `font-size` value.
-```
+```scss
 h1 {
 	font-size: 4.8rem;
 	line-height: set-fz-relative-length(4.8, 2.1);
 }
 
-CSS output:
+// CSS output:
 
 h1 {
 	font-size: 4.8rem;
@@ -42,13 +45,13 @@ h1 {
 **Example #2:**
 
 We need to set margins based on the `font-size` of the tag.
-```
+```scss
 .paragraph {
 	font-size: 2rem;
 	margin: set-fz-relative-length(2, 1 2 0 1.5, em);
 }
 
-CSS output:
+// CSS output:
 
 .paragraph {
 	font-size: 2rem;
@@ -58,9 +61,9 @@ CSS output:
 
 ---
 
-## [_mixins.scss](#)
+# [_mixins.scss](#)
 
-#### `declare-custom-property`
+### `declare-custom-property`
 * This mixin defines custom properties from a map or a single key.
 * It accepts 4 arguments (`$prefix`, `$map`, `$keys: null`, `$key-name-index: 1`). Note that the last two have a default value.
 * `$prefix` is the "group name" of the CSS variable.
@@ -74,7 +77,7 @@ _Please read the SASS file for full understanding._
 **Example #1:**
 
 Create a custom property from each key of the `$z-index` map.
-```
+```scss
 @include declare-custom-property("z", $z-index);
 
 CSS output:
@@ -89,7 +92,7 @@ CSS output:
 **Example #2:**
 
 Create a custom property from each key of the `no-preference` submap.
-```
+```scss
 @include declare-custom-property("c", $color-scheme, "no-preference");
 
 CSS output:
@@ -105,7 +108,7 @@ CSS output:
 
 Create a custom property from a specific key of the `no-preference` submap.
 Here the number `2` refers to `primary`, as `"no-preference" "primary"` is a list of 2 items.
-```
+```scss
 @include declare-custom-property("c", $color-scheme, "no-preference" "primary", "2");
 @include declare-custom-property("c", $color-scheme, ("no-preference" "primary"), 2);
 @include declare-custom-property("c", $color-scheme, ("no-preference", "primary"), 2);
@@ -120,7 +123,7 @@ CSS output:
 **Example #4:**
 
 Create a custom property from a deep map. In this example `$key-name-index` argument is ignored since the last item of `$keys` is a map.
-```
+```scss
 $border-radius: (
 	"theme": (
 		"dark": (
@@ -138,14 +141,14 @@ CSS output:
 --bdrs-normal: 0.8rem;
 ```
 
-#### `declare-font-face`
+### `declare-font-face`
 * Creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](#_variables).
 * It doesn't accept any arguments.
 _Please read the SASS file for full understanding._
 
 ---
 
-### [_variables.scss](#)
+# [_variables.scss](#)
 
 * Feel free to add, modify, remove and/or rename any key to the maps with predefined keys.
 * Feel free to add, modify, remove and/or rename a map.
