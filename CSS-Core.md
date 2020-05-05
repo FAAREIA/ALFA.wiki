@@ -7,9 +7,55 @@
 
 ---
 
-========================================
-/core/_variables.scss
-========================================
+## [_functions.scss](#)
+
+* This file is where you put all your functions.
+* It has only 2 predefined functions.
+
+#### get-map-key
+* It accepts 2 arguments: `$map` and `$keys`.
+* This function returns the value of the last `$keys` item.
+
+#### set-fz-relative-length
+* It accepts 3 arguments: `$font-size`, `$lengths` and `$unit: null`. Note that the last one has a default value.
+* This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
+* `$font-size` and `$lengths` must be unitless numbers.
+* `$unit` must be an unquoted string.
+
+**Example #1:** We want a 2.1rem line-height, but we want it to be relative to this tag, not to the `:root` `font-size` value.
+```
+	h1 {
+		font-size: 4.8rem;
+		line-height: set-fz-relative-length(4.8, 2.1);
+	}
+
+	CSS output:
+
+	h1 {
+		font-size: 4.8rem;
+		line-height: 0.4375;
+	}
+```
+
+**Example #2:**
+We need to set multiple margins based on the `font-size` of the tag.
+```
+	.paragraph {
+		font-size: 2rem;
+		margin: set-fz-relative-length(2, 1 2 0 1.5, em);
+	}
+
+	CSS output:
+
+	.paragraph {
+		font-size: 2rem;
+		margin: 0.5em 1em 0 0.75em;
+	}
+```
+
+---
+
+### [_variables.scss](#)
 
 * Feel free to add, modify, remove and/or rename any key to the maps with predefined keys.
 * Feel free to add, modify, remove and/or rename a map.
@@ -207,54 +253,7 @@ _Please read the SASS file for full understanding._
 
 
 
-========================================
-/modules/_functions.scss
-========================================
 
-* This file is where you put all your functions.
-* It has only 2 predefined functions.
-
-### get-map-key
-* It accepts 2 arguments: `$map`, `$keys`.
-* This function returns the value of the last `$keys` item.
-
-### set-fz-relative-length
-* It accepts 3 arguments: `$font-size`, `$lengths` and `$unit: null`. Note that the last one has a default value.
-* This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
-* `$font-size` and `$lengths` must be unitless numbers.
-* `$unit` must be an unquoted string.
-
-**Example #1:**
-We want a 2.1rem line-height, but we want it to be relative to this tag, not to the `:root` `font-size` value.
-```
-	h1 {
-		font-size: 4.8rem;
-		line-height: set-fz-relative-length(4.8, 2.1);
-	}
-
-	CSS output:
-
-	h1 {
-		font-size: 4.8rem;
-		line-height: 0.4375;
-	}
-```
-
-**Example #2:**
-We need to set multiple margins based on the `font-size` of the tag.
-```
-	.paragraph {
-		font-size: 2rem;
-		margin: set-fz-relative-length(2, 1 2 0 1.5, em);
-	}
-
-	CSS output:
-
-	.paragraph {
-		font-size: 2rem;
-		margin: 0.5em 1em 0 0.75em;
-	}
-```
 
 
 
