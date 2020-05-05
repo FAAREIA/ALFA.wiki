@@ -1,3 +1,12 @@
+### Index
+* [_functions.scss](#_functionsscss)
+* [_mixins.scss](#_mixinsscss)
+* [_variables.scss](#_variablesscss)
+* [initial.scss](#initialscss)
+* [reset.scss](#resetscss)
+
+---
+
 ========================================
 /core/_variables.scss
 ========================================
