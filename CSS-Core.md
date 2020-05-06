@@ -12,7 +12,7 @@
 
 * [_functions.scss](#_functionsscss) explains the default functions.
 * [_mixins.scss](#_mixinsscss) explains the default mixins.
-* [_variables.scss] explains the default variables. All of them are maps.
+* [_variables.scss](#_variablesscss) explains the default variables. All of them are maps.
 * [initial.scss](#initialscss) explains the file and its declarations.
 * [reset.scss](#resetscss) explains the reason of every reseted property and why some were left out.
 
