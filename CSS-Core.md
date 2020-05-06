@@ -10,7 +10,8 @@
 ## [_functions.scss](#)
 
 * This file is where you put all your functions.
-* It has only 2 predefined functions.
+* * If you don't understand a function, please read the SCSS file for full understanding.
+* It has only 2 predefined functions:
 
 #### `@function get-map-key`
 * It accepts 2 arguments (`$map`, `$keys`).
@@ -62,7 +63,8 @@ We need to set margins based on the `font-size` of the tag.
 ## [_mixins.scss](#)
 
 * This file is where you put all your mixins.
-* It has only 2 predefined mixins.
+* If you don't understand a mixin, please read the SCSS file for full understanding.
+* It has only 2 predefined mixins:
 
 #### `@mixin declare-custom-property`
 * This mixin defines custom properties from a map or a single key.
@@ -142,13 +144,9 @@ $border-radius: (
 --bdrs-normal: 0.8rem;
 ```
 
-_Please read the SASS file for full understanding._
-
 #### `@mixin declare-font-face`
 * Creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](#_variablesscss).
 * It doesn't accept any arguments.
-
-_Please read the SASS file for full understanding._
 
 ---
 
@@ -199,6 +197,7 @@ In this file we can see the use of some custom properties like:
 * `--ff-header` and `--ff-text` are from the `$font-family` map of [_variables.scss](#_variablesscss).
 * `--g-baseline`, `--g-column-gap`, `--g-column-width`, `--g-columns` and `--g-row-gap` are from the `$grid` map of [_variables.scss](#_variablesscss).
 
+Also:
 * `@include declare-font-face` creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](#_variablesscss).
 * `:root` initialy declare some custom properties from multiple maps located at [_variables.scss](#_variablesscss).
 * `:root` has `font-size: 62.5%` so that `1rem` is `10px`.
