@@ -8,7 +8,7 @@
 
 ---
 
-## [TL;DR]
+## TL;DR
 
 * [_functions.scss](#_functionsscss) explains the default functions.
 * [_mixins.scss](#_mixinsscss) explains the default mixins.
