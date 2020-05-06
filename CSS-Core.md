@@ -1,5 +1,5 @@
 ## Index
-* [TL;DR](#TL;DR)
+* [TL;DR](#tldr)
 * [_functions.scss](#_functionsscss)
 * [_mixins.scss](#_mixinsscss)
 * [_variables.scss](#_variablesscss)
@@ -8,7 +8,7 @@
 
 ---
 
-## TL;DR
+## [TL;DR]
 
 * [_functions.scss](#_functionsscss) explains the default functions.
 * [_mixins.scss](#_mixinsscss) explains the default mixins.
