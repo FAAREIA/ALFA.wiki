@@ -181,10 +181,13 @@ $border-radius: (
 * This is an empty map, ready to get filled with easing functions used in transitions and animations.
 
 #### `$font-face`
-VER WIKI
+* VER WIKI
+* `@mixin declare-font-face` uses this map.
 
 #### `$font-family`
-* There are some predefined keys without value. They are related to `$font-face` map.
+* There are some predefined keys with an empty list value. The keys are the same as in `$font-face` map.
+* The default value is a list because you always need a backup font and you must separate them by comma.
+* `@mixin declare-font-face` use these keys.
 
 #### `$grid`
 * There are some predefined keys without value.
