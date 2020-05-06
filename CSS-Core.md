@@ -1,5 +1,5 @@
 ## Index
-* [TL;DR](#tl;dr)
+* [TL;DR](#TL;DR)
 * [_functions.scss](#_functionsscss)
 * [_mixins.scss](#_mixinsscss)
 * [_variables.scss](#_variablesscss)
