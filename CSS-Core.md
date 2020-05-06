@@ -206,7 +206,7 @@ VER WIKI
 In this file we can see the use of some custom properties like:
 * `--c-header`, `--c-link` and `--c-text` are from the `$color-scheme` map of [_variables.scss](#_variablesscss).
 * `--ff-header` and `--ff-text` are from the `$font-family` map of [_variables.scss](#_variablesscss).
-* `--g-baseline`, `--g-column-gap`, `--g-column-width`, `--g-columns` and `--g-row-gap` are from the `$grid` map of [_variables.scss](#_variablesscss).
+* `--gd-baseline`, `--gd-column-gap`, `--gd-column-width`, `--gd-columns` and `--gd-row-gap` are from the `$grid` map of [_variables.scss](#_variablesscss).
 
 Also:
 * `@include declare-font-face` creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](#_variablesscss).
@@ -214,7 +214,7 @@ Also:
 * `:root` has `font-size: 62.5%` so that `1rem` is `10px`.
 * The body has `null` as the `font-size` value.
 * `img` has `display: block` so that if it doesn't load, it occupies it's layout space. **This ONLY happens if `height` and `width` are set in HTML attributes or CSS**. If this declaration is annoying you, just remove it.
-* `.grid` has default grid declarations, adjust them to your needs. Note that `var(--g-columns)` is not defined here, it's defined at ##########.
+* `.grid` has default grid declarations, adjust them to your needs. Note that `var(--gd-columns)` is not defined here, it's defined at ##########.
 * Feel free to add `.h4, h4`, `.h5, h5` and `.h6, h6` if you need them. Don't forget to add them also in `.heading, dt, h1, h2, h3, legend, th`.
 * `.heading, dt, h1, h2, h3, legend, th` have `null` as the `font-weight` value.
 
