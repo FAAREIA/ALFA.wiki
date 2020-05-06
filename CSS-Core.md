@@ -12,15 +12,16 @@
 * This file is where you put all your functions.
 * It has only 2 predefined functions.
 
-#### `get-map-key`
+#### `@function get-map-key`
 * It accepts 2 arguments (`$map`, `$keys`).
 * This function returns the value of the last `$keys` item.
 
-#### `set-fz-relative-length`
+#### `@function set-fz-relative-length`
 * It accepts 3 arguments (`$font-size`, `$lengths`, `$unit: null`). Note that the last one has a default value.
 * This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
 * `$font-size` and `$lengths` must be unitless numbers.
 * `$unit` must be an unquoted string.
+* `fz` stands for `font-size`.
 
 **Example #1:**
 
@@ -63,7 +64,7 @@ We need to set margins based on the `font-size` of the tag.
 * This file is where you put all your mixins.
 * It has only 2 predefined mixins.
 
-#### `declare-custom-property`
+#### `@mixin declare-custom-property`
 * This mixin defines custom properties from a map or a single key.
 * It accepts 4 arguments (`$prefix`, `$map`, `$keys: null`, `$key-name-index: 1`). Note that the last two have a default value.
 * `$prefix` is the "group name" of the CSS variable.
@@ -143,7 +144,7 @@ $border-radius: (
 
 _Please read the SASS file for full understanding._
 
-#### `declare-font-face`
+#### `@mixin declare-font-face`
 * Creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](#_variablesscss).
 * It doesn't accept any arguments.
 
@@ -153,42 +154,30 @@ _Please read the SASS file for full understanding._
 
 ## [_variables.scss](#)
 
-* Feel free to add, modify, remove and/or rename anything from the maps.
+* Feel free to add, modify, remove and/or rename anything from this file.
 * If you modify a map, check [initial.scss](#initialscss) for missing maps and/or keys.
 
 #### `$animation-duration`
 * The old `$transition-duration` was renamed to a more generic way since transitions are animations too.
 * There are some predefined keys.
 
----
-
-### `$border-radius`
+#### `$border-radius`
 * There are some predefined keys without value.
 
----
-
-### `$color-scheme`
+#### `$color-scheme`
 * This map has another 3 maps, each one represents the available values of `prefers-color-scheme` media feature.
 * There are predefined keys without value in the `no-preference` map. The other two were left empty.
 
----
-
-### `$easing-function`
+#### `$easing-function`
 * This is an empty map, ready to get filled with easing functions used in transitions and animations.
 
----
-
-### `$font-face`
+#### `$font-face`
 VER WIKI
 
----
-
-### `$font-family`
+#### `$font-family`
 * There are some predefined keys without value. They are related to `$font-face` map.
 
----
-
-### `$grid`
+#### `$grid`
 * There are some predefined keys without value.
 * `baseline` refers to the vertical rhythm of the site, think of it as the `line-height` of a paragraph. If you have a good designer, all the things of your site should lean on these virtual horizontal lines.
 * `column-gap` refers to the space in between columns.
@@ -196,7 +185,66 @@ VER WIKI
 * `columns` is a map that refers to the number of columns used on your design. It has some predefined keys without value.
 * `row-gap` refers to the space in between rows.
 
+#### `$z-index`
+* There are some predefined keys with values.
+
 ---
 
-### `$z-index`
-* There are some predefined keys with values.
+## [initial.scss](#)
+
+**Remember that all `null` values are there to get defined**. Some are mandatory, like the `font-size` of `body`, and others like those of `::selection` are not.
+
+In this file we can see the use of some custom properties like:
+* `--c-header`, `--c-link` and `--c-text` are from the `$color-scheme` map of [_variables.scss](#_variablesscss).
+* `--ff-header` and `--ff-text` are from the `$font-family` map of [_variables.scss](#_variablesscss).
+* `--g-baseline`, `--g-column-gap`, `--g-column-width`, `--g-columns` and `--g-row-gap` are from the `$grid` map of [_variables.scss](#_variablesscss).
+
+* `@include declare-font-face` creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](#_variablesscss).
+* `:root` initialy declare some custom properties from multiple maps located at [_variables.scss](#_variablesscss).
+* `:root` has `font-size: 62.5%` so that `1rem` is `10px`.
+* The body has `null` as the `font-size` value.
+* `img` has `display: block` so that if it doesn't load, it occupies it's layout space. **This ONLY happens if `height` and `width` are set in HTML attributes or CSS**. If this declaration is annoying you, just remove it.
+* `.grid` has default grid declarations, adjust them to your needs. Note that `var(--g-columns)` is not defined here, it's defined at ##########.
+* Feel free to add `.h4, h4`, `.h5, h5` and `.h6, h6` if you need them. Don't forget to add them also in `.heading, dt, h1, h2, h3, legend, th`.
+* `.heading, dt, h1, h2, h3, legend, th` have `null` as the `font-weight` value.
+
+---
+
+## [reset.scss](#)
+
+#### `a`
+Removed default `text-decoration` since, even if you end up using it, not every link will have this property.
+
+#### `blockquote, body, dd, dialog, dl, fieldset, figure, h1, h2, h3, h4, h5, h6, hr, ol, p, pre, textarea, ul`
+Removed default `margin`.
+
+#### `button, input, pre, select, textarea`
+These tags didn't inherit `font-family` from the body.
+
+#### `button, input, select, small, textarea`
+These tags didn't inherit `font-size` from the body.
+
+#### `button[type="button"]`
+* Removed default `background-color` with `background` shorthand only for `[type="button"]`.
+* If `button` has another type, or it doesn't have a type at all (defaults to `[type="submit"]`), you will surely define its style in its corresponding module.
+
+#### `button[type="button"], fieldset, hr, iframe`
+* Removed default `border`.
+* If `button` has another type, or it doesn't have a type at all (defaults to `[type="submit"]`), you will surely define its style in its corresponding module.
+* In HTML5 `hr` represents a thematic break between paragraph-level elements. This tag is not only a visual separator.
+* `dialog`, `input`, `progress`, `select` and `textarea` also have a default `border` value but in case you use them, you will override this property in its corresponding module, either to reset it or to define its style.
+
+#### `button:not(:disabled), input[type="reset"]:not(:disabled), input[type="submit"]:not(:disabled)`
+Added `cursor: pointer` to non-disabled buttons.
+
+#### `fieldset, legend, ol, ul`
+* Removed default `padding`.
+* `button`, `dialog`, `input`, `option`, `select`, `td`, `textarea` and `th` also have a default `padding` value but in case you use them, you will override this property in its corresponding module, either to reset it or to define its style.
+
+#### `ol, ul`
+Removed default `list-style` since not every list will have this property.
+
+#### Aside
+* `line-height` should be reseted in `input`, `optgroup` (if you can), `option` (if you can), `select` and `textarea` but it's planned that you do it directly at `modules/form.scss`.
+* `button` also has a default `line-height` and should be reseted, but keep in mind that if it's less than its `height`, `line-height` is ignored.
+* `outline` was not reseted for accessibility reasons. These tags have it by default: `a`, `button`, `iframe`, `input`, `select`, `summary`, `textarea` and `video`. If you want to change it, add the modification at `modules/focus.scss`.
