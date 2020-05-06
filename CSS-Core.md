@@ -10,7 +10,7 @@
 ## [_functions.scss](#)
 
 * This file is where you put all your functions.
-* * If you don't understand a function, please read the SCSS file for full understanding.
+* If you don't understand a function, please read the SCSS file for full understanding.
 * It has only 2 predefined functions:
 
 #### `@function get-map-key`
