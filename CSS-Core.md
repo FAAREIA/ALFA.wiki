@@ -254,7 +254,7 @@ Also:
 #### `ol, ul`
 * Removed default `list-style` since not every list will have this property.
 
-#### Extra information
+#### Left out properties
 * `line-height` should be reseted in `input`, `optgroup` (if you can), `option` (if you can), `select` and `textarea` but it's planned that you do it directly at `modules/form.scss`.
 * `button` also has a default `line-height` and should be reseted, but keep in mind that if it's less than its `height`, `line-height` is ignored.
 * `outline` was not reseted for accessibility reasons. These tags have it by default: `a`, `button`, `iframe`, `input`, `select`, `summary`, `textarea` and `video`. If you want to change it, add the modification at `modules/focus.scss`.
