@@ -212,16 +212,16 @@ Also:
 ## [reset.scss](#)
 
 #### `a`
-Removed default `text-decoration` since, even if you end up using it, not every link will have this property.
+* Removed default `text-decoration` since, even if you end up using it, not every link will have this property.
 
 #### `blockquote, body, dd, dialog, dl, fieldset, figure, h1, h2, h3, h4, h5, h6, hr, ol, p, pre, textarea, ul`
-Removed default `margin`.
+* Removed default `margin`.
 
 #### `button, input, pre, select, textarea`
-These tags didn't inherit `font-family` from the body.
+* These tags didn't inherit `font-family` from the body.
 
 #### `button, input, select, small, textarea`
-These tags didn't inherit `font-size` from the body.
+* These tags didn't inherit `font-size` from the body.
 
 #### `button[type="button"]`
 * Removed default `background-color` with `background` shorthand only for `[type="button"]`.
@@ -234,16 +234,16 @@ These tags didn't inherit `font-size` from the body.
 * `dialog`, `input`, `progress`, `select` and `textarea` also have a default `border` value but in case you use them, you will override this property in its corresponding module, either to reset it or to define its style.
 
 #### `button:not(:disabled), input[type="reset"]:not(:disabled), input[type="submit"]:not(:disabled)`
-Added `cursor: pointer` to non-disabled buttons.
+* Added `cursor: pointer` to non-disabled buttons.
 
 #### `fieldset, legend, ol, ul`
 * Removed default `padding`.
 * `button`, `dialog`, `input`, `option`, `select`, `td`, `textarea` and `th` also have a default `padding` value but in case you use them, you will override this property in its corresponding module, either to reset it or to define its style.
 
 #### `ol, ul`
-Removed default `list-style` since not every list will have this property.
+* Removed default `list-style` since not every list will have this property.
 
-#### Aside
+#### Extra information
 * `line-height` should be reseted in `input`, `optgroup` (if you can), `option` (if you can), `select` and `textarea` but it's planned that you do it directly at `modules/form.scss`.
 * `button` also has a default `line-height` and should be reseted, but keep in mind that if it's less than its `height`, `line-height` is ignored.
 * `outline` was not reseted for accessibility reasons. These tags have it by default: `a`, `button`, `iframe`, `input`, `select`, `summary`, `textarea` and `video`. If you want to change it, add the modification at `modules/focus.scss`.
