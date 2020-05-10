@@ -3,14 +3,14 @@
 ---
 
 ### Used custom properties:
-* `--c-header`, `--c-link` and `--c-text` are from the `$color-scheme` map of [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
-* `--ff-header` and `--ff-text` are from the `$font-family` map of [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family).
-* `--gd-baseline`, `--gd-column-gap`, `--gd-column-width`, `--gd-columns` and `--gd-row-gap` are from the `$grid` map of [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#grid).
+* `--c-header`, `--c-link` and `--c-text` are from [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
+* `--ff-header` and `--ff-text` are from [`$font-family`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family).
+* `--gd-baseline`, `--gd-column-gap`, `--gd-column-width`, `--gd-columns` and `--gd-row-gap` are from [`$grid`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#grid).
 
 ---
 
 ### Details:
-* `@include declare-font-face` creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
+* `@include declare-font-face` creates a `@font-face` declaration for every font declared in [`$font-face`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
 * `:root` initialy declare some custom properties from multiple maps located at [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss).
 * `:root` has `font-size: 62.5%` so that `1rem` is `10px`.
 * The body has `null` as the `font-size` value.
