@@ -1,3 +1,4 @@
+* Global variables don't have a prefix.
 * Ids have the prefix `i`.
 * Classes don't have a prefix.
 * Tags have the prefix `t`.
