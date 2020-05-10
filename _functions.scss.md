@@ -1,5 +1,3 @@
-## _functions.scss
-
 * This file is where you put all your functions.
 * If you don't understand a function, please [read the SCSS file](https://github.com/FAAREIA/ALFA/blob/master/css/core/_functions.scss) for full understanding.
 * It has only 2 predefined functions:
