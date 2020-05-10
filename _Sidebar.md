@@ -1,0 +1,11 @@
+* css
+  * core
+    * _functions.scss
+    * _mixins.scss
+    * _variables.scss
+    * initial.scss
+    * reset.scss
+  * modules
+  * pages
+* js
+* img
