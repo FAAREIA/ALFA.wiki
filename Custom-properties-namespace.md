@@ -1,7 +1,7 @@
-* Global variables don't have a prefix.
-* Ids have the prefix `i`.
+* `:root` variables don't have a prefix.
+* Ids are prefixed with `i`.
 * Classes don't have a prefix.
-* Tags have the prefix `t`.
+* Tags are prefixed with `t`.
 * Hypens are kept.
 * Spaces are replaced by two hypens.
 * Attributes, pseudo-classes and pseudo-elements are separated by underscores and don't have a prefix. It shouldn't collision with class names if you name them accordingly.
