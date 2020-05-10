@@ -5,7 +5,7 @@
 ---
 
 #### [`@mixin declare-custom-property`](#mixin-declare-custom-property)
-* This mixin defines custom properties from a map or a single key.
+* This mixin defines custom properties from a map or a single key. It uses [`@function get-map-key`](https://github.com/FAAREIA/ALFA/wiki/_functions.scss#function-get-map-key).
 * It accepts 4 arguments (`$prefix`, `$map`, `$keys: null`, `$key-name-index: 1`). Note that the last two have a default value.
 * `$prefix` is the "group name" of the CSS variable.
 * `$map` is the map where the keys and values are extracted.
