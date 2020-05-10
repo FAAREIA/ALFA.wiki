@@ -10,7 +10,7 @@
 ---
 
 ### [Details](#details)
-* `@include declare-font-face` creates a `@font-face` declaration for every font declared in [`$font-face`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
+* [`@include declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-font-face) creates a `@font-face` declaration for every font declared in [`$font-face`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
 * `:root` initialy declare some custom properties from multiple maps located at [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss).
 * `:root` has `font-size: 62.5%` so that `1rem` is `10px`.
 * The body has `null` as the `font-size` value.
