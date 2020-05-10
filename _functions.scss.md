@@ -11,9 +11,9 @@
 ---
 
 #### [`@function set-font-relative-length`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_functions.scss)
-* It accepts 3 arguments (`$value`, `$lengths`, `$unit: null`). Note that the last one has a default value.
-* This function returns one or multiple values based on `$value` and `$lengths`. The math is: `$length / $value`.
-* `$value` and `$lengths` must be unitless numbers.
+* It accepts 3 arguments (`$font-value`, `$lengths`, `$unit: null`). Note that the last one has a default value.
+* This function returns one or multiple values. The math is: `($length / $font-value) + $unit`.
+* `$font-value` and `$lengths` must be unitless numbers.
 * `$unit` must be an unquoted string.
 
 **Example #1:**
