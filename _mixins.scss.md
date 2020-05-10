@@ -4,7 +4,7 @@
 
 ---
 
-#### [`@mixin declare-custom-property`](#declare-custom-property)
+#### [`@mixin declare-custom-property`](#)
 * This mixin defines custom properties from a map or a single key.
 * It accepts 4 arguments (`$prefix`, `$map`, `$keys: null`, `$key-name-index: 1`). Note that the last two have a default value.
 * `$prefix` is the "group name" of the CSS variable.
@@ -80,7 +80,7 @@ $border-radius: (
 
 ---
 
-#### [`@mixin declare-font-face`](#declare-font-face)
+#### [`@mixin declare-font-face`](#)
 * Creates a `@font-face` declaration for every font declared in [`$font-face`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face) map.
 * This mixin also uses [`$font-family`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family) keys.
 * It doesn't accept any arguments.
