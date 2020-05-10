@@ -1,6 +1,22 @@
 Here we explain the details of every reseted property and why some were [excluded](#excluded-properties).
 
 ---
+
+### [Excluded properties](#excluded-properties)
+
+#### `line-height`
+* These tags have it by default: `button`, `input`, `optgroup`, `option`, `select` and `textarea`.
+* Keep in mind that `input`, `optgroup`, `option` and `select` ignores the property. 
+* `button` only ignores this property if its value is less than its `height`.
+* `button` `line-height` should be defined in its corresponding module.
+* In [`modules/form.scss`](#) `line-height` is defined for `.form-control` and `textarea`.
+
+#### `outline`
+* This property was not reseted for accessibility reasons.
+* These tags have it by default: `a`, `button`, `iframe`, `input`, `select`, `summary`, `textarea` and `video`.
+* If you want to change it, add the modification at [`modules/focus.scss`](#).
+
+---
 #### `a`
 * Removed default `text-decoration` since, even if you end up using it, not every link will have this property.
 
@@ -48,11 +64,3 @@ Here we explain the details of every reseted property and why some were [exclude
 
 #### `ol, ul`
 * Removed default `list-style` since not every list will have this property.
-
----
-
-### [Excluded properties](#excluded-properties)
-* `line-height` should be reseted in `button`, `input`, `optgroup`, `option`, `select` and `textarea`. Keep in mind that most of these tags will ignore the `line-height` declaration.
-* `textarea` `line-height` is reseted in its corresponding file [`modules/form.scss`](#).
-* `button` `line-height` is ignored only if it's less than its `height`.
-* `outline` was not reseted for accessibility reasons. These tags have it by default: `a`, `button`, `iframe`, `input`, `select`, `summary`, `textarea` and `video`. If you want to change it, add the modification at [`modules/focus.scss`](#).
