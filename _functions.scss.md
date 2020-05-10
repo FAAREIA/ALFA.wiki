@@ -4,13 +4,13 @@
 
 ---
 
-#### `@function get-map-key`
+#### [`@function get-map-key`](#get-map-key)
 * It accepts 2 arguments (`$map`, `$keys`).
 * This function returns the value of the last `$keys` item.
 
 ---
 
-#### `@function set-font-size-relative-length`
+#### [`@function set-font-size-relative-length`](#set-font-size-relative-length)
 * It accepts 3 arguments (`$font-size`, `$lengths`, `$unit: null`). Note that the last one has a default value.
 * This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
 * `$font-size` and `$lengths` must be unitless numbers.
