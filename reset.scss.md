@@ -51,7 +51,7 @@ Here we explain the details of every reseted property and why some were excluded
 
 ---
 
-#### [Excluded properties](#excluded-properties)
+### [Excluded properties](#excluded-properties)
 * `line-height` should be reseted in `button`, `input`, `optgroup`, `option`, `select` and `textarea`. Keep in mind that most of these tags will ignore the `line-height` declaration.
 * `textarea` `line-height` is reseted at [`modules/form.scss`](#).
 * `button` `line-height` is ignored only if it's less than its `height`.
