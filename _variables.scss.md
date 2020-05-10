@@ -28,14 +28,14 @@
 
 #### [`$font-face`](#font-face)
 * VER WIKI
-* `@mixin declare-font-face` uses this map.
+* [`@mixin declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#declare-font-face) uses this map.
 
 ---
 
 #### [`$font-family`](#font-family)
 * It has some predefined keys with an empty list value. These keys are the same as in `$font-face` map.
 * The default value is a list because you always need a backup font and you must separate them by comma.
-* `@mixin declare-font-face` use these keys.
+* [`@mixin declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#declare-font-face) use these keys.
 
 ---
 
