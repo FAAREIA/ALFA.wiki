@@ -10,10 +10,10 @@
 
 ---
 
-#### [`@function set-font-size-relative-length`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_functions.scss)
-* It accepts 3 arguments (`$font-size`, `$lengths`, `$unit: null`). Note that the last one has a default value.
-* This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
-* `$font-size` and `$lengths` must be unitless numbers.
+#### [`@function set-font-relative-length`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_functions.scss)
+* It accepts 3 arguments (`$value`, `$lengths`, `$unit: null`). Note that the last one has a default value.
+* This function returns one or multiple values based on `$value` and `$lengths`. The math is: `$length / $value`.
+* `$value` and `$lengths` must be unitless numbers.
 * `$unit` must be an unquoted string.
 
 **Example #1:**
@@ -22,7 +22,7 @@ We want a 2.1rem line-height, but we want it to be relative to `h1` tag, not to 
 ```SCSS
 h1 {
 	font-size: 4.8rem;
-	line-height: set-font-size-relative-length(4.8, 2.1);
+	line-height: set-font-relative-length(4.8, 2.1);
 }
 ```
 ```CSS
@@ -38,7 +38,7 @@ We need to set margins based on the `font-size` of the tag.
 ```SCSS
 .paragraph {
 	font-size: 2rem;
-	margin: set-font-size-relative-length(2, 1 2 0 1.5, em);
+	margin: set-font-relative-length(2, 1 2 0 1.5, em);
 }
 ```
 ```CSS
