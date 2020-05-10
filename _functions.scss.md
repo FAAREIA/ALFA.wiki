@@ -1,0 +1,51 @@
+## _functions.scss
+
+* This file is where you put all your functions.
+* If you don't understand a function, please [read the SCSS file](https://github.com/FAAREIA/ALFA/blob/master/css/core/_functions.scss) for full understanding.
+* It has only 2 predefined functions:
+
+---
+
+#### `@function get-map-key`
+* It accepts 2 arguments (`$map`, `$keys`).
+* This function returns the value of the last `$keys` item.
+
+---
+
+#### `@function set-font-size-relative-length`
+* It accepts 3 arguments (`$font-size`, `$lengths`, `$unit: null`). Note that the last one has a default value.
+* This function returns one or multiple values based on `$font-size` and `$lengths`. The math is: `$length / $font-size`
+* `$font-size` and `$lengths` must be unitless numbers.
+* `$unit` must be an unquoted string.
+
+**Example #1:**
+
+We want a 2.1rem line-height, but we want it to be relative to `h1` tag, not to the `:root` `font-size` value.
+```SCSS
+h1 {
+	font-size: 4.8rem;
+	line-height: set-font-size-relative-length(4.8, 2.1);
+}
+```
+```CSS
+h1 {
+	font-size: 4.8rem;
+	line-height: 0.4375;
+}
+```
+
+**Example #2:**
+
+We need to set margins based on the `font-size` of the tag.
+```SCSS
+.paragraph {
+	font-size: 2rem;
+	margin: set-font-size-relative-length(2, 1 2 0 1.5, em);
+}
+```
+```CSS
+.paragraph {
+	font-size: 2rem;
+	margin: 0.5em 1em 0 0.75em;
+}
+```
