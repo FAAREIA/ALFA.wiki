@@ -16,7 +16,7 @@
 
 **Example #1:**
 
-Create a custom property from each key of the `$z-index` map.
+Create a custom property from each key of the [`$z-index`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#z-index).
 ```SCSS
 @include declare-custom-property("z", $z-index);
 ```
@@ -30,7 +30,7 @@ Create a custom property from each key of the `$z-index` map.
 
 **Example #2:**
 
-Create a custom property from each key of the `no-preference` submap.
+Create a custom property from each key of the `no-preference` map in [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
 ```SCSS
 @include declare-custom-property("c", $color-scheme, "no-preference");
 ```
@@ -44,7 +44,7 @@ Create a custom property from each key of the `no-preference` submap.
 
 **Example #3:**
 
-Create a custom property from a specific key of the `no-preference` submap.
+Create a custom property from a specific key of the `no-preference` map in [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
 
 Here the number `2` refers to `primary`, as `"no-preference" "primary"` is a list of 2 items.
 ```SCSS
