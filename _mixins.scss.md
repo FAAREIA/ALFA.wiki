@@ -82,4 +82,5 @@ $border-radius: (
 
 #### [`@mixin declare-font-face`](#declare-font-face)
 * Creates a `@font-face` declaration for every font declared in `$font-face` at [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
+* This mixin also uses `$font-family` from [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family).
 * It doesn't accept any arguments.
