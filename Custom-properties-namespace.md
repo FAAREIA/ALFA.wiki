@@ -1,4 +1,4 @@
-* `:root` variables don't have a prefix.
+* Global variables don't have a prefix.
 * Ids are prefixed with `i`.
 * Classes don't have a prefix.
 * Tags are prefixed with `t`.
@@ -8,6 +8,7 @@
 * Classes or ids that belongs to the same tag are separated by underscores.
 * Properties goes at the end, separated by two hypens and abbreviated like Emmet abbreviations.
 * `@keyframes` have the prefix `kf`.
+* Custom properties don't need to follow the specificity tree to be unique.
 
 ---
 
@@ -32,6 +33,24 @@ h2#with-image.heading [data-tabs="8"] {
 .text:hover::before {
 	content: var(--text_hover_before--cnt, "Empty");
 }
+```
+
+---
+
+### Avoiding the specificity tree
+```SCSS
+.tooltip{
+	&:hover {
+		--tooltip--op: 1;
+	}
+	&::before {
+		opacity: var(--tooltip--op, 0);
+		// `--tooltip_before--op` should have been the name, but it's not
+		// necessary since it won't collide with any other var from this class.
+	}
+}
+
+
 ```
 
 ---
