@@ -16,8 +16,8 @@
 ---
 
 #### [`$color-scheme`](#color-scheme)
-* This map has another 3 maps, each one represents the available values of `prefers-color-scheme` media feature.
-* There are predefined keys without value in the `no-preference` map. The other two were left empty.
+* It has 2 maps, each one represents the available values of `prefers-color-scheme` media feature. `no-preference` was excluded since it's like a default value.
+* There are predefined keys without value in the `light` map. The other is empty.
 
 ---
 
