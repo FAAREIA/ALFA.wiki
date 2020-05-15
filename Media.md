@@ -16,9 +16,9 @@
 ---
 
 ### [max-width-77.99em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/max-width-77.99em.scss)
-* This file is for the styles of tablets and mobiles. Split them if you need it.
+* This file is for tablet and mobile styles. Split them if you need it.
 * Feel free to modify the boundaries from where tablet begins and mobile ends.
-* By default it creates a custom property for the number of columns of the grid, for both tablet and mobile.
+* By default it creates a custom property for the number of columns of the grid for tablet only. Mobile columns are included as a default value in `.grid` at [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss).
 
 ---
 
