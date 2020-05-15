@@ -15,6 +15,9 @@
 * `:root` has `font-size: 62.5%` so that `1rem` is `10px`.
 * The body has `null` as the `font-size` value.
 * `img` has `display: block` so that if it doesn't load, it occupies it's layout space. **This ONLY happens if `height` and `width` are set in HTML attributes or CSS**. If this declaration is annoying you, just remove it.
-* `.grid` has default grid declarations, adjust them to your needs. Note that `var(--gd-columns, get-map-key($grid, "columns" "mobile"))` has a default value and that `--gd-columns` are declared at [`max-width-77.99em.scss`](https://github.com/FAAREIA/ALFA/wiki/Media#max-width-7799emscss) and [`min-width-78em.scss`](https://github.com/FAAREIA/ALFA/wiki/Media#min-width-78emscss).
+* `.grid` has default grid declarations, adjust them to your needs.
+* Also note that:
+  * `var(--gd-columns, get-map-key($grid, "columns" "mobile"))` has a default value.
+  * `--gd-columns` are declared at [`max-width-77.99em.scss`](https://github.com/FAAREIA/ALFA/wiki/Media#max-width-7799emscss) and [`min-width-78em.scss`](https://github.com/FAAREIA/ALFA/wiki/Media#min-width-78emscss).
 * Feel free to add `.h4, h4`, `.h5, h5` and `.h6, h6` if you need them. Don't forget to add them also in `.heading, dt, h1, h2, h3, legend, th`.
 * `.heading, dt, h1, h2, h3, legend, th` have `null` as the `font-weight` value.
