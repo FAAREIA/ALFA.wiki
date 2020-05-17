@@ -52,11 +52,11 @@
 
 ### [alert.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/alert.scss)
 * This file has the basics for an alert message.
-* It expects the following HTML structure: `dialog.alert.error.fixed[aria-role="alertdialog"]>p{Error alert message}+button.close[type="button"]>svg`.
-* `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts.
+* It expects the following HTML structure: `dialog.alert.error.fixed[aria-role="alertdialog"]>p{Error alert message}+button.close-button[type="button"]>svg`.
+* `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts, even though it's not supported by Firefox nor Safari yet.
 * `.error`, `.success` and `.warning` are the different predefined kinds of alert. They are also at [_variables.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss).
 * `.fixed` sets `position: fixed` to the alert.
-* `.close` only positions the element. The other properties are in [button.scss](#button.scss)
+* `.close-button` only positions the element. The other properties are in [button.scss](#button.scss)
 * `.heading` simply inherits `color`. This class is first defined at [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss).
 
 ---
@@ -72,9 +72,9 @@
 ---
 
 ### [button.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/button.scss)
-* `.button` and `.close` are predefined classes.
+* `.button` and `.close-button` are predefined classes.
 * The classes have a few default basic properties with `null` value.
-* Note that `.close` has the `fill` property, as it expect to have an `svg` for the icon.
+* Note that `.close-button` has the `fill` property, as it expects to have an `svg` for the icon.
 
 ---
 
@@ -107,8 +107,8 @@
 
 ### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
 * It has predefined classes.
-* It excpects the following HTML structure: `dialog.modal>.content+button.close[type="button"]>svg`
-* `dialog` is the correct semantic option for the modals.
+* It expects the following HTML structure: `dialog.modal>.content+button.close-button[type="button"]>svg`
+* `dialog` is the correct semantic option for the modals, even though it's not supported by Firefox nor Safari yet.
 
 ---
 
