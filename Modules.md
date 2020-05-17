@@ -52,10 +52,12 @@
 
 ### [alert.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/alert.scss)
 * This file has the basics for an alert message.
-* `.error`, `.success` and `.warning` are the different predefined kinds of alert. They are also at [variables.scss](#).
+* It expects the following HTML structure: `dialog.alert.error.fixed[aria-role="alertdialog"]>p{Error alert message}+button.close[type="button"]>svg`.
+* `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts.
+* `.error`, `.success` and `.warning` are the different predefined kinds of alert. They are also at [_variables.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss).
 * `.fixed` sets `position: fixed` to the alert.
-* `.heading` simply inherits `color`. This class is first defined at [initial.scss](#).
-* Modifications you may do: add `animation`, add `box-shadow` to `.fixed`, put `box-sizing: border-box` as default and not only for `.fixed`...
+* `.close` only positions the element. The other properties are in [button.scss](#button.scss)
+* `.heading` simply inherits `color`. This class is first defined at [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss).
 
 ---
 
@@ -70,7 +72,9 @@
 ---
 
 ### [button.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/button.scss)
-* ############################
+* `.button` and `.close` are predefined classes.
+* The classes have a few default basic properties with `null` value.
+* Note that `.close` has the `fill` property, as it expect to have an `svg` for the icon.
 
 ---
 
@@ -102,7 +106,9 @@
 ---
 
 ### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
-*
+* It has predefined classes.
+* It excpects the following HTML structure: `dialog.modal>.content+button.close[type="button"]>svg`
+* `dialog` is the correct semantic option for the modals.
 
 ---
 
