@@ -27,8 +27,50 @@
 ---
 
 #### [`$font-face`](#font-face)
-* VER WIKI
+* In this map you can set the fonts you want to load and for which family. Note that the submaps names are the same as the [`$font-family`](#font-family) keys.
 * [`@mixin declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-font-face) uses this map.
+
+**Full example:**
+
+```SCSS
+// Some values are in parentheses so they are treated as 1 item of the list.
+
+$font-face: (
+	"alternative": (
+		"font-display": swap,
+		"font-stretch": null,
+		"font-style": normal,
+		"font-variant": null,
+		"font-variation-settings": null,
+		"font-weight": 800,
+		"src": url("https://example.com/path/font.woff2") format("woff2"),
+		"unicode-range": null
+	),
+	"header": (
+		"font-display": swap block block,
+		"font-stretch": null null null,
+		"font-style": normal normal italic,
+		"font-variant": null null null,
+		"font-variation-settings": null null null,
+		"font-weight": 400 700 700,
+		"src":	(url("../fonts/Roboto-Regular.ttf") format("truetype"))
+			(url("../fonts/Roboto-Bold.ttf") format("truetype"))
+			(url("../fonts/Roboto-BoldItalic.ttf") format("truetype")),
+		"unicode-range": null null null
+	),
+	"text": (
+		"font-display": fallback optional,
+		"font-stretch": normal condensed,
+		"font-style": normal italic,
+		"font-variant": (no-common-ligatures proportional-nums) small-caps,
+		"font-variation-settings": normal ("wght" 400, "wdth" 300),
+		"font-weight": 400 900,
+		"src":	(local("Cairo Regular"), url("../fonts/Cairo-Regular.ttf") format("truetype"))
+			(local("Cairo Black"), url("../fonts/Cairo-Black.ttf") format("truetype")),
+		"unicode-range": U+ff?? (U+000-49F, U+2000-27FF, U+2900-2BFF, U+1D400-1D7FF)
+	)
+);
+```
 
 ---
 
