@@ -6,6 +6,7 @@
 * [animation.scss](#animationscss)
 * [article.scss](#articlescss)
 * [button.scss](#buttonscss)
+* [cross-browser.scss](#crossbrowserscss)
 * [focus.scss](#focusscss)
 * [form.scss](#formscss)
 * [list.scss](#listscss)
@@ -26,9 +27,9 @@
 
 ### TL;DR
 * The empty files are only there to organize.
-* Files with CSS have predefined ids or classes and some expect a basic HTML structure.
+* Some files have predefined ids and classes and in some cases, they expect an HTML structure.
 * Properties with `null` values expects to get defined.
-* You can rewrite or delete any module. They are only there to provide a basic styles.
+* You can rewrite or delete any module. They are only there to provide basic styles.
 
 ---
 
@@ -36,6 +37,7 @@
 * [advertising.scss](#advertisingscss)
 * [animation.scss](#animationscss)
 * [article.scss](#articlescss)
+* [cross-browser.scss](#crossbrowserscss)
 * [list.scss](#listscss)
 * [logotype.scss](#logotypescss)
 * [pagination.scss](#paginationscss)
@@ -51,13 +53,16 @@
 ---
 
 ### [alert.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/alert.scss)
-* This file has the basics for an alert message.
-* It expects the following HTML structure: `dialog.alert.error.fixed[aria-role="alertdialog"]>p{Error alert message}+button.close-button[type="button"]>svg`.
-* `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts, even though it's not supported by Firefox nor Safari yet.
-* `.error`, `.success` and `.warning` are the different predefined kinds of alert. They are also at [_variables.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss).
+* This file has the basics for an alert dialog.
+* `.close` should run an animation. It is required by [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so that it removes `[open]`.
+* `.error`, `.success` and `.warning` are the different predefined kinds of alert. The same names can be found as keys in [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
 * `.fixed` sets `position: fixed` to the alert.
-* `.close-button` only positions the element. The other properties are in [button.scss](#button.scss)
+* `[open]` makes the alert visible.
+* `.close-button` only positions the element. The other properties are in [button.scss](#button.scss).
 * `.heading` simply inherits `color`. This class is first defined at [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss).
+* It expects the following HTML structure: `dialog.alert.error.fixed[aria-role="alertdialog"]>p{Error alert message}+button.close-button[type="button"]>svg`.
+* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so `.close-button` works. Note that the code expects a `document fragment` (template node clone) as an argument but there is no other function to handle how to clone it or append it.
+* `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts, even though it's not supported by Firefox nor Safari yet.
 
 ---
 
@@ -78,6 +83,12 @@
 
 ---
 
+### [cross-browser.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/crossbrowser.scss)
+* Empty file where to put the necessary cross browser styles.
+* Grouping these styles is an advantage to remove them in the future.
+
+---
+
 ### [focus.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/focus.scss)
 * This file should handle `:focus`, thus `outline` declarations too. Take a look at [reset.scss](https://github.com/FAAREIA/ALFA/wiki/reset.scss#excluded-properties) for more information.
 * `[tabindex="-1"]` can't be focused with TAB navigation but can be with JS. Setting `outline: 0` handle this case.
@@ -87,8 +98,8 @@
 ### [form.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/form.scss)
 * `.form-control` is the predefined class for most of the form controls.
 * `.form-control.file` are two predefined classes to make `input[type="file"]` customized.
-* `.form-control.file` CSS expects this basic HTML structure: `.form-control.file[data-file][data-placeholder="Choose a file"]>input.form-control[type="file"]`.
-* `.form-control.file` requires [`input-file.js`](###################) to update `[data-file]` attribute on file selection.
+* `.form-control.file` expects the following HTML structure: `.form-control.file[data-file][data-placeholder="Choose a file"]>input.form-control[type="file"]`.
+* `.form-control.file` requires [input-file.js](https://github.com/FAAREIA/ALFA/blob/master/js/input-file.js) to update `[data-file]` attribute on file selection.
 * `.form-description` is the predefined class for a form control description.
 * `.form-group` is the container class for labels and form controls.
 * There are a few predefined styles for `input[type="checkbox"]`, `input[type="radio"]`, `label[for]`, `select[multiple]` and `textarea`.
@@ -106,16 +117,20 @@
 ---
 
 ### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
-* It has predefined classes.
+* `.close` should run an animation. It is required by [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so that it removes `[open]`.
+* `[open]` makes the modal visible.
+* `.close-button` only positions the element. The other properties are in [button.scss](#button.scss).
+* `.content` is the container of the content.
 * It expects the following HTML structure: `dialog.modal>.content+button.close-button[type="button"]>svg`
+* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so `.close-button` works. Note that the code expects a `document fragment` (template node clone) as an argument but there is no other function to handle how to clone it or append it.
 * `dialog` is the correct semantic option for the modals, even though it's not supported by Firefox nor Safari yet.
 
 ---
 
 ### [navigation.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/navigation.scss)
 * `#burger` and `#nav` are predefined ids.
-* `#burger` expects this basic HTML structure: `button#burger[type="button"]>span+span{Open or close navigation}+span`.
-* `#nav` expects this basic HTML structure: `nav#nav>ol`.
+* `#burger` expects the following HTML structure: `button#burger[type="button"]>span+span{Open or close navigation}+span`.
+* `#nav` expects the following HTML structure: `nav#nav>ol`.
 
 ---
 
@@ -126,7 +141,7 @@
 
 ### [slideshow.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/slideshow.scss)
 * `.slideshow` and `.images` are predefined classes.
-* It expects this basic HTML structure: `.slideshow>ul.images`.
+* It expects the following HTML structure: `.slideshow>ul.images`.
 * `.slideshow` has `display: grid` to easily organize and overlay all the possible elements of a slideshow.
 
 ---
@@ -137,12 +152,12 @@
 ---
 
 ### [svg.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/svg.scss)
-* `max-height` and `max-width` are set to `100%` so that the SVG don't overflow its container.
+* `max-height` and `max-width` are set to `100%` so that the SVG doesn't overflow its container.
 
 ---
 
 ### [table.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/table.scss)
-* `.table-overflow` avoids `table` overflow if it's too wide for it's container.
+* `.table-overflow` avoids `table` overflow if it's too wide for its container.
 * `table` has a default `border-collapse: collapse`, since 99% of the possible use cases will need this for styling.
 
 ---
@@ -153,9 +168,8 @@
 ---
 
 ### [tooltip.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/tooltip.scss)
-* `.tooltip`, `.bottom`, `.left`, `.right` and `.top` are predefined classes.
 * `.bottom`, `.left`, `.right` and `.top` are the available positions.
-* It expects this basic HTML structure: `span.tooltip.left[data-tooltip="Short text"]{hello tooltip}`.
+* It expects the following HTML structure: `span.tooltip.left[data-tooltip="Short text"]{hello tooltip}`.
 
 ---
 
