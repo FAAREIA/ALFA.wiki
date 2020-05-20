@@ -1,28 +1,27 @@
 ### Index
 * [brand-name.svg](#brandnamesvg)
-* [constant.svg](#constantsvg)
-* [favicon](#favicon)
+* [favicon.svg](#faviconsvg)
+* [pinned-tab-icon.svg](#pinned-tab-iconsvg)
+* [symbols.svg](#symbolssvg)
 
 ---
 
-### [brand-name.svg](https://github.com/FAAREIA/ALFA/blob/master/img/brand-name.svg?short_path=e69de29)
-Site's logo
+### [brand-name.svg](https://github.com/FAAREIA/ALFA/blob/master/img/brand-name.svg)
+* Sites logotype.
+* [logotype.scss](https://github.com/FAAREIA/ALFA/wiki/modules#logotypescss) is its corresponding css module.
 
 ---
 
-### [constant.svg](https://github.com/FAAREIA/ALFA/blob/master/img/constant.svg?short_path=2c70438)
-This file is an [SVG sprite](https://css-tricks.com/svg-symbol-good-choice-icons/).
-* Every icon or logo must be a `<symbol>`
-* There are some predefined icons and logos like Android, Apple, Facebook, Twitter, etc
-
-**Crossbrowsing**
-* [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library must be included for the sprite to work
-* Any vector with any type of gradient can't be within `constant.svg`, they must be on their own
+### [favicon.svg](https://github.com/FAAREIA/ALFA/blob/master/img/favicon.svg)
+* Sites favicon.
+* For light and dark mode versions, you may include a `<style>` inside or test if `media` attribute works in `<link ...>`.
 
 ---
 
-### favicon
-Site's favicon.
+### [pinned-tab-icon.svg](https://github.com/FAAREIA/ALFA/blob/master/img/pinned-tab-icon.svg)
+* This file is for Safari only. [Check documentation](https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/pinnedTabs/pinnedTabs.html).
 
-**Crossbrowsing**
-* SVG file is almost unsupported. [Check](http://caniuse.com/#feat=link-icon-svg)
+---
+
+### [symbols.svg](https://github.com/FAAREIA/ALFA/blob/master/img/symbols.svg)
+* This file is like an SVG sprite, every `<symbol>` is an SVG, but without the `<svg>` main tag.
