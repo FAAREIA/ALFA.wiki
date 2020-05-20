@@ -1,3 +1,12 @@
+### Index
+* [TL;DR](#tldr)
+* [`@mixin declare-custom-property`](#mixin-declare-custom-property)
+* [`@mixin declare-font-face`](#mixin-declare-font-face)
+* [Mixins used through files](#mixins-used-through-files)
+
+---
+
+### TL;DR
 * This file is where you put all your mixins.
 * If you don't understand a mixin, please [read the SCSS file](https://github.com/FAAREIA/ALFA/blob/master/css/core/_mixins.scss).
 
@@ -27,9 +36,9 @@ Create a custom property from each key of [`$z-index`](https://github.com/FAAREI
 
 **Example #2:**
 
-Create a custom property from each key of the `light` map in [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
+Create a custom property from each key of the `light` map in [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme). Note that `$key-name-index` argument is ignored.
 ```SCSS
-@include declare-custom-property("c", $color-scheme, "light");
+@include declare-custom-property("c", $color-scheme, "light", 8);
 ```
 ```CSS
 --c--primary: #FFFFFF;
@@ -52,30 +61,21 @@ Create a custom property from a specific key of the `light` map in [`$color-sche
 --c--light: #FFFFFF;
 ```
 
-**Example #4:**
-
-Create a custom property from a deep map. Note that `$key-name-index` argument is ignored since the last item of `$keys` is a map.
-
-```SCSS
-$border-radius: (
-	"theme": (
-		"dark": (
-			"large": (
-				"normal": 0.8rem
-			)
-		)
-	)
-);
-
-@include declare-custom-property("bdrs", $border-radius, "theme" "dark" "large", 2);
-```
-```CSS
---bdrs--normal: 0.8rem;
-```
-
 ---
 
 #### [`@mixin declare-font-face`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_mixins.scss)
 * It doesn't accept any arguments.
 * Creates a `@font-face` declaration for every font declared in [`$font-face`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
 * This mixin also uses [`$font-family`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family) keys.
+
+---
+
+### Mixins used through files
+* [`@mixin declare-custom-property`](#mixin-declare-custom-property):
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
+  * [max-width-77.99em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/max-width-77.99em.scss)
+  * [min-width-78em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/min-width-78em.scss)
+  * [prefers-color-scheme-dark.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-dark.scss)
+  * [prefers-color-scheme-light.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-light.scss)
+* [`@mixin declare-font-face`](#mixin-declare-font-face):
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
