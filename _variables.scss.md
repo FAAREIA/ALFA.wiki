@@ -1,5 +1,4 @@
 * Feel free to add, modify, remove and/or rename anything from this file.
-* If you modify a map, check [initial.scss](https://github.com/FAAREIA/ALFA/wiki/initial.scss#used-custom-properties) for missing maps and/or keys.
 * Please [read the SCSS file](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss) for full understanding.
 
 ---
