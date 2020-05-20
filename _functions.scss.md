@@ -1,5 +1,21 @@
+### Index
+* [TL;DR](#tldr)
+* [Functions used through files](#functions-used-through-files)
+* [`@function get-map-key`](#function-get-map-key)
+* [`@function set-font-relative-length`](#function-set-font-relative-length)
+
+---
+
+### TL;DR
 * This file is where you put all your functions.
 * If you don't understand a function, please [read the SCSS file](https://github.com/FAAREIA/ALFA/blob/master/css/core/_functions.scss).
+
+---
+
+### Functions used through files
+* [`@function get-map-key`](#function-get-map-key)
+  * [_mixins.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_mixins.scss)
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
 
 ---
 
