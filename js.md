@@ -1,37 +1,22 @@
 ### Index
-* [libraries](#libraries)
-* [constant.js](#constantjs)
-* [google-analytics.js](#google-analyticsjs)
-* [input-file.js](#input-filejs)
-* [tabs.js](#tabsjs)
+* [app.js](#appjs)
+* [gtag.js](#gtagjs)
+* [input-file.js](#inputfilejs)
 
 ---
 
-### [libraries](https://github.com/FAAREIA/ALFA/tree/master/js/libraries)
-This folder is for all the libraries used on the site. By default you will find:
-* [SVG for Everybody](https://github.com/jonathantneal/svg4everybody)
+### [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js)
+* `closeModal` function close the modal when `.close-button` is clicked.
+* `closeModal` expects a `css` close animation to end, so it can remove the `open` attribute. Note that you must specify the animation name at `if (e.animationName !== ) return;`. If not, delete that line, it will throw an error.
+* `closeModal` expects a `document fragment` (template node clone) as an argument but there is no other function to handle how to clone it or append it. [Check `<template>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+* `openCloseNav` is a basic function to toggle `.open` on `#nav`.
 
 ---
 
-### [constant.js](https://github.com/FAAREIA/ALFA/blob/master/js/constant.js)
-This file is for the code that is used in every page of the site.
-By default it has:
-* The code to launch [SVG for Everybody](https://github.com/jonathantneal/svg4everybody) library
-* The code for the responsive navigation. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#navigationscss)
-* The code for the close button of the alerts. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#alertscss)
-* The code to open and close modals. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#modalscss)
-
----
-
-### [google-analytics.js](https://github.com/FAAREIA/ALFA/blob/master/js/google-analytics.js)
-File for the Google Analytics code.
+### [gtag.js](https://github.com/FAAREIA/ALFA/blob/master/js/gtag.js)
+* Empty file where to put your Google Analytics code.
 
 ---
 
 ### [input-file.js](https://github.com/FAAREIA/ALFA/blob/master/js/input-file.js)
-File to make work an styled `input[type="file"]`. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#formscss)
-
----
-
-### [tabs.js](https://github.com/FAAREIA/ALFA/blob/master/js/tabs.js)
-Code for the tabs. [Check CSS module](https://github.com/FAAREIA/ALFA/wiki/CSS-.-modules#tabsscss)
+* File to include when you use an `input[type="file"]` on your site, and you want to be styled. Check [form.scss](https://github.com/FAAREIA/ALFA/wiki/modules#formscss).
