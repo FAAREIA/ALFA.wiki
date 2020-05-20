@@ -57,7 +57,7 @@
 
 #### [`$font-face`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * In this map you can set the fonts you want to load and for which family.
-* The submaps names are the same as in [`$font-family`](#font-family). They are use for the `font-family` declaration.
+* The submaps names must be the same as in [`$font-family`](#font-family).
 
 **Full example:**
 
