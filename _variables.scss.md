@@ -1,6 +1,6 @@
 ### Index
 * [TL;DR](#tldr)
-* [Variables used in files](#variables-used-through-files)
+* [Variables used through files](#variables-used-through-files)
 * [`$animation-duration`](#animation-duration)
 * [`$border-radius`](#border-radius)
 * [`$color-scheme`](#color-scheme)
