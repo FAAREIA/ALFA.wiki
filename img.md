@@ -1,5 +1,5 @@
 ### Index
-* [brand-name.svg](#brandnamesvg)
+* [brand-name.svg](#brand-namesvg)
 * [favicon.svg](#faviconsvg)
 * [pinned-tab-icon.svg](#pinned-tab-iconsvg)
 * [symbols.svg](#symbolssvg)
