@@ -11,7 +11,7 @@
 
 ---
 
-### [Details](#details)
+### Details
 * [`@include declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-font-face) creates a `@font-face` declaration for every font declared in [`$font-face`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
 * `:root` initialy declare some custom properties from multiple maps of [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss).
 * `:root` has `font-size: 62.5%` so that `1rem` is `10px`.
@@ -24,7 +24,7 @@
 
 ---
 
-### [Used custom properties](#used-custom-properties)
+### Used custom properties
 * `--c--header`, `--c--link` and `--c--text` are from [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
 * `--ff--header` and `--ff--text` are from [`$font-family`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family).
 * `--gd--baseline`, `--gd--column-gap`, `--gd--column-width` and `--gd--row-gap` are from [`$grid`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#grid).
