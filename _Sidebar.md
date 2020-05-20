@@ -6,5 +6,5 @@
   * [reset.scss](https://github.com/FAAREIA/ALFA/wiki/reset.scss)
 * [css/modules](https://github.com/FAAREIA/ALFA/wiki/modules)
 * css/pages
-* [js]((https://github.com/FAAREIA/ALFA/wiki/js)
-* [img]((https://github.com/FAAREIA/ALFA/wiki/img)
+* [js](https://github.com/FAAREIA/ALFA/wiki/js)
+* [img](https://github.com/FAAREIA/ALFA/wiki/img)
