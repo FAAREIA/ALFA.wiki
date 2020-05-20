@@ -19,7 +19,7 @@
 * `img` has `display: block` so that if it doesn't load, it occupies it's layout space. **This ONLY happens if `height` and `width` are set in HTML attributes or CSS**.
 * `.grid` has default grid declarations, adjust them to your needs.
 * `--gd--columns` is declared at [`max-width-77.99em.scss`](https://github.com/FAAREIA/ALFA/wiki/media#max-width-7799emscss) and [`min-width-78em.scss`](https://github.com/FAAREIA/ALFA/wiki/media#min-width-78emscss).
-* Feel free to add `.h4, h4`, `.h5, h5` and `.h6, h6` if you need them. Don't forget to also add them in `.heading, dt, h1, h2, h3, legend, th`.
+* Feel free to add `.h4, h4`, `.h5, h5` and `.h6, h6` if you need them.
 * `.heading, dt, h1, h2, h3, legend, th` have `null` as the `font-weight` value.
 
 ---
