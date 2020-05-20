@@ -1,6 +1,5 @@
 ### Index
 * [TL;DR](#tldr)
-* [Variables used through files](#variables-used-through-files)
 * [`$animation-duration`](#animation-duration)
 * [`$border-radius`](#border-radius)
 * [`$color-scheme`](#color-scheme)
@@ -9,27 +8,13 @@
 * [`$font-family`](#font-family)
 * [`$grid`](#grid)
 * [`$z-index`](#z-index)
+* [Variables used through files](#variables-used-through-files)
 
 ---
 
 ### TL;DR
 * Feel free to add, modify, remove and/or rename anything from this file.
 * Please [read the SCSS file](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss) for full understanding.
-
----
-
-### Variables used through files
-* [_mixins.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_mixins.scss):
-  * [`$font-face`](#font-face)
-  * [`$font-family`](#font-family)
-* [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss):
-  * [`$animation-duration`](#animation-duration)
-  * [`$border-radius`](#border-radius)
-  * [`$font-family`](#font-family)
-  * [`$grid`](#grid)
-  * [`$z-index`](#z-index)
-* [prefers-color-scheme-dark.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-dark.scss) and [prefers-color-scheme-light.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-light.scss):
-  * [`$color-scheme`](#color-scheme)
 
 ---
 
@@ -121,3 +106,25 @@ $font-face: (
 
 #### [`$z-index`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys with value.
+
+---
+
+### Variables used through files
+* [`$animation-duration`](#animation-duration):
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
+* [`$border-radius`](#border-radius):
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
+* [`$color-scheme`](#color-scheme):
+  * [prefers-color-scheme-dark.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-dark.scss)
+  * [prefers-color-scheme-light.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-light.scss)
+* [`$font-face`](#font-face):
+  * [_mixins.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_mixins.scss)
+* [`$font-family`](#font-family):
+  * [_mixins.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_mixins.scss)
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
+* [`$grid`](#grid):
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
+  * [max-width-77.99em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/max-width-77.99em.scss)
+  * [min-width-78em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/min-width-78em.scss)
+* [`$z-index`](#z-index):
+  * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
