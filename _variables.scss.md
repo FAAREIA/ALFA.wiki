@@ -1,13 +1,30 @@
+### Index
+* [TL;DR](#tldr)
+* [Variables used in files](#variables-used-through-files)
+* [$animation-duration`](#animation-duration)
+* [$border-radius`](#border-radius)
+* [$color-scheme`](#color-scheme)
+* [$easing-function`](#easing-function)
+* [$font-face`](#font-face)
+* [$font-family`](#font-family)
+* [$grid`](#grid)
+* [$z-index`](#z-index)
+
+---
+
+### TL;DR
 * Feel free to add, modify, remove and/or rename anything from this file.
 * Please [read the SCSS file](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss) for full understanding.
 
 ---
 
-### Maps used in files
+### Variables used through files
+* [_mixins.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/_mixins.scss):
+  * [`$font-face`](#font-face)
+  * [`$font-family`](#font-family)
 * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss):
   * [`$animation-duration`](#animation-duration)
   * [`$border-radius`](#border-radius)
-  * [`$font-face`](#font-face)
   * [`$font-family`](#font-family)
   * [`$grid`](#grid)
   * [`$z-index`](#z-index)
@@ -89,7 +106,6 @@ $font-face: (
 #### [`$font-family`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys with an empty list value. They are the same as in [`$font-face`](#font-face).
 * The default value is a list because you always need a backup font and you must separate them by comma.
-* [`@mixin declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-font-face) use these keys.
 
 ---
 
@@ -97,7 +113,7 @@ $font-face: (
 * It has some predefined keys without value.
 * `baseline` refers to the vertical rhythm of the site, think of it as the `line-height` of a paragraph. If you have a good designer, all the things of your site should lean on these virtual horizontal lines.
 * `column-gap` refers to the space in between columns.
-* `column-width` refers to the width of 1 or multiple columns of your design. Fill it with any valid value of `grid-template-columns` property.
+* `column-width` refers to the width of 1 or multiple columns of your design. Fill it with any valid value of [`grid-template-columns`](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns) property.
 * `columns` is a map that refers to the number of columns used on your design. It has some predefined keys without value.
 * `row-gap` refers to the space in between rows.
 
