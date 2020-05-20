@@ -3,33 +3,32 @@
 
 ---
 
-#### [`$animation-duration`](#animation-duration)
+#### [`$animation-duration`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * The old `$transition-duration` was renamed to a more generic way since transitions are animations too.
 * It has some predefined keys without value.
 * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss) use this map through [`@mixin declare-custom-property`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-custom-property).
 
 ---
 
-#### [`$border-radius`](#border-radius)
+#### [`$border-radius`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys without value.
 * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss) use this map through [`@mixin declare-custom-property`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-custom-property).
 
 ---
 
-#### [`$color-scheme`](#color-scheme)
-* Each submap represents the available values of `prefers-color-scheme` media feature. 
-* `no-preference` was excluded since it's like a default value.
+#### [`$color-scheme`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
+* Each submap represents the available values of `prefers-color-scheme` media feature. `no-preference` was excluded since it's like a default value.
 * There are predefined keys without value in the `light` submap.
 * [prefers-color-scheme-dark.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-dark.scss) and [prefers-color-scheme-light.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-light.scss) use this map.
 
 ---
 
-#### [`$easing-function`](#easing-function)
+#### [`$easing-function`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * This is an empty map, ready to get filled with easing functions used in transitions and animations.
 
 ---
 
-#### [`$font-face`](#font-face)
+#### [`$font-face`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * In this map you can set the fonts you want to load and for which family.
 * The submaps names are the same as in [`$font-family`](#font-family). They are use for the `font-family` declaration.
 * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss) use this map through [`@mixin declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-font-face).
@@ -78,7 +77,7 @@ $font-face: (
 
 ---
 
-#### [`$font-family`](#font-family)
+#### [`$font-family`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys with an empty list value. They are the same as in [`$font-face`](#font-face).
 * The default value is a list because you always need a backup font and you must separate them by comma.
 * [`@mixin declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-font-face) use these keys.
@@ -86,7 +85,7 @@ $font-face: (
 
 ---
 
-#### [`$grid`](#grid)
+#### [`$grid`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys without value.
 * `baseline` refers to the vertical rhythm of the site, think of it as the `line-height` of a paragraph. If you have a good designer, all the things of your site should lean on these virtual horizontal lines.
 * `column-gap` refers to the space in between columns.
@@ -97,6 +96,6 @@ $font-face: (
 
 ---
 
-#### [`$z-index`](#z-index)
+#### [`$z-index`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys with value.
 * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss) use this map through [`@mixin declare-custom-property`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-custom-property).
