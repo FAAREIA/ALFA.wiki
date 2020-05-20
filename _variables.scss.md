@@ -1,14 +1,14 @@
 ### Index
 * [TL;DR](#tldr)
 * [Variables used in files](#variables-used-through-files)
-* [$animation-duration`](#animation-duration)
-* [$border-radius`](#border-radius)
-* [$color-scheme`](#color-scheme)
-* [$easing-function`](#easing-function)
-* [$font-face`](#font-face)
-* [$font-family`](#font-family)
-* [$grid`](#grid)
-* [$z-index`](#z-index)
+* [`$animation-duration`](#animation-duration)
+* [`$border-radius`](#border-radius)
+* [`$color-scheme`](#color-scheme)
+* [`$easing-function`](#easing-function)
+* [`$font-face`](#font-face)
+* [`$font-family`](#font-family)
+* [`$grid`](#grid)
+* [`$z-index`](#z-index)
 
 ---
 
