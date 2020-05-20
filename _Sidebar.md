@@ -4,7 +4,7 @@
   * [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss)
   * [initial.scss](https://github.com/FAAREIA/ALFA/wiki/initial.scss)
   * [reset.scss](https://github.com/FAAREIA/ALFA/wiki/reset.scss)
-* css/modules
+* [css/modules](https://github.com/FAAREIA/ALFA/wiki/modules)
 * css/pages
-* js
-* img
+* [js]((https://github.com/FAAREIA/ALFA/wiki/js)
+* [img]((https://github.com/FAAREIA/ALFA/wiki/img)
