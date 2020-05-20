@@ -29,7 +29,7 @@
   * [`$grid`](#grid)
   * [`$z-index`](#z-index)
 * [prefers-color-scheme-dark.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-dark.scss) and [prefers-color-scheme-light.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-light.scss):
-  * [$color-scheme](#color-scheme)
+  * [`$color-scheme`](#color-scheme)
 
 ---
 
