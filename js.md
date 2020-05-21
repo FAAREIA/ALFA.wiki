@@ -20,4 +20,5 @@
 ---
 
 ### [input-file.js](https://github.com/FAAREIA/ALFA/blob/master/js/input-file.js)
-* File to include when you use an `input[type="file"]` on your site, and you want to be styled. Check [form.scss](https://github.com/FAAREIA/ALFA/wiki/modules#formscss).
+* File to include when you use an `input[type="file"]` and you want to be styled.
+* Check [form.scss](https://github.com/FAAREIA/ALFA/wiki/modules#formscss) for more information.
