@@ -7,7 +7,8 @@
 
 ### [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js)
 * `closeModal` function close the modal when `.close-button` is clicked.
-* `closeModal` expects a css close animation to end, so it can remove the `open` attribute. Note that you must specify the animation name at `if (e.animationName !== ) return;`. If not, delete that line, it will throw an error.
+* `closeModal` expects a css close animation to end, so it can remove the `open` attribute.
+* `if (e.animationName !== ) return;` will throw an error if you don't put the animation name.
 * `closeModal` expects a `document fragment` (template node clone) as an argument but there is no other function to handle how to clone it or append it. [Read about `<template>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
 * `openCloseNav` is a basic function to toggle `.open` on `#nav`.
 
