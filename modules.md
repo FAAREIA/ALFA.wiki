@@ -26,10 +26,11 @@
 ---
 
 ### TL;DR
+* Every module is a reusable piece of CSS.
 * The empty files are only there to organize.
 * Some files have predefined ids and classes and in some cases, they expect an HTML structure.
 * Properties with `null` values expects to get defined.
-* You can rewrite or delete any module. They are only there to provide basic styles.
+* You can rewrite or delete any module. They only provide basic styles.
 
 ---
 
