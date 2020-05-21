@@ -1,6 +1,5 @@
 ### Index
 * [TL;DR](#tldr)
-* [Folders](#folders)
 * [_styles.scss](#_stylesscss)
 
 ---
@@ -10,14 +9,6 @@
 * The examples for HTML structures are written in [Emmet](https://emmet.io/).
 * Every property with `null` value, is there to be defined.
 * Every predefined id, class, style or structure can be changed.
-
----
-
-### Folders
-* [core](https://github.com/FAAREIA/ALFA/wiki/core)
-* [media](https://github.com/FAAREIA/ALFA/wiki/media)
-* [modules](https://github.com/FAAREIA/ALFA/wiki/modules)
-* [pages](https://github.com/FAAREIA/ALFA/wiki/pages)
 
 ---
 
