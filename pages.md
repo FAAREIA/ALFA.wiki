@@ -1,1 +1,1 @@
-In this empty folder you should create a SCSS file per page.
+* In this empty folder you should create a SCSS file per page.
