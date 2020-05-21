@@ -11,4 +11,4 @@
 * [js](https://github.com/FAAREIA/ALFA/wiki/js)
 * [img](https://github.com/FAAREIA/ALFA/wiki/img)
 ---
-[Custom properties namespace](https://github.com/FAAREIA/ALFA/wiki/Custom-properties-namespace)
+* [Custom properties namespace](https://github.com/FAAREIA/ALFA/wiki/Custom-properties-namespace)
