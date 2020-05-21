@@ -2,7 +2,7 @@
 * [Defining a namespace](#defining-a-namespace)
 * [CSS examples](#css-examples)
 * [Avoiding the specificity tree](#avoiding-the-specificity-tree)
-* [Advanced @keyframes example](#advanced-keyframes-example)
+* [@keyframes example](#keyframes-example)
 
 ---
 
@@ -64,7 +64,7 @@ h2#with-image.heading [data-tabs="8"] {
 
 ---
 
-### Advanced @keyframes example
+### @keyframes example
 ```SCSS
 @keyframes fade-in-or-out {
 	to {
