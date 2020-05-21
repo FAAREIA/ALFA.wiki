@@ -1,3 +1,4 @@
+### [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html)
 * This files serves like a template for other htmls.
 * `html` have a default `lang` attribute. The missing `dir` attribute, defaults to `dir="ltr"`.
 * `initial-scale=1` sets the initial zoom of the document.
