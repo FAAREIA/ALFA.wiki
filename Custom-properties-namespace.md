@@ -1,5 +1,5 @@
 ### Index
-* [Defining a namespace](##defining-a-namespace)
+* [Defining a namespace](#defining-a-namespace)
 * [CSS examples](#css-examples)
 * [Avoiding the specificity tree](#avoiding-the-specificity-tree)
 * [Advanced @keyframes example](#advanced-keyframes-example)
