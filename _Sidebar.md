@@ -13,4 +13,6 @@
   * [pages](https://github.com/FAAREIA/ALFA/wiki/pages)
 * [js](https://github.com/FAAREIA/ALFA/wiki/js)
 * [img](https://github.com/FAAREIA/ALFA/wiki/img)
-* [Files at root](https://github.com/FAAREIA/ALFA/wiki/filesatroot)
+* [index.html](https://github.com/FAAREIA/ALFA/wiki/indexhtml)
+* [robots.txt](https://github.com/FAAREIA/ALFA/wiki/robotstxt)
+* [sitemap.xml](https://github.com/FAAREIA/ALFA/wiki/sitemapxml)
