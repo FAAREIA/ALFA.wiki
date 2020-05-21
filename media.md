@@ -31,13 +31,13 @@
 
 ### [prefers-color-scheme-dark.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-dark.scss)
 * Creates the custom properties for the `dark` [$color-scheme](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss).
-* If `dark` is the default color scheme, you should modify the lines which loads it at [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html).
+* If `dark` is the default color scheme, you should modify [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html).
 
 ---
 
 ### [prefers-color-scheme-light.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/prefers-color-scheme-light.scss)
 * Creates the custom properties for the `light` [$color-scheme](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss).
-* If `light` is not the default color scheme, you should modify the lines which loads it at [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html).
+* If `light` is not the default color scheme, you should modify [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html).
 
 ---
 
