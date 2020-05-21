@@ -25,6 +25,15 @@
 ---
 
 ### Used custom properties
-* `--c--header`, `--c--link` and `--c--text` are from [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
-* `--ff--header` and `--ff--text` are from [`$font-family`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family).
-* `--gd--baseline`, `--gd--column-gap`, `--gd--column-width` and `--gd--row-gap` are from [`$grid`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#grid).
+* [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme):
+  * `--c--header`
+  * `--c--link`
+  * `--c--text`
+* [`$font-family`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-family):
+  * `--ff--header`
+  * `--ff--text`
+* [`$grid`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#grid):
+  * `--gd--baseline`
+  * `--gd--column-gap`
+  * `--gd--column-width`
+  * `--gd--row-gap`
