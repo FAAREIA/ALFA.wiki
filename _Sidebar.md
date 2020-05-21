@@ -1,3 +1,6 @@
+* [Introduction]()
+* [Custom properties namespace](https://github.com/FAAREIA/ALFA/wiki/Custom-properties-namespace)
+---
 * css
   * core
     * [_functions.scss](https://github.com/FAAREIA/ALFA/wiki/_functions.scss)
@@ -10,5 +13,4 @@
   * [pages](https://github.com/FAAREIA/ALFA/wiki/pages)
 * [js](https://github.com/FAAREIA/ALFA/wiki/js)
 * [img](https://github.com/FAAREIA/ALFA/wiki/img)
----
-* [Custom properties namespace](https://github.com/FAAREIA/ALFA/wiki/Custom-properties-namespace)
+* [Files at root](https://github.com/FAAREIA/ALFA/wiki/filesatroot)
