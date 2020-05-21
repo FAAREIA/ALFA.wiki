@@ -1,3 +1,12 @@
+### Index
+* [Defining a namespace](#defininganamespace)
+* [CSS examples](#cssexamples)
+* [Avoiding the specificity tree](#avoiding-the-specificity-tree)
+* [Advanced @keyframes example](#advanced-keyframes-example)
+
+---
+
+### Defining a namespace
 * Global variables don't have a prefix.
 * Ids are prefixed with `i`.
 * Classes don't have a prefix.
@@ -12,7 +21,7 @@
 
 ---
 
-### [CSS examples](#css-examples)
+### CSS examples
 ```CSS
 .form-control {
 	background: var(--form-control--bg, black);
@@ -55,7 +64,7 @@ h2#with-image.heading [data-tabs="8"] {
 
 ---
 
-### [Advanced @keyframes example](#advanced-keyframes-example)
+### Advanced @keyframes example
 ```SCSS
 @keyframes fade-in-or-out {
 	to {
