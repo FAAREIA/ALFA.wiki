@@ -10,8 +10,8 @@
 ---
 
 ### TL;DR
-* This folder is for the styles that loads conditionally. **This will improve the critical rendering path**.
-* These files are conditionally loaded at [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html).
+* This folder is for styles that are used conditionally. **This will improve the critical rendering path**.
+* These files are at [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html).
 
 ---
 
