@@ -17,8 +17,8 @@
   * `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=">`
 * If you don't load Google Analytics scripts, you should delete:
   * `<link rel="preconnect" href="https://www.google-analytics.com">`
-  * `<script defer src="/js/gtag.js"></script>`
-  * `<script defer src="https://www.googletagmanager.com/gtag/js?id=UA-#########-#"></script>`
+  * `<script async src="https://www.googletagmanager.com/gtag/js?id="></script>`
+  * `<script async src="/js/gtag.js"></script>`
 * Multiples files have a semantic versioning query string so they don't get stale.
 * There are many stylesheets loaded conditionally. [Check media for more information](https://github.com/FAAREIA/ALFA/wiki/media).
 * Note that the `light` color scheme is the default one because it also applies on `no-preference`.
