@@ -4,7 +4,7 @@
 * It's prepared for developers, not to users.
 * It's planned to be used in custom projects, if you have a generic design use a generic framework.
 * ALFA is not usable if you don't setup the files.
-* The grid system is defined by yourself using `grid` property.
+* The grid system is defined by yourself using grid layout properties.
 * The CSS is written in [Sass](https://sass-lang.com/).
 * The examples for HTML structures are written in [Emmet](https://emmet.io/).
 
@@ -13,7 +13,7 @@
 ### Basic knowledge
 * [Sass](https://sass-lang.com/)
 * [Emmet](https://emmet.io/)
-* `grid` property
+* Grid layout properties
 * SVG
 * A little of JS
 
@@ -21,3 +21,4 @@
 
 ### Catch up ALFA fast
 * Read the files and this Wiki at the same time. You will even notice that many files are empty and only exists to organize.
+* Start reading from [css](https://github.com/FAAREIA/ALFA/wiki/css).
