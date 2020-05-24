@@ -1,6 +1,6 @@
 ### Index
 * [TL;DR](#tldr)
-* [Excluded properties](#excluded-properties)
+* [Excluded properties and tags](#excluded-properties-and-tags)
 * [Reseted properties](#reseted-properties)
 
 ---
@@ -10,7 +10,7 @@
 
 ---
 
-### Excluded properties
+### Excluded properties and tags
 
 * #### `line-height`
   * These tags have it by default: `button`, `input`, `optgroup`, `option`, `select` and `textarea`.
@@ -23,6 +23,9 @@
   * This property was not reseted for accessibility reasons.
   * These tags have it by default: `a`, `button`, `iframe`, `input`, `select`, `summary`, `textarea` and `video`.
   * If you want to change it, add the modification at [focus.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/focus.scss).
+
+* #### `<sub>` and `<sup>`
+  * These tags were not reseted since if you end up using them, you will have to define them.
 
 ---
 
