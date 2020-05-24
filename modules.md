@@ -6,7 +6,7 @@
 * [animation.scss](#animationscss)
 * [article.scss](#articlescss)
 * [button.scss](#buttonscss)
-* [cross-browser.scss](#crossbrowserscss)
+* [cross-browser.scss](#cross-browserscss)
 * [focus.scss](#focusscss)
 * [form.scss](#formscss)
 * [list.scss](#listscss)
@@ -15,7 +15,7 @@
 * [navigation.scss](#navigationscss)
 * [pagination.scss](#paginationscss)
 * [slideshow.scss](#slideshowscss)
-* [social-media.scss](#socialmediascss)
+* [social-media.scss](#social-mediascss)
 * [svg.scss](#svgscss)
 * [table.scss](#tablescss)
 * [tabs.scss](#tabsscss)
@@ -85,7 +85,8 @@
 ---
 
 ### [cross-browser.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/crossbrowser.scss)
-* Empty file where to put the necessary cross browser styles.
+* File where to put the necessary cross browser styles.
+* By default it has ############
 * Grouping these styles is an advantage to remove them in the future.
 
 ---
