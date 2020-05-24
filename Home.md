@@ -22,3 +22,11 @@
 ### Catch up ALFA fast
 * Read the files and this Wiki at the same time. You will even notice that many files are empty and only exists to organize.
 * Start reading from [css](https://github.com/FAAREIA/ALFA/wiki/css).
+
+---
+
+### Browser support
+* Chrome v58+
+* Firefox v54+
+* Edge v16+
+* Safari v10.3+
