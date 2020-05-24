@@ -62,7 +62,7 @@
 * `.close-button` only positions the element. The other properties are in [button.scss](#button.scss).
 * `.heading` simply inherits `color`. This class is first defined at [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss).
 * It expects the following HTML structure: `dialog.alert.error.fixed[aria-role="alertdialog"]>p{Error alert message}+button.close-button[type="button"]>svg`.
-* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so `.close-button` works. [Please read the docs for more information](https://github.com/FAAREIA/ALFA/wiki/js#appjs).
+* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so `.close-button` works. [Please read app.js for more information](https://github.com/FAAREIA/ALFA/wiki/js#appjs).
 * `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts, even though it's not supported by Firefox nor Safari yet.
 
 ---
@@ -125,7 +125,7 @@
 * `.close-button` only positions the element. The other properties are in [button.scss](#button.scss).
 * `.content` is the container of the content.
 * It expects the following HTML structure: `dialog.modal>.content+button.close-button[type="button"]>svg`
-* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so `.close-button` works. [Please read the docs for more information](https://github.com/FAAREIA/ALFA/wiki/js#appjs).
+* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so `.close-button` works. [Please read app.js for more information](https://github.com/FAAREIA/ALFA/wiki/js#appjs).
 * `dialog` is the correct semantic option for the modals, even though it's not supported by Firefox nor Safari yet.
 
 ---
