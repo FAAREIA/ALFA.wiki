@@ -8,7 +8,7 @@
 * The CSS is written in [Sass](https://sass-lang.com/).
 * The examples for HTML structures are written in [Emmet](https://emmet.io/).
 * Empty files are only there to organize.
-* Files with css provides very basic styles, there are only a few exceptions related to forms.
+* Files with CSS provides very basic styles, there are only a few exceptions related to forms.
 * Every property with `null` value, is there to be defined.
 * Every predefined id, class, style or structure can be changed.
 * Remember, ALFA is useful in custom projects. If you have a generic one, don't use it and use any other library which resolves whatever you need with one class.
