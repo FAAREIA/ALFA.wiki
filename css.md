@@ -22,4 +22,4 @@
   * Which implementation was used to compile the `CSS`.
   * A unique compilation ID.
   * The version of the `CSS`, which should be equal to the one in [index.html](https://github.com/FAAREIA/ALFA/blob/master/index.html).
-* Note that the last item `@use "pages/.scss"` is invalid since the [pages](https://github.com/FAAREIA/ALFA/wiki/pages) folder is empty.
+* Note that the last item `@use "pages/.scss"` is incomplete, it doesn't have the filename.
