@@ -1,7 +1,7 @@
 * [Introduction](https://github.com/FAAREIA/ALFA/wiki/home)
 * [Custom properties namespace](https://github.com/FAAREIA/ALFA/wiki/Custom-properties-namespace)
 ---
-* :file_folder:[css](https://github.com/FAAREIA/ALFA/wiki/css)
+* [css](https://github.com/FAAREIA/ALFA/wiki/css)
   * core
     * [_functions.scss](https://github.com/FAAREIA/ALFA/wiki/_functions.scss)
     * [_mixins.scss](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss)
