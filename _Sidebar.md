@@ -1,5 +1,6 @@
 * [Introduction](https://github.com/FAAREIA/ALFA/wiki/home)
-* [Custom properties namespace](https://github.com/FAAREIA/ALFA/wiki/Custom-properties-namespace)
+* [Custom properties namespace](https://github.com/FAAREIA/ALFA/wiki/custom-properties-namespace)
+* [FAQ](https://github.com/FAAREIA/ALFA/wiki/faq)
 ---
 * [css](https://github.com/FAAREIA/ALFA/wiki/css)
   * core
