@@ -1,7 +1,7 @@
 # Welcome to ALFA, a custom CSS framework
 
 ### Main details
-* It's prepared for developers, not to users.
+* It's prepared to be used by developers, not users.
 * It's planned to be used in custom projects, if you have a generic design use a generic framework.
 * ALFA is not usable if you don't setup the files.
 * The grid system is defined by yourself using grid layout properties.
@@ -28,5 +28,5 @@
 ### Browser support
 * Chrome v58+
 * Firefox v54+
-* Edge v16+
-* Safari v10.3+
+* Edge v79+
+* Safari v12.2+
