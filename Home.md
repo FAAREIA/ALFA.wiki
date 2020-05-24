@@ -1,10 +1,23 @@
-### Introduction
-**ALFA is a CSS framework for any kind of project**.
+# Welcome to ALFA, a custom CSS framework
 
-It has multiple base files which will help you to start and the main idea is that YOU style your site so there are very little predefined styles and HTML structures.
-
-It is very important that you read the whole documentation so you know all the files that makes ALFA.
+### Main details
+* It's prepared for developers, not to users.
+* It's planned to be used in custom projects, if you have a generic design use a generic framework.
+* ALFA is not usable if you don't setup the files.
+* The grid system is defined by yourself using `grid` property.
+* The CSS is written in [Sass](https://sass-lang.com/).
+* The examples for HTML structures are written in [Emmet](https://emmet.io/).
 
 ---
 
-### Grid system
+### Basic knowledge
+* [Sass](https://sass-lang.com/)
+* [Emmet](https://emmet.io/)
+* `grid` property
+* SVG
+* A little of JS
+
+---
+
+### Catch up ALFA fast
+* Read the files and this Wiki at the same time. You will even notice that many files are empty and only exists to organize.
