@@ -37,12 +37,12 @@
 * #### `blockquote, body, dd, dialog, dl, fieldset, figure, h1, h2, h3, h4, h5, h6, hr, ol, p, pre, textarea, ul`
   * Removed default `margin`.
 
+* #### `button, input, select, small, textarea`
+  * These tags didn't inherit `font-size` from the body.
+
 * #### `button, input, select, textarea`
   * These tags didn't inherit `font-family` from the body.
   * `pre` has a default `font-family` value but if you use it, you will define it in its corresponding module.
-
-* #### `button, input, select, small, textarea`
-  * These tags didn't inherit `font-size` from the body.
 
 * #### `button[type="button"]`
   * Removed default `background-color` with `background` shorthand only for `[type="button"]`.
