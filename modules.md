@@ -56,7 +56,7 @@
 ### [alert.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/alert.scss)
 * This file has the basics for an alert dialog.
 * `.close` should run an animation. It is required by [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so that it removes `[open]`.
-* `.error`, `.success` and `.warning` are the different predefined kinds of alert. The same names can be found as keys in [`$color-scheme`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#color-scheme).
+* `.error`, `.success` and `.warning` are the different predefined kinds of alert.
 * `.fixed` sets `position: fixed` to the alert.
 * `[open]` makes the alert visible.
 * `.close-button` only positions the element. The other properties are in [button.scss](#button.scss).
