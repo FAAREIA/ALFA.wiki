@@ -86,8 +86,8 @@
 
 ### [cross-browser.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/crossbrowser.scss)
 * File where to put the necessary cross browser styles.
-* By default it has ############
-* Grouping these styles is an advantage to remove them in the future.
+* `[placeholder]::-moz-placeholder` resets the default opacity setted by Firefox only.
+* Grouping these kind of styles is an advantage to remove them in the future.
 
 ---
 
@@ -119,6 +119,7 @@
 ---
 
 ### [modal.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/modal.scss)
+* This file has the basics for a modal dialog.
 * `.close` should run an animation. It is required by [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so that it removes `[open]`.
 * `[open]` makes the modal visible.
 * `.close-button` only positions the element. The other properties are in [button.scss](#button.scss).
