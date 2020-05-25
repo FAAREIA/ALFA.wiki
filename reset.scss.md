@@ -37,32 +37,30 @@
 * #### `blockquote, body, dd, dialog, dl, fieldset, figure, h1, h2, h3, h4, h5, h6, hr, ol, p, pre, textarea, ul`
   * Removed default `margin`.
 
+* #### `button`
+  * Removed default `background` since it's cheaper to take them all off than individually.
+
+* #### `button, fieldset, hr, iframe`
+  * Removed default `border`.
+  * In HTML5 `hr` represents a thematic break between paragraph-level elements. This tag is not only a visual separator.
+  * `dialog`, `input`, `progress`, `select` and `textarea` also have a default `border` value but in case you use them, you will override this property in its corresponding module, either to reset it or to define its style.
+
 * #### `button, input, select, small, textarea`
   * These tags didn't inherit `font-size` from the body.
 
 * #### `button, input, select, textarea`
   * These tags didn't inherit `font-family` from the body.
-  * `pre` has a default `font-family` value but if you use it, you will define it in its corresponding module.
+  * `pre` also has a default `font-family` value but if you end up using it, you will define it in its corresponding module.
 
-* #### `button[type="button"]`
-  * Removed default `background-color` with `background` shorthand only for `[type="button"]`.
-  * If `button` has another `type`, or it doesn't have a `type` at all (defaults to `[type="submit"]`), you will surely define its style in its corresponding module.
-
-* #### `button[type="button"], fieldset, hr, iframe`
-  * Removed default `border`.
-  * If `button` has another `type`, or it doesn't have a `type` at all (defaults to `[type="submit"]`), you will surely define its style in its corresponding module.
-  * In HTML5 `hr` represents a thematic break between paragraph-level elements. This tag is not only a visual separator.
-  * `dialog`, `input`, `progress`, `select` and `textarea` also have a default `border` value but in case you use them, you will override this property in its corresponding module, either to reset it or to define its style.
-
-* #### `button:not(:disabled), input[type="reset"]:not(:disabled), input[type="submit"]:not(:disabled)`
-  * Added `cursor: pointer` to non-disabled buttons.
+* #### `button:enabled, input[type="reset"]:enabled, input[type="submit"]:enabled`
+  * Added `cursor: pointer` to enabled buttons.
 
 * #### `fieldset, legend, ol, ul`
   * Removed default `padding`.
   * `button`, `dialog`, `input`, `option`, `select`, `td`, `textarea` and `th` also have a default `padding` value but in case you use them, you will override this property in its corresponding module, either to reset it or to define its style.
 
 * #### `pre`
-  * Added `overflow-x: auto` so that it doesn't generate a body overflow on small devices.
+  * Added `overflow-x: auto` so that it doesn't generate a body overflow when a line is too long for its width.
 
 * #### `ol, ul`
   * Removed default `list-style` since not every list will have this property.
