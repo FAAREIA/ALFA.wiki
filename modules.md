@@ -62,8 +62,8 @@
 * `.close-button` only positions the element. The other properties are in [button.scss](#button.scss).
 * `.heading` simply inherits `color`. This class is first defined at [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss).
 * It expects the following HTML structure: `dialog.alert.error.fixed[aria-role="alertdialog"][open]>p{Error alert message}+button.close-button[type="button"]>svg`.
-* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so `.close-button` works. [Please read app.js for more information](https://github.com/FAAREIA/ALFA/wiki/js#appjs).
-* `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts, even though it's not supported by Firefox nor Safari yet.
+* It requires [app.js](https://github.com/FAAREIA/ALFA/blob/master/js/app.js) so it can close. [Please read app.js for more information](https://github.com/FAAREIA/ALFA/wiki/js#appjs).
+* `dialog[aria-role="alertdialog"]` is the correct semantic option for the alerts, even though it's not supported by Firefox nor Safari yet. The code provided don't use the API and is cross-browser.
 
 ---
 
@@ -80,7 +80,7 @@
 ### [button.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/button.scss)
 * `.button` and `.close-button` are predefined classes.
 * The classes have a few default basic properties with `null` value.
-* Note that `.close-button` has the `fill` property, as it expects to have an `svg` for the icon.
+* `.close-button` expects to have an `svg` for the icon.
 
 ---
 
@@ -155,7 +155,7 @@
 ---
 
 ### [svg.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/svg.scss)
-* `max-height` and `max-width` are set to `100%` so that the SVG doesn't overflow its container.
+* It has 2 properties defined so that an SVG doesn't overflow its container.
 
 ---
 
