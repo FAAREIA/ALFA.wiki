@@ -1,6 +1,6 @@
 # Welcome to ALFA, a custom CSS framework
 
-### Main details
+### About
 * It's prepared to be used by developers, not users.
 * It's planned to be used in custom projects, if you have a generic design use a generic framework.
 * ALFA is not usable if you don't setup the files.
@@ -13,7 +13,8 @@
 ### Basic knowledge
 * [Sass](https://sass-lang.com/)
 * [Emmet](https://emmet.io/)
-* Grid layout properties
+* CSS custom properties
+* CSS grid
 * SVG
 * A little of JS
 
