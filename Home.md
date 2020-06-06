@@ -1,4 +1,11 @@
-# Welcome to ALFA, an advanced custom CSS framework
+# Welcome to ALFA
+### Index
+* [About](#about)
+* [Required basic knowledge](#required-basic-knowledge)
+* [Catch up ALFA fast](#catch-up-alfa-fast)
+* [Browser support](#browser-support)
+
+---
 
 ### About
 * It's prepared to be used by developers, not users.
@@ -10,7 +17,7 @@
 
 ---
 
-### Basic knowledge
+### Required basic knowledge
 * [Sass](https://sass-lang.com/)
 * [Emmet](https://emmet.io/)
 * CSS custom properties
