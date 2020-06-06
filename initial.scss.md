@@ -14,7 +14,7 @@
 ### Details
 * [`@include declare-font-face`](https://github.com/FAAREIA/ALFA/wiki/_mixins.scss#mixin-declare-font-face) creates a `@font-face` declaration for every font declared in [`$font-face`](https://github.com/FAAREIA/ALFA/wiki/_variables.scss#font-face).
 * `:root` initialy declare some custom properties from multiple maps of [_variables.scss](https://github.com/FAAREIA/ALFA/wiki/_variables.scss).
-* `:root` has `font-size: var(--fz--root)` so that `1rem` is `10px`. By default `--fz--root` is `62.5%`.
+* `:root` has `font-size: var(--fz--root)` so that `1rem` is `10px` and it's easier to set `rem` values.
 * `img` has `display: block` so that if it doesn't load, it occupies it's layout space. **This ONLY happens if `height` and `width` are set in HTML attributes or CSS**.
 * `.grid` has default grid declarations, adjust them to your needs.
 * `--gd--columns` is declared at [`max-width-77.99em.scss`](https://github.com/FAAREIA/ALFA/wiki/media#max-width-7799emscss) and [`min-width-78em.scss`](https://github.com/FAAREIA/ALFA/wiki/media#min-width-78emscss).
