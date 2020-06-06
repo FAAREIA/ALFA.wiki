@@ -6,6 +6,7 @@
 * [`$easing-function`](#easing-function)
 * [`$font-face`](#font-face)
 * [`$font-family`](#font-family)
+* [`$font-size`](#font-size)
 * [`$grid`](#grid)
 * [`$z-index`](#z-index)
 * [Variables used through files](#variables-used-through-files)
@@ -91,6 +92,12 @@ $font-face: (
 #### [`$font-family`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys with an empty list value. They are the same as in [`$font-face`](#font-face).
 * The default value is a list because you always need a backup font and you must separate them by comma.
+
+---
+
+#### [`$font-size`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
+* It has some predefined keys and only one has its value.
+* `root` has a default value of `62.5%`so that `1rem` is `10px` and it's easier to set `rem` values.
 
 ---
 
