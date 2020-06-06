@@ -97,7 +97,8 @@ $font-face: (
 
 #### [`$font-size`](https://github.com/FAAREIA/ALFA/blob/master/css/core/_variables.scss)
 * It has some predefined keys and only one has its value.
-* `root` has a default value of `62.5%`so that `1rem` is `10px` and it's easier to set `rem` values.
+* Feel free to add the remaining `h4`, `h5`, `h6` if you need to.
+* `root` has a default value of `62.5%` so that `1rem` is `10px` and it's easier to set `rem` values.
 
 ---
 
