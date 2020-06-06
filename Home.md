@@ -1,4 +1,4 @@
-# Welcome to ALFA, a custom CSS framework
+# Welcome to ALFA, an advanced custom CSS framework
 
 ### About
 * It's prepared to be used by developers, not users.
