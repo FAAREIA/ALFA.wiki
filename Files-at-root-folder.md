@@ -23,7 +23,7 @@
 * There are many stylesheets loaded conditionally. [Check media for more information](https://github.com/FAAREIA/ALFA/wiki/media).
 * Note that the `light` color scheme is the default one because it also applies on `no-preference`.
 * Read more about the [favicon](https://github.com/FAAREIA/ALFA/wiki/img#faviconsvg) and the [pinned tab icon](https://github.com/FAAREIA/ALFA/wiki/img#pinned-tab-iconsvg)..
-* `body` have some predefined structures, ids and classes. Feel free to change them if you want. Note that `#burger` and `#nav` are the only ones used in another file: [navigation.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/navigation.scss).
+* `body` have some predefined structures, ids and classes. Feel free to change them if you want. Note that `#burger`, `#nav` and `.menu` are the only ones used in another file: [navigation.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/navigation.scss).
 
 ---
 
