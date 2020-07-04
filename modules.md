@@ -79,7 +79,7 @@
 
 ### [button.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/button.scss)
 * `.button` and `.close-button` are predefined classes.
-* The classes have a few default basic properties with `null` value.
+* The classes have a few default basic properties.
 * `.close-button` expects to have an `svg` for the icon.
 
 ---
@@ -131,9 +131,9 @@
 ---
 
 ### [navigation.scss](https://github.com/FAAREIA/ALFA/blob/master/css/modules/navigation.scss)
-* `#burger` and `#nav` are predefined ids.
+* `#burger`, `#nav` and `.menu` are predefined.
 * `#burger` expects the following HTML structure: `button#burger[type="button"]>span+span{Open or close navigation}+span`.
-* `#nav` expects the following HTML structure: `nav#nav>ol`.
+* `#nav` expects the following HTML structure: `nav#nav>ol.menu`.
 
 ---
 
