@@ -132,7 +132,7 @@ $font-face: (
   * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
 * [`$grid`](#grid):
   * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
-  * [max-width-77.99em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/max-width-77.99em.scss)
-  * [min-width-78em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/min-width-78em.scss)
+  * [max-width-77.99em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/max-width-77.99em.scss)
+  * [min-width-78em.scss](https://github.com/FAAREIA/ALFA/blob/master/css/media/min-width-78em.scss)
 * [`$z-index`](#z-index):
   * [initial.scss](https://github.com/FAAREIA/ALFA/blob/master/css/core/initial.scss)
