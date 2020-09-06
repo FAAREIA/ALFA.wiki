@@ -6,7 +6,7 @@
 ---
 
 ### TL;DR
-* Here we explain the details of every reseted property and why some were [excluded](#excluded-properties).
+* Here we explain the details of every reseted property and why some were [excluded](#excluded-properties-and-tags).
 
 ---
 
